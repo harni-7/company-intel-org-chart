@@ -1,0 +1,36 @@
+{
+ "task": "person_profile",
+ "item_id": "sameer-gandhi",
+ "key": "c0b90a05d9f6a5ca",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Sameer Gandhi\nTitles shown on the official leadership page: Independent Director\nGroups: Board of Directors\n\nOfficial bio text:\nSameer Gandhi is a partner of Accel, a venture capital firm, where he focuses on consumer, software, and services companies. Sameer currently serves on the board of directors of CrowdStrike and several privately-held companies. He holds a B.S. in electrical engineering and an M.S. in electrical engineering and computer science from the Massachusetts Institute of Technology and an M.B.A. from the Stanford Graduate School of Business.",
+ "response": {
+  "standard_designation": "Independent Director",
+  "designation_acronyms": [],
+  "role_category": "Independent Director",
+  "function": "Board Governance",
+  "seniority_tier": 3,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "Accel"
+  ],
+  "education": [
+   {
+    "institution": "Massachusetts Institute of Technology",
+    "degree": "B.S. and M.S. in electrical engineering and computer science"
+   },
+   {
+    "institution": "Stanford Graduate School of Business",
+    "degree": "M.B.A."
+   }
+  ],
+  "other_board_seats": [
+   "CrowdStrike"
+  ],
+  "bio_claimed_title": null,
+  "summary": "Sameer Gandhi is an independent director and a partner at the venture capital firm Accel. He also serves on the board of CrowdStrike."
+ }
+}

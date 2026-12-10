@@ -1,0 +1,20 @@
+{
+  "checks": 199,
+  "passed": 199,
+  "failed": [],
+  "by_task": {
+    "person_profile": {
+      "checks": 154,
+      "passed": 154
+    },
+    "web_entities": {
+      "checks": 32,
+      "passed": 32
+    },
+    "company_profile": {
+      "checks": 13,
+      "passed": 13
+    }
+  },
+  "pass_rate": 1.0
+}

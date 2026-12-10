@@ -1,0 +1,118 @@
+source_id_node,source_type,target_id_node,target_type,relationship,year,detail,evidence_source
+freshworks,Company,1click-io,Organisation,Acquired,2015,,wikipedia
+freshworks,Company,konotor,Organisation,Acquired,2015,,wikipedia
+freshworks,Company,frilp,Organisation,Acquired,2015,,wikipedia
+freshworks,Company,device42,Organisation,Acquired,2024,$230 million,wikipedia
+freshworks,Company,firehydrant,Organisation,Acquired,2026,,wikipedia
+accel,Organisation,freshworks,Company,Invested in,,,wikipedia
+capitalg,Organisation,freshworks,Company,Invested in,,,wikipedia
+tiger-global-management,Organisation,freshworks,Company,Invested in,,,wikipedia
+sequoia-capital,Organisation,freshworks,Company,Invested in,,,wikipedia
+freshworks,Company,intercom,Organisation,Comparable to,,,wikipedia
+freshworks,Company,liveperson,Organisation,Comparable to,,,wikipedia
+freshworks,Company,zendesk,Organisation,Comparable to,,,wikipedia
+dennis-woodside,Person,freshworks,Company,Executive,2022,Chief Executive Officer and President,fw_leadership
+dennis-woodside,Person,freshworks,Company,Board member,,Director,fw_leadership
+kady-srinivasan,Person,freshworks,Company,Executive,,Chief Marketing Officer,fw_leadership
+tyler-sloat,Person,freshworks,Company,Executive,2020,Chief Financial Officer and Chief Operating Officer,fw_leadership
+enrique-ortegon,Person,freshworks,Company,Executive,2025,Interim Global Revenue Officer,fw_leadership
+johanna-jackman,Person,freshworks,Company,Executive,,Chief People Officer,fw_leadership
+murali-swaminathan,Person,freshworks,Company,Executive,2024,Chief Technology Officer,fw_leadership
+pam-sergeeff,Person,freshworks,Company,Executive,,Chief Legal Officer and General Counsel,fw_leadership
+alex-glanz,Person,freshworks,Company,Executive,2024,Chief Strategy Officer,fw_leadership
+ryan-manning,Person,freshworks,Company,Executive,2026,Chief Product and Technology Officer,fw_leadership
+roxanne-austin,Person,freshworks,Company,Board member,,Chair,fw_leadership
+johanna-flower,Person,freshworks,Company,Board member,,Director,fw_leadership
+sameer-gandhi,Person,freshworks,Company,Board member,,Director,fw_leadership
+randy-gottfried,Person,freshworks,Company,Board member,,Director,fw_leadership
+barry-padgett,Person,freshworks,Company,Board member,,Director,fw_leadership
+frank-pelzer,Person,freshworks,Company,Board member,,Director,fw_leadership
+jennifer-taylor,Person,freshworks,Company,Board member,,Director,fw_leadership
+zachary-nelson,Person,freshworks,Company,Former / unlisted,,Director (role not stated in bio),fw_leadership
+girish-mathrubootham,Person,freshworks,Company,Founded,2010,,wikipedia
+mika-yamamoto,Person,freshworks,Company,Former / unlisted,2023,Chief Integrated Customer Growth Officer,fw_leadership
+ian-tickle,Person,freshworks,Company,Former / unlisted,2024,Chief Revenue Officer,fw_leadership
+shan-krishnasamy,Person,freshworks,Company,Founded,2010,,wikipedia
+dennis-woodside,Person,dropbox,Organisation,Previously worked at,,,fw_leadership
+dennis-woodside,Person,google,Organisation,Previously worked at,,,fw_leadership
+dennis-woodside,Person,motorola-mobility,Organisation,Previously worked at,,,fw_leadership
+dennis-woodside,Person,boys-girls-club-of-the-peninsula,Organisation,Board seat,,,fw_leadership
+dennis-woodside,Person,american-red-cross,Organisation,Board seat,,,fw_leadership
+dennis-woodside,Person,servicenow,Organisation,Board seat,,,fw_leadership
+kady-srinivasan,Person,you-com,Organisation,Previously worked at,,,fw_leadership
+kady-srinivasan,Person,lightspeed-commerce,Organisation,Previously worked at,,,fw_leadership
+kady-srinivasan,Person,dropbox,Organisation,Previously worked at,,,fw_leadership
+kady-srinivasan,Person,klaviyo,Organisation,Previously worked at,,,fw_leadership
+kady-srinivasan,Person,owlet,Organisation,Previously worked at,,,fw_leadership
+tyler-sloat,Person,zuora,Organisation,Previously worked at,,,fw_leadership
+tyler-sloat,Person,netapp,Organisation,Previously worked at,,,fw_leadership
+tyler-sloat,Person,siebel-systems,Organisation,Previously worked at,,,fw_leadership
+tyler-sloat,Person,hinge-health,Organisation,Board seat,,,fw_leadership
+tyler-sloat,Person,oanda,Organisation,Board seat,,,fw_leadership
+tyler-sloat,Person,compass,Organisation,Board seat,,,fw_leadership
+enrique-ortegon,Person,docusign,Organisation,Previously worked at,,,fw_leadership
+enrique-ortegon,Person,salesforce,Organisation,Previously worked at,,,fw_leadership
+johanna-jackman,Person,airtable,Organisation,Previously worked at,,,fw_leadership
+johanna-jackman,Person,pure-storage,Organisation,Previously worked at,,,fw_leadership
+johanna-jackman,Person,linkedin,Organisation,Previously worked at,,,fw_leadership
+johanna-jackman,Person,grafana-labs,Organisation,Board seat,,,fw_leadership
+murali-swaminathan,Person,servicenow,Organisation,Previously worked at,,,fw_leadership
+murali-swaminathan,Person,recommind,Organisation,Previously worked at,,,fw_leadership
+murali-swaminathan,Person,ca-technologies,Organisation,Previously worked at,,,fw_leadership
+pam-sergeeff,Person,tivo,Organisation,Previously worked at,,,fw_leadership
+pam-sergeeff,Person,rovi-corporation,Organisation,Previously worked at,,,fw_leadership
+pam-sergeeff,Person,macrovision,Organisation,Previously worked at,,,fw_leadership
+pam-sergeeff,Person,veritas-software,Organisation,Previously worked at,,,fw_leadership
+alex-glanz,Person,medallia,Organisation,Previously worked at,,,fw_leadership
+ryan-manning,Person,bmc-helix,Organisation,Previously worked at,,,fw_leadership
+ryan-manning,Person,coupa-software,Organisation,Previously worked at,,,fw_leadership
+ryan-manning,Person,servis-ai,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,austin-investment-advisors,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,eqt-partners,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,move-networks,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,directv,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,hughes-electronics-corporation,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,deloitte-touche-llp,Organisation,Previously worked at,,,fw_leadership
+roxanne-austin,Person,verizon-communications,Organisation,Board seat,,,fw_leadership
+roxanne-austin,Person,crowdstrike,Organisation,Board seat,,,fw_leadership
+roxanne-austin,Person,abbvie,Organisation,Board seat,,,fw_leadership
+johanna-flower,Person,crowdstrike,Organisation,Previously worked at,,,fw_leadership
+johanna-flower,Person,crowdstrike,Organisation,Board seat,,,fw_leadership
+johanna-flower,Person,theta-lake,Organisation,Board seat,,,fw_leadership
+johanna-flower,Person,seismic,Organisation,Board seat,,,fw_leadership
+johanna-flower,Person,yellowbrick-data,Organisation,Board seat,,,fw_leadership
+sameer-gandhi,Person,accel,Organisation,Partner at investor,,,fw_leadership
+sameer-gandhi,Person,crowdstrike,Organisation,Board seat,,,fw_leadership
+randy-gottfried,Person,appdynamics,Organisation,Previously worked at,,,fw_leadership
+randy-gottfried,Person,attentive-mobile,Organisation,Board seat,,,fw_leadership
+barry-padgett,Person,sentinelone,Organisation,Previously worked at,,,fw_leadership
+barry-padgett,Person,amperity,Organisation,Previously worked at,,,fw_leadership
+barry-padgett,Person,stripe,Organisation,Previously worked at,,,fw_leadership
+barry-padgett,Person,sap,Organisation,Previously worked at,,,fw_leadership
+frank-pelzer,Person,spotnana,Organisation,Previously worked at,,,fw_leadership
+frank-pelzer,Person,sap,Organisation,Previously worked at,,,fw_leadership
+frank-pelzer,Person,duck-creek-technologies,Organisation,Board seat,,,fw_leadership
+frank-pelzer,Person,benefitfocus,Organisation,Board seat,,,fw_leadership
+jennifer-taylor,Person,mixpanel,Organisation,Previously worked at,,,fw_leadership
+jennifer-taylor,Person,plaid,Organisation,Previously worked at,,,fw_leadership
+jennifer-taylor,Person,cloudflare,Organisation,Previously worked at,,,fw_leadership
+jennifer-taylor,Person,salesforce,Organisation,Previously worked at,,,fw_leadership
+zachary-nelson,Person,netsuite,Organisation,Previously worked at,,,fw_leadership
+zachary-nelson,Person,pagerduty,Organisation,Board seat,,,fw_leadership
+zachary-nelson,Person,acumatica,Organisation,Board seat,,,fw_leadership
+mika-yamamoto,Person,f5,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,marketo,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,adobe,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,sap,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,amazon-books,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,microsoft,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,gartner,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,accenture,Organisation,Previously worked at,,,fw_leadership
+mika-yamamoto,Person,blackline,Organisation,Board seat,,,fw_leadership
+mika-yamamoto,Person,rainier-valley-food-bank,Organisation,Board seat,,,fw_leadership
+mika-yamamoto,Person,united-way-of-king-county,Organisation,Board seat,,,fw_leadership
+ian-tickle,Person,domo,Organisation,Previously worked at,,,fw_leadership
+ian-tickle,Person,oracle,Organisation,Previously worked at,,,fw_leadership
+ian-tickle,Person,matillion,Organisation,Previously worked at,,,fw_leadership
+ian-tickle,Person,adobe,Organisation,Previously worked at,,,fw_leadership
+ian-tickle,Person,tripwire,Organisation,Previously worked at,,,fw_leadership

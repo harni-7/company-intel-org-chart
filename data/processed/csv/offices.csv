@@ -1,0 +1,13 @@
+office_id,city,label,country,country_code,region,is_hq,address,phone,latitude,longitude,source_id
+san-mateo-ca,San Mateo,"San Mateo, CA",United States,US,Americas,True,"2950 S. Delaware Street, Suite 201, San Mateo, CA 94403",+1 855 747 6767,37.496904,-122.3330573,fw_contact
+denver-co,Denver,"Denver, CO",United States,US,Americas,False,"1200 17th St, Suite 25-00, Denver, CO 80202",+1 855 747 6767,39.7392364,-104.984862,fw_contact
+bellevue-wa,Bellevue,"Bellevue, WA",United States,US,Americas,False,"10900 NE 8th St., Suite 600, Bellevue, WA 98004",,47.6144219,-122.192337,fw_contact
+boston-ma,Boston,"Boston, MA",United States,US,Americas,False,"1 Federal St., Floor 22, Suite C, Boston, MA 02110",,42.3588336,-71.0578303,fw_contact
+chennai-india,Chennai,"Chennai, India",India,IN,APAC,False,"Global Infocity, Block B, 40 MGR Road, Chennai 600 096",+91 44 6667 8040,13.0800915,80.2807978,fw_contact
+bangalore-india,Bangalore,"Bangalore, India",India,IN,APAC,False,"Campus 32, 5th floor, RMZ EcoWorld, Sarjapur, Marathahalli Outer Ring Road, Bhoganahalli Village, Varthur Hobli, Bengaluru East Taluk, Bengaluru — 560103",+91 44 6667 8040,12.9767936,77.590082,fw_contact
+hyderabad-india,Hyderabad,"Hyderabad, India",India,IN,APAC,False,"Sky Two, Wing A | 13th Floor, Prestige Sky Tech, ISB Road, Nanakramguda, Hyderabad, Telangana 500032",+91 44 6667 8072,17.360589,78.4740613,fw_contact
+paris-france,Paris,"Paris, France",France,FR,EMEA,False,"Freshworks SAS, 32 Avenue de l'Opéra, 2nd Floor, 75002 Paris, France",,48.8588897,2.320041,fw_contact
+utrecht-netherlands,Utrecht,"Utrecht, Netherlands",Netherlands,NL,EMEA,False,"Stationsplein 32, 3511 ED Utrecht",+31 85 001 3362,52.0841923,5.0988034,fw_contact
+london-uk,London,"London, UK",United Kingdom,GB,EMEA,False,"79 Hatton Garden, London EC1N 8JS",+44 8081 698 824,51.5074456,-0.1277653,fw_contact
+berlin-germany,Berlin,"Berlin, Germany",Germany,DE,EMEA,False,"Neue Grünstraße 17, 10179 Berlin",+49 305 884 9246,52.5173885,13.3951309,fw_contact
+sydney-australia,Sydney,"Sydney, Australia",Australia,AU,APAC,False,"135 King St, Suite 2126, Sydney NSW 2000, Australia",+61 1800 861 302,-33.8698439,151.2082848,fw_contact

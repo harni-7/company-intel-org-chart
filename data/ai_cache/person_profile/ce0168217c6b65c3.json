@@ -1,0 +1,39 @@
+{
+ "task": "person_profile",
+ "item_id": "pam-sergeeff",
+ "key": "ce0168217c6b65c3",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Pam Sergeeff\nTitles shown on the official leadership page: Chief Legal Officer and General Counsel\nGroups: Executive Team\n\nOfficial bio text:\nPam Sergeeff is the Chief Legal Officer and general counsel for Freshworks, where she leads the company’s worldwide legal organization, responsible for corporate legal strategy, governance, data protection, privacy, and compliance. Pam was most recently executive Vice President, general counsel, and chief compliance officer at TiVo. Before that, she was executive Vice President and general counsel at Rovi Corporation (which acquired TiVo in 2016) and previously held other senior legal roles at Macrovision and Veritas Software. Pam holds a B.A. in economics from UCLA and a J.D. from UC Berkeley School of Law.",
+ "response": {
+  "standard_designation": "Chief Legal Officer and General Counsel",
+  "designation_acronyms": [
+   "CLO"
+  ],
+  "role_category": "C-Suite Executive",
+  "function": "Legal & Compliance",
+  "seniority_tier": 2,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "TiVo",
+   "Rovi Corporation",
+   "Macrovision",
+   "Veritas Software"
+  ],
+  "education": [
+   {
+    "institution": "UCLA",
+    "degree": "B.A. in economics"
+   },
+   {
+    "institution": "UC Berkeley School of Law",
+    "degree": "J.D."
+   }
+  ],
+  "other_board_seats": [],
+  "bio_claimed_title": "Chief Legal Officer and general counsel",
+  "summary": "Pam Sergeeff leads Freshworks' worldwide legal organization as Chief Legal Officer and General Counsel. She was previously EVP, general counsel and chief compliance officer at TiVo."
+ }
+}

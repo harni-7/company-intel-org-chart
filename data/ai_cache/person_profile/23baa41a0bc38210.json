@@ -1,0 +1,25 @@
+{
+ "task": "person_profile",
+ "item_id": "girish-mathrubootham",
+ "key": "23baa41a0bc38210",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Girish Mathrubootham\nTitles shown on the official leadership page: none (bio has no visible card)\nGroups: none\n\nOfficial bio text:\nGirish Mathrubootham is the Founder and Executive Chairman of Freshworks. Within 10 years, with backing from leading investors including Accel, Sequoia, Tiger Global Management, and CapitalG, Girish took Freshworks from an idea to a leading software company listed on Nasdaq (FRSH).\nGirish served as CEO from 2010 to 2024. Under his leadership, Freshworks expanded its operations to 13 global locations to serve over 67,000 customers worldwide. He is also a prominent venture capital investor and advisor to over 60 companies. Girish is a founding member of SaaSBoomi, Asia’s largest community of founders and product builders, and a founding partner of Together Fund, a founder-first VC. Additionally, Girish founded FC Madras, a football academy with aspirations to be India’s most progressive finishing school for meritorious football talent.",
+ "response": {
+  "standard_designation": "Founder and Executive Chairman",
+  "designation_acronyms": [
+   "CEO"
+  ],
+  "role_category": "Founder",
+  "function": "Executive Leadership",
+  "seniority_tier": 1,
+  "joined_freshworks_year": 2010,
+  "previous_companies": [],
+  "education": [],
+  "other_board_seats": [],
+  "bio_claimed_title": "Founder and Executive Chairman",
+  "summary": "Girish Mathrubootham founded Freshworks and served as its CEO from 2010 to 2024, taking it to a Nasdaq listing. His bio describes him as Founder and Executive Chairman."
+ }
+}

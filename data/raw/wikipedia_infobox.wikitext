@@ -1,0 +1,36 @@
+{{Being merged from|Freshservice|discussion=Freshservice|date=November 2026}}
+{{Short description|Software company}}
+{{pp-protected|small=yes}}
+{{Infobox company
+| name             = Freshworks Inc.
+| logo             = Freshworks-vector-logo.svg
+| logo_size        = 200px
+| type             = [[Public company|Public]]
+| traded_as        = {{Nasdaq|FRSH}}
+| industry         = {{plainlist|
+*[[Technology]]
+*[[Information technology]]
+*[[Software development]]
+*[[Cloud computing]]}}
+| area_served      = Worldwide
+| founded          = {{Start date and age|2010}} in [[Chennai]], India (as Freshdesk)
+| founders         = {{unbulleted list |Girish Mathrubootham |Shan Krishnasamy}}
+| key_people       = {{plainlist|
+* Girish Mathrubootham ([[executive chairman]])
+* [[Dennis Woodside]] ([[president (corporate title)|president]] and [[CEO]])}}
+| hq_location      = [[San Mateo, California]], United States
+| products         = [[Customer relationship management]] (CRM) and [[IT service management]] (ITSM) tools
+| services         = [[Online office suite]], online business management tools
+| revenue          = {{increase}} {{US$|838.8 million|link=yes}} (2025)
+| operating_income = {{increase}} {{US$|13.2 million}} (2025)
+| net_income       = {{increase}} {{US$|183.7 million}} (2025)
+| assets           = {{US$|1.46 billion}} (2023)
+| equity           = {{US$|1.07 billion}} (2023)
+| num_employees    = ~5,300 (2025)
+| website          = {{URL|https://freshworks.com/}}
+| footnotes        = <ref>{{Cite web |url=https://www.sec.gov/ix?doc=/Archives/edgar/data/1544522/000154452224000012/frsh-20251231.htm |title=2025 Annual Report (Form 10-K) |date=February 10, 2026 |publisher=U.S. Securities and Exchange Commission}}</ref>
+}}
+'''Freshworks Inc.''' is a cloud-based [[software-as-a-service]] company, founded in 2010 in [[Chennai]], India.<ref name="Reuters234">{{cite news|title=Salesforce rival Freshworks aims for nearly $9 bln valuation in U.S. IPO|url=https://www.reuters.com/technology/salesforce-rival-freshworks-aims-nearly-9-bln-valuation-us-ipo-2021-09-13/|website=Reuters|date=13 September 2021 |publisher=September 13, 2021|accessdate=2023-02-13}}</ref><ref name="Forbes India3455">{{cite web|last1=RAJIV SINGH|title=Accel India: Decoding Founders' Mentality To Spin Success|url=https://www.forbesindia.com/article/vc-and-pe-special/accel-india-decoding-founders-mentality-to-spin-success/65759/1|website=Forbes India|publisher=Jan 18, 2021|accessdate=2023-02-13}}</ref> The company provides cloud-based tools for [[customer relationship management]] (CRM), [[IT service management]] (ITSM), and e-commerce marketing. 
+
+In its initial public offering, Freshworks raised $1.03 billion<ref name="Forbes">{{cite web|url=https://www.forbes.com/sites/anuraghunathan/2021/09/24/nasdaq-listing-of-freshworks-creates-windfall-for-indian-founder-and-hundreds-of-employees/?sh=6c2f0d9b4607|title=Nasdaq Listing Of Freshworks Creates Windfall For Indian Founder And Hundreds Of Employees|author=
+Anu Raghunathan|date=September 24, 2021|work=[[Forbes.com]]|accessdate=September 25, 2021}}</ref><ref>{{cite web |url=https://finance.yahoo.com/news/freshworks-good-ipo-success-olympics-072606760.html |title=Freshworks will make good on its IPO success with an Olympics-style work ethos |publisher=[[Yahoo! Finance]]|date=September 23, 2021 |accessdate=September 25, 2021}}</ref> following earlier funding rounds from venture capital firms such as [[Accel (company)|Accel]] and Google's venture capital fund, [[CapitalG]].<ref>{{cite web |url=https://www.reuters.com/technology/salesforce-rival-freshworks-aims-nearly-9-bln-valuation-us-ipo-2021-09-13/ |title=Salesforce rival Freshworks aims for nearly $9 bln valuation in U.S. IPO |publisher=[[Reuters]]|date=September 13, 2021 |accessdate=September 25, 2021}}</ref><ref>{{Cite web|title=Accel India: Decoding Founders' Mentality To Spin Success|url=https://www.forbesindia.com/article/vc-and-pe-special/accel-india-decoding-founders-mentality-to-spin-success/65759/1|access-date=2021-02-07|website=[[Forbes India]]|language=en}}</ref>

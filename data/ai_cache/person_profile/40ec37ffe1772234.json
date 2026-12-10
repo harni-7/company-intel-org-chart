@@ -1,0 +1,33 @@
+{
+ "task": "person_profile",
+ "item_id": "zachary-nelson",
+ "key": "40ec37ffe1772234",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Zachary Nelson\nTitles shown on the official leadership page: none (bio has no visible card)\nGroups: none\n\nOfficial bio text:\nZachary Nelson was previously the CEO at NetSuite, a business management software company that was acquired by Oracle Corporation, a computer technology company, in November 2016. Zachary also serves on the board of directors of PagerDuty, an incident management platform company, and privately held Acumatica, an enterprise resource planning software company. He holds a B.S. in Biological Sciences and an M.A. in Anthropology from Stanford University.",
+ "response": {
+  "standard_designation": "Director (role not stated in bio)",
+  "designation_acronyms": [],
+  "role_category": "Independent Director",
+  "function": "Board Governance",
+  "seniority_tier": 3,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "NetSuite"
+  ],
+  "education": [
+   {
+    "institution": "Stanford University",
+    "degree": "B.S. in Biological Sciences and M.A. in Anthropology"
+   }
+  ],
+  "other_board_seats": [
+   "PagerDuty",
+   "Acumatica"
+  ],
+  "bio_claimed_title": null,
+  "summary": "Zachary Nelson is the former CEO of NetSuite, which Oracle acquired in 2016. His bio does not state a current Freshworks role."
+ }
+}

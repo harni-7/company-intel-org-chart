@@ -1,0 +1,41 @@
+{
+ "task": "person_profile",
+ "item_id": "barry-padgett",
+ "key": "4ad2fda4386e28a1",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Barry Padgett\nTitles shown on the official leadership page: Independent Director\nGroups: Board of Directors\n\nOfficial bio text:\nBarry Padgett is currently the president and chief operating officer of SentinelOne. He previously served as chief growth officer at SentinelOne and CEO of Amperity, a data unification business. He also served as the Chief Revenue Officer of Stripe and as President of SAP. He holds a B.S. in Applied Mathematics from Union College, an M.B.A. from the University of New South Wales, and an M.S. in Software Engineering from the University of Oxford.",
+ "response": {
+  "standard_designation": "Independent Director",
+  "designation_acronyms": [],
+  "role_category": "Independent Director",
+  "function": "Board Governance",
+  "seniority_tier": 3,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "SentinelOne",
+   "Amperity",
+   "Stripe",
+   "SAP"
+  ],
+  "education": [
+   {
+    "institution": "Union College",
+    "degree": "B.S. in Applied Mathematics"
+   },
+   {
+    "institution": "University of New South Wales",
+    "degree": "M.B.A."
+   },
+   {
+    "institution": "University of Oxford",
+    "degree": "M.S. in Software Engineering"
+   }
+  ],
+  "other_board_seats": [],
+  "bio_claimed_title": null,
+  "summary": "Barry Padgett is an independent director and President and COO of SentinelOne. He was previously CEO of Amperity, CRO of Stripe and President of SAP."
+ }
+}

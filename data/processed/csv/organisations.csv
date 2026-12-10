@@ -1,0 +1,86 @@
+org_id,name,org_type,source_id,linked_people
+crowdstrike,CrowdStrike,Board affiliation,fw_leadership,3
+sap,SAP,Former employer,fw_leadership,3
+adobe,Adobe,Former employer,fw_leadership,2
+dropbox,Dropbox,Former employer,fw_leadership,2
+salesforce,Salesforce,Former employer,fw_leadership,2
+servicenow,ServiceNow,Board affiliation,fw_leadership,2
+abbvie,AbbVie,Board affiliation,fw_leadership,1
+accel,Accel,Investor (Venture Capital),wikipedia,1
+accenture,Accenture,Former employer,fw_leadership,1
+acumatica,Acumatica,Board affiliation,fw_leadership,1
+airtable,Airtable,Former employer,fw_leadership,1
+amazon-books,Amazon Books,Former employer,fw_leadership,1
+american-red-cross,American Red Cross,Board affiliation,fw_leadership,1
+amperity,Amperity,Former employer,fw_leadership,1
+appdynamics,AppDynamics,Former employer,fw_leadership,1
+attentive-mobile,Attentive Mobile,Board affiliation,fw_leadership,1
+austin-investment-advisors,Austin Investment Advisors,Former employer,fw_leadership,1
+bmc-helix,BMC Helix,Former employer,fw_leadership,1
+benefitfocus,Benefitfocus,Board affiliation,fw_leadership,1
+blackline,BlackLine,Board affiliation,fw_leadership,1
+boys-girls-club-of-the-peninsula,Boys & Girls Club of the Peninsula,Board affiliation,fw_leadership,1
+ca-technologies,CA Technologies,Former employer,fw_leadership,1
+cloudflare,Cloudflare,Former employer,fw_leadership,1
+compass,Compass,Board affiliation,fw_leadership,1
+coupa-software,Coupa Software,Former employer,fw_leadership,1
+directv,DIRECTV,Former employer,fw_leadership,1
+deloitte-touche-llp,Deloitte & Touche LLP,Former employer,fw_leadership,1
+docusign,DocuSign,Former employer,fw_leadership,1
+domo,Domo,Former employer,fw_leadership,1
+duck-creek-technologies,Duck Creek Technologies,Board affiliation,fw_leadership,1
+eqt-partners,EQT Partners,Former employer,fw_leadership,1
+f5,F5,Former employer,fw_leadership,1
+gartner,Gartner,Former employer,fw_leadership,1
+google,Google,Former employer,fw_leadership,1
+grafana-labs,Grafana Labs,Board affiliation,fw_leadership,1
+hinge-health,Hinge Health,Board affiliation,fw_leadership,1
+hughes-electronics-corporation,Hughes Electronics Corporation,Former employer,fw_leadership,1
+klaviyo,Klaviyo,Former employer,fw_leadership,1
+lightspeed-commerce,Lightspeed Commerce,Former employer,fw_leadership,1
+linkedin,LinkedIn,Former employer,fw_leadership,1
+macrovision,Macrovision,Former employer,fw_leadership,1
+marketo,Marketo,Former employer,fw_leadership,1
+matillion,Matillion,Former employer,fw_leadership,1
+medallia,Medallia,Former employer,fw_leadership,1
+microsoft,Microsoft,Former employer,fw_leadership,1
+mixpanel,Mixpanel,Former employer,fw_leadership,1
+motorola-mobility,Motorola Mobility,Former employer,fw_leadership,1
+move-networks,Move Networks,Former employer,fw_leadership,1
+netapp,NetApp,Former employer,fw_leadership,1
+netsuite,NetSuite,Former employer,fw_leadership,1
+oanda,Oanda,Board affiliation,fw_leadership,1
+oracle,Oracle,Former employer,fw_leadership,1
+owlet,Owlet,Former employer,fw_leadership,1
+pagerduty,PagerDuty,Board affiliation,fw_leadership,1
+plaid,Plaid,Former employer,fw_leadership,1
+pure-storage,Pure Storage,Former employer,fw_leadership,1
+rainier-valley-food-bank,Rainier Valley Food Bank,Board affiliation,fw_leadership,1
+recommind,Recommind,Former employer,fw_leadership,1
+rovi-corporation,Rovi Corporation,Former employer,fw_leadership,1
+seismic,Seismic,Board affiliation,fw_leadership,1
+sentinelone,SentinelOne,Former employer,fw_leadership,1
+siebel-systems,Siebel Systems,Former employer,fw_leadership,1
+spotnana,Spotnana,Former employer,fw_leadership,1
+stripe,Stripe,Former employer,fw_leadership,1
+theta-lake,Theta Lake,Board affiliation,fw_leadership,1
+tivo,TiVo,Former employer,fw_leadership,1
+tripwire,Tripwire,Former employer,fw_leadership,1
+united-way-of-king-county,United Way of King County,Board affiliation,fw_leadership,1
+veritas-software,Veritas Software,Former employer,fw_leadership,1
+verizon-communications,Verizon Communications,Board affiliation,fw_leadership,1
+yellowbrick-data,Yellowbrick Data,Board affiliation,fw_leadership,1
+you-com,You.com,Former employer,fw_leadership,1
+zuora,Zuora,Former employer,fw_leadership,1
+servis-ai,servis.ai,Former employer,fw_leadership,1
+1click-io,1CLICK.io,Acquired company,wikipedia,0
+capitalg,CapitalG,Investor (Corporate VC),wikipedia,0
+device42,Device42,Acquired company,wikipedia,0
+firehydrant,FireHydrant,Acquired company,wikipedia,0
+frilp,Frilp,Acquired company,wikipedia,0
+intercom,Intercom,Comparable company,wikipedia,0
+konotor,Konotor,Acquired company,wikipedia,0
+liveperson,LivePerson,Comparable company,wikipedia,0
+sequoia-capital,Sequoia Capital,Investor (Venture Capital),wikipedia,0
+tiger-global-management,Tiger Global Management,Investor (Growth Equity / Hedge Fund),wikipedia,0
+zendesk,Zendesk,Comparable company,wikipedia,0

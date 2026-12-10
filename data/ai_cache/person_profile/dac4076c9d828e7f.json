@@ -1,0 +1,42 @@
+{
+ "task": "person_profile",
+ "item_id": "dennis-woodside",
+ "key": "dac4076c9d828e7f",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Dennis Woodside\nTitles shown on the official leadership page: CEO and President; Director\nGroups: Executive Team; Board of Directors\n\nOfficial bio text:\nDennis Woodside is the CEO and President of Freshworks. He joined Freshworks as President in 2022. Dennis has spent more than two decades at innovative companies in Silicon Valley. Previous roles include Chief Operating Officer of Dropbox and sales and strategy leadership roles at Google for more than 10 years, including CEO of Motorola Mobility after Google acquired the company. \nDennis serves on the board of the Boys & Girls Club of the Peninsula in California and previously served on the boards of the American Red Cross and ServiceNow. Dennis holds a B.S. in Industrial Relations from Cornell University and a J.D. from Stanford Law School.",
+ "response": {
+  "standard_designation": "Chief Executive Officer and President",
+  "designation_acronyms": [
+   "CEO"
+  ],
+  "role_category": "CEO",
+  "function": "Executive Leadership",
+  "seniority_tier": 1,
+  "joined_freshworks_year": 2022,
+  "previous_companies": [
+   "Dropbox",
+   "Google",
+   "Motorola Mobility"
+  ],
+  "education": [
+   {
+    "institution": "Cornell University",
+    "degree": "B.S. in Industrial Relations"
+   },
+   {
+    "institution": "Stanford Law School",
+    "degree": "J.D."
+   }
+  ],
+  "other_board_seats": [
+   "Boys & Girls Club of the Peninsula",
+   "American Red Cross",
+   "ServiceNow"
+  ],
+  "bio_claimed_title": "CEO and President",
+  "summary": "Dennis Woodside is CEO and President of Freshworks, which he joined as President in 2022. He was previously COO of Dropbox and spent over 10 years at Google, including as CEO of Motorola Mobility."
+ }
+}

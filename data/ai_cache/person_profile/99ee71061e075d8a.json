@@ -1,0 +1,39 @@
+{
+ "task": "person_profile",
+ "item_id": "roxanne-austin",
+ "key": "99ee71061e075d8a",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Roxanne S. Austin\nTitles shown on the official leadership page: Chairperson of the Board\nGroups: Board of Directors\n\nOfficial bio text:\nRoxanne S. Austin is the President and CEO of Austin Investment Advisors, a private investment and consulting firm. Until 2023, Roxanne chaired the U.S. Mid-Market Investment Advisors Committee of EQT Partners, an investment organization. Roxanne has also served as the President and CEO of Move Networks, Inc., President and CEO of DIRECTV, Inc., EVP and CFO of Hughes Electronics Corporation, and partner at Deloitte & Touche LLP. Currently, she serves on the boards of directors of Verizon Communications, CrowdStrike, and AbbVie. Roxanne holds a B.B.A. in Accounting and Business Administration from the University of Texas at San Antonio.",
+ "response": {
+  "standard_designation": "Chairperson of the Board",
+  "designation_acronyms": [],
+  "role_category": "Board Chair",
+  "function": "Board Governance",
+  "seniority_tier": 1,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "Austin Investment Advisors",
+   "EQT Partners",
+   "Move Networks",
+   "DIRECTV",
+   "Hughes Electronics Corporation",
+   "Deloitte & Touche LLP"
+  ],
+  "education": [
+   {
+    "institution": "University of Texas at San Antonio",
+    "degree": "B.B.A. in Accounting and Business Administration"
+   }
+  ],
+  "other_board_seats": [
+   "Verizon Communications",
+   "CrowdStrike",
+   "AbbVie"
+  ],
+  "bio_claimed_title": null,
+  "summary": "Roxanne S. Austin chairs the Freshworks board and is President and CEO of Austin Investment Advisors. She is a former CEO of DIRECTV and sits on the boards of Verizon, CrowdStrike and AbbVie."
+ }
+}

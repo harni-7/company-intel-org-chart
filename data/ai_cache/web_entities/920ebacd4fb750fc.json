@@ -1,0 +1,168 @@
+{
+ "task": "web_entities",
+ "item_id": "freshworks",
+ "key": "920ebacd4fb750fc",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract founders, founding year/city, former company names, acquisitions, investors, competitors (the 'See also' list names comparable companies) and a dated timeline of events from this Wikipedia article about Freshworks.\n\nInfobox:\n{\n \"name\": \"Freshworks Inc.\",\n \"logo\": \"Freshworks-vector-logo.svg\",\n \"logo_size\": \"200px\",\n \"type\": \"Public\",\n \"traded_as\": \"Nasdaq: FRSH\",\n \"industry\": \"Technology; Information technology; Software development; Cloud computing\",\n \"area_served\": \"Worldwide\",\n \"founded\": \"2010 in Chennai, India (as Freshdesk)\",\n \"founders\": \"Girish Mathrubootham; Shan Krishnasamy\",\n \"key_people\": \"Girish Mathrubootham (executive chairman); Dennis Woodside (president and CEO)\",\n \"hq_location\": \"San Mateo, California, United States\",\n \"products\": \"Customer relationship management (CRM) and IT service management (ITSM) tools\",\n \"services\": \"Online office suite, online business management tools\",\n \"revenue\": \"US$ 838.8 million (2025)\",\n \"operating_income\": \"US$ 13.2 million (2025)\",\n \"net_income\": \"US$ 183.7 million (2025)\",\n \"assets\": \"US$ 1.46 billion (2023)\",\n \"equity\": \"US$ 1.07 billion (2023)\",\n \"num_employees\": \"~5,300 (2025)\",\n \"website\": \"https://freshworks.com/\",\n \"footnotes\": \"\"\n}\n\nArticle text:\nFreshworks Inc. is a cloud-based software-as-a-service company, founded in 2010 in Chennai, India. The company provides cloud-based tools for customer relationship management (CRM), IT service management (ITSM), and e-commerce marketing. \nIn its initial public offering, Freshworks raised $1.03 billion following earlier funding rounds from venture capital firms such as Accel and Google's venture capital fund, CapitalG.\n\n\n== History ==\nFreshworks was founded in 2010 by former Zoho employees Girish Mathrubootham and Shan Krishnasamy in Chennai, India, as Freshdesk. The company moved their headquarters to San Mateo, California, in 2018. The company focuses on developing cloud-based customer service software and has undergone multiple rounds of funding from investors such as Accel, Tiger Global Management, and Sequoia Capital.\nFreshworks acquired three other companies, 1CLICK.io, Konotor, and Frilp, in 2015. In 2016, the company launched its second product, Freshsales, a customer relationship management (CRM) software.\nIn 2014, it launched Freshservice, an ITSM that offers software and hardware asset management, incident management, and service request tracking services.\nIn 2017, Freshdesk changed its name to Freshworks Inc. \nIn 2020 Zoho accused Freshworks of stealing Zoho's intellectual property, and the lawsuit was settled in 2021.\nFreshworks acquired Device42, an American IT-management firm, for $230 million in May 2024. In the same month, Mathrubootham transitioned to the role of executive chairman, with Dennis Woodside succeeding him as CEO.\nIn December 2025, Freshworks agreed to acquire FireHydrant, an incident management platform powered by artificial intelligence, to expand its IT service management portfolio; the acquisition closed in January 2026. Freshworks reported 2025 as its first GAAP-profitable year, with net income of $183.7 million on revenue of $838.8 million.\nIn March 2026, the company appointed Ian Tickle as chief revenue officer.\nIn April 2026, the company introduced a new product called ITAM (short for \"IT Asset Management\"), which manages a company's entire technology stack. It replaced their existing tool, now renamed \"IT Asset Management- Classic\", and was made available to a part of the company's userbase.\n\n\n== See also ==\nIntercom, Inc.\nLivePerson\nText\nZendesk\n\n\n== References ==",
+ "response": {
+  "founders": [
+   "Girish Mathrubootham",
+   "Shan Krishnasamy"
+  ],
+  "founded_year": 2010,
+  "founded_city": "Chennai",
+  "former_names": [
+   "Freshdesk"
+  ],
+  "acquisitions": [
+   {
+    "company": "1CLICK.io",
+    "year": 2015,
+    "description": null,
+    "deal_value": null
+   },
+   {
+    "company": "Konotor",
+    "year": 2015,
+    "description": null,
+    "deal_value": null
+   },
+   {
+    "company": "Frilp",
+    "year": 2015,
+    "description": null,
+    "deal_value": null
+   },
+   {
+    "company": "Device42",
+    "year": 2024,
+    "description": "American IT-management firm",
+    "deal_value": "$230 million"
+   },
+   {
+    "company": "FireHydrant",
+    "year": 2026,
+    "description": "Incident management platform powered by artificial intelligence; agreed December 2025, closed January 2026",
+    "deal_value": null
+   }
+  ],
+  "investors": [
+   {
+    "name": "Accel",
+    "investor_type": "Venture Capital"
+   },
+   {
+    "name": "CapitalG",
+    "investor_type": "Corporate VC"
+   },
+   {
+    "name": "Tiger Global Management",
+    "investor_type": "Growth Equity / Hedge Fund"
+   },
+   {
+    "name": "Sequoia Capital",
+    "investor_type": "Venture Capital"
+   }
+  ],
+  "competitors": [
+   "Intercom",
+   "LivePerson",
+   "Zendesk"
+  ],
+  "timeline": [
+   {
+    "year": 2010,
+    "month": null,
+    "category": "Founding",
+    "description": "Founded in Chennai, India as Freshdesk by Girish Mathrubootham and Shan Krishnasamy"
+   },
+   {
+    "year": 2014,
+    "month": null,
+    "category": "Product Launch",
+    "description": "Launched Freshservice, an ITSM product"
+   },
+   {
+    "year": 2015,
+    "month": null,
+    "category": "Acquisition",
+    "description": "Acquired 1CLICK.io, Konotor and Frilp"
+   },
+   {
+    "year": 2016,
+    "month": null,
+    "category": "Product Launch",
+    "description": "Launched Freshsales, its CRM product"
+   },
+   {
+    "year": 2017,
+    "month": null,
+    "category": "Rebrand",
+    "description": "Freshdesk changed its name to Freshworks Inc."
+   },
+   {
+    "year": 2018,
+    "month": null,
+    "category": "Headquarters",
+    "description": "Headquarters moved to San Mateo, California"
+   },
+   {
+    "year": 2020,
+    "month": null,
+    "category": "Legal",
+    "description": "Zoho accused Freshworks of stealing its intellectual property"
+   },
+   {
+    "year": 2021,
+    "month": null,
+    "category": "Legal",
+    "description": "Zoho lawsuit settled"
+   },
+   {
+    "year": 2024,
+    "month": "May",
+    "category": "Acquisition",
+    "description": "Acquired Device42 for $230 million"
+   },
+   {
+    "year": 2024,
+    "month": "May",
+    "category": "Leadership",
+    "description": "Girish Mathrubootham became executive chairman; Dennis Woodside succeeded him as CEO"
+   },
+   {
+    "year": 2025,
+    "month": "December",
+    "category": "Acquisition",
+    "description": "Agreed to acquire FireHydrant"
+   },
+   {
+    "year": 2025,
+    "month": null,
+    "category": "Financial",
+    "description": "First GAAP-profitable year: net income $183.7 million on revenue $838.8 million"
+   },
+   {
+    "year": 2026,
+    "month": "January",
+    "category": "Acquisition",
+    "description": "FireHydrant acquisition closed"
+   },
+   {
+    "year": 2026,
+    "month": "March",
+    "category": "Leadership",
+    "description": "Ian Tickle appointed chief revenue officer"
+   },
+   {
+    "year": 2026,
+    "month": "April",
+    "category": "Product Launch",
+    "description": "Introduced ITAM (IT Asset Management)"
+   }
+  ]
+ }
+}

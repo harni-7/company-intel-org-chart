@@ -1,0 +1,766 @@
+{
+  "model": "claude-opus-5-5",
+  "people": {
+    "dennis-woodside": {
+      "standard_designation": "Chief Executive Officer and President",
+      "designation_acronyms": [
+        "CEO"
+      ],
+      "role_category": "CEO",
+      "function": "Executive Leadership",
+      "seniority_tier": 1,
+      "joined_freshworks_year": 2022,
+      "previous_companies": [
+        "Dropbox",
+        "Google",
+        "Motorola Mobility"
+      ],
+      "education": [
+        {
+          "institution": "Cornell University",
+          "degree": "B.S. in Industrial Relations"
+        },
+        {
+          "institution": "Stanford Law School",
+          "degree": "J.D."
+        }
+      ],
+      "other_board_seats": [
+        "Boys & Girls Club of the Peninsula",
+        "American Red Cross",
+        "ServiceNow"
+      ],
+      "bio_claimed_title": "CEO and President",
+      "summary": "Dennis Woodside is CEO and President of Freshworks, which he joined as President in 2022. He was previously COO of Dropbox and spent over 10 years at Google, including as CEO of Motorola Mobility."
+    },
+    "kady-srinivasan": {
+      "standard_designation": "Chief Marketing Officer",
+      "designation_acronyms": [
+        "CMO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Marketing",
+      "seniority_tier": 2,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "You.com",
+        "Lightspeed Commerce",
+        "Dropbox",
+        "Klaviyo",
+        "Owlet"
+      ],
+      "education": [
+        {
+          "institution": "Bangalore University",
+          "degree": "Computer science degree"
+        },
+        {
+          "institution": "UNC Chapel Hill",
+          "degree": "MBA"
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": "Chief Marketing Officer",
+      "summary": "Kady Srinivasan is Chief Marketing Officer of Freshworks and was previously CMO of You.com and Lightspeed Commerce. She helped steer Dropbox, Klaviyo and Owlet to IPOs."
+    },
+    "tyler-sloat": {
+      "standard_designation": "Chief Financial Officer and Chief Operating Officer",
+      "designation_acronyms": [
+        "CFO",
+        "COO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Finance & Operations",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2020,
+      "previous_companies": [
+        "Zuora",
+        "NetApp",
+        "Siebel Systems"
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "MBA"
+        },
+        {
+          "institution": "Boston College",
+          "degree": "B.A."
+        }
+      ],
+      "other_board_seats": [
+        "Hinge Health",
+        "Oanda",
+        "Compass"
+      ],
+      "bio_claimed_title": "Chief Financial Officer and Chief Operating Officer",
+      "summary": "Tyler Sloat joined Freshworks as CFO in 2020, guided its 2021 Nasdaq IPO and became CFO and COO in 2024. He was previously CFO of Zuora for nearly a decade."
+    },
+    "enrique-ortegon": {
+      "standard_designation": "Interim Global Revenue Officer",
+      "designation_acronyms": [
+        "CRO"
+      ],
+      "role_category": "Interim Executive",
+      "function": "Sales & Revenue",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2025,
+      "previous_companies": [
+        "DocuSign",
+        "Salesforce"
+      ],
+      "education": [
+        {
+          "institution": "Stanford Graduate School of Business",
+          "degree": "MBA"
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": "Interim Chief Revenue Officer",
+      "summary": "Enrique Ortegon leads Freshworks' global go-to-market organization on an interim basis since November 2026, after joining in October 2025 as SVP and GM of Americas Field Sales. He previously held roles at DocuSign and Salesforce."
+    },
+    "johanna-jackman": {
+      "standard_designation": "Chief People Officer",
+      "designation_acronyms": [
+        "CPO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "People & HR",
+      "seniority_tier": 2,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "Airtable",
+        "Pure Storage",
+        "LinkedIn"
+      ],
+      "education": [
+        {
+          "institution": "Queensland University of Technology",
+          "degree": "Bachelor of Business"
+        }
+      ],
+      "other_board_seats": [
+        "Grafana Labs"
+      ],
+      "bio_claimed_title": "Chief People Officer",
+      "summary": "Johanna Jackman is Chief People Officer, responsible for Freshworks' global HR strategy and operations. She was previously CPO at Airtable, CHRO at Pure Storage and VP of HR at LinkedIn."
+    },
+    "murali-swaminathan": {
+      "standard_designation": "Chief Technology Officer",
+      "designation_acronyms": [
+        "CTO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Technology & Engineering",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2024,
+      "previous_companies": [
+        "ServiceNow",
+        "Recommind",
+        "CA Technologies"
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "Master's in Software Engineering Management"
+        },
+        {
+          "institution": "Annamalai University",
+          "degree": "Bachelor's in electronics and instrumentation"
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": "Chief Technology Officer",
+      "summary": "Murali Swaminathan joined Freshworks as CTO in September 2024 and leads its global engineering and architecture teams. He has over 30 years in software engineering, including leadership roles at ServiceNow, Recommind and CA Technologies."
+    },
+    "pam-sergeeff": {
+      "standard_designation": "Chief Legal Officer and General Counsel",
+      "designation_acronyms": [
+        "CLO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Legal & Compliance",
+      "seniority_tier": 2,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "TiVo",
+        "Rovi Corporation",
+        "Macrovision",
+        "Veritas Software"
+      ],
+      "education": [
+        {
+          "institution": "UCLA",
+          "degree": "B.A. in economics"
+        },
+        {
+          "institution": "UC Berkeley School of Law",
+          "degree": "J.D."
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": "Chief Legal Officer and general counsel",
+      "summary": "Pam Sergeeff leads Freshworks' worldwide legal organization as Chief Legal Officer and General Counsel. She was previously EVP, general counsel and chief compliance officer at TiVo."
+    },
+    "alex-glanz": {
+      "standard_designation": "Chief Strategy Officer",
+      "designation_acronyms": [
+        "CSO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Strategy & Corporate Development",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2024,
+      "previous_companies": [
+        "Medallia"
+      ],
+      "education": [
+        {
+          "institution": "UCLA Anderson",
+          "degree": "MBA"
+        },
+        {
+          "institution": "McGill University",
+          "degree": "Bachelor of Commerce"
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": "Chief Strategy Officer",
+      "summary": "Alex Glanz is Chief Strategy Officer, responsible for corporate strategy, corporate development and strategic partnerships since joining in 2024. He was previously EVP of Strategy and Corporate Development at Medallia."
+    },
+    "ryan-manning": {
+      "standard_designation": "Chief Product and Technology Officer",
+      "designation_acronyms": [
+        "CPTO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Product",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2026,
+      "previous_companies": [
+        "BMC Helix",
+        "Coupa Software",
+        "servis.ai"
+      ],
+      "education": [
+        {
+          "institution": "San Diego State University",
+          "degree": "B.S. in Business Administration"
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": "Chief Product and Technology Officer",
+      "summary": "Ryan Manning joined Freshworks in August 2026 as Chief Product and Technology Officer, leading global product and engineering. He was previously SVP and Chief Product Officer at BMC Helix."
+    },
+    "roxanne-austin": {
+      "standard_designation": "Chairperson of the Board",
+      "designation_acronyms": [],
+      "role_category": "Board Chair",
+      "function": "Board Governance",
+      "seniority_tier": 1,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "Austin Investment Advisors",
+        "EQT Partners",
+        "Move Networks",
+        "DIRECTV",
+        "Hughes Electronics Corporation",
+        "Deloitte & Touche LLP"
+      ],
+      "education": [
+        {
+          "institution": "University of Texas at San Antonio",
+          "degree": "B.B.A. in Accounting and Business Administration"
+        }
+      ],
+      "other_board_seats": [
+        "Verizon Communications",
+        "CrowdStrike",
+        "AbbVie"
+      ],
+      "bio_claimed_title": null,
+      "summary": "Roxanne S. Austin chairs the Freshworks board and is President and CEO of Austin Investment Advisors. She is a former CEO of DIRECTV and sits on the boards of Verizon, CrowdStrike and AbbVie."
+    },
+    "johanna-flower": {
+      "standard_designation": "Independent Director",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "CrowdStrike"
+      ],
+      "education": [
+        {
+          "institution": "Brighton University",
+          "degree": "B.A. in Business Administration"
+        }
+      ],
+      "other_board_seats": [
+        "CrowdStrike",
+        "Theta Lake",
+        "Seismic",
+        "Yellowbrick Data"
+      ],
+      "bio_claimed_title": null,
+      "summary": "Johanna Flower is an independent director and former Chief Marketing Officer of CrowdStrike. She serves on the boards of CrowdStrike, Theta Lake, Seismic and Yellowbrick Data."
+    },
+    "sameer-gandhi": {
+      "standard_designation": "Independent Director",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "Accel"
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "B.S. and M.S. in electrical engineering and computer science"
+        },
+        {
+          "institution": "Stanford Graduate School of Business",
+          "degree": "M.B.A."
+        }
+      ],
+      "other_board_seats": [
+        "CrowdStrike"
+      ],
+      "bio_claimed_title": null,
+      "summary": "Sameer Gandhi is an independent director and a partner at the venture capital firm Accel. He also serves on the board of CrowdStrike."
+    },
+    "randy-gottfried": {
+      "standard_designation": "Independent Director",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "AppDynamics"
+      ],
+      "education": [
+        {
+          "institution": "University of Michigan",
+          "degree": "B.B.A. in Accounting"
+        },
+        {
+          "institution": "Kellogg School of Management",
+          "degree": "M.B.A. in Strategy and Marketing"
+        }
+      ],
+      "other_board_seats": [
+        "Attentive Mobile"
+      ],
+      "bio_claimed_title": null,
+      "summary": "Randy Gottfried is an independent director and former CFO of AppDynamics. He serves on the board of Attentive Mobile."
+    },
+    "barry-padgett": {
+      "standard_designation": "Independent Director",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "SentinelOne",
+        "Amperity",
+        "Stripe",
+        "SAP"
+      ],
+      "education": [
+        {
+          "institution": "Union College",
+          "degree": "B.S. in Applied Mathematics"
+        },
+        {
+          "institution": "University of New South Wales",
+          "degree": "M.B.A."
+        },
+        {
+          "institution": "University of Oxford",
+          "degree": "M.S. in Software Engineering"
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": null,
+      "summary": "Barry Padgett is an independent director and President and COO of SentinelOne. He was previously CEO of Amperity, CRO of Stripe and President of SAP."
+    },
+    "frank-pelzer": {
+      "standard_designation": "Independent Director",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "Spotnana",
+        "SAP"
+      ],
+      "education": [
+        {
+          "institution": "Dartmouth College",
+          "degree": "B.A."
+        },
+        {
+          "institution": "Tuck School of Business",
+          "degree": "M.B.A."
+        }
+      ],
+      "other_board_seats": [
+        "Duck Creek Technologies",
+        "Benefitfocus"
+      ],
+      "bio_claimed_title": null,
+      "summary": "Frank Pelzer is an independent director and COO of Spotnana. He previously led the Cloud Business Group at SAP as president and COO."
+    },
+    "jennifer-taylor": {
+      "standard_designation": "Independent Director",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "Mixpanel",
+        "Plaid",
+        "Cloudflare",
+        "Salesforce"
+      ],
+      "education": [
+        {
+          "institution": "Brown University",
+          "degree": "B.A. in public policy"
+        },
+        {
+          "institution": "Harvard Business School",
+          "degree": "M.B.A."
+        }
+      ],
+      "other_board_seats": [],
+      "bio_claimed_title": null,
+      "summary": "Jennifer Taylor is an independent director and CEO of Mixpanel. She was previously president of Plaid and held product leadership roles at Cloudflare and Salesforce."
+    },
+    "zachary-nelson": {
+      "standard_designation": "Director (role not stated in bio)",
+      "designation_acronyms": [],
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "seniority_tier": 3,
+      "joined_freshworks_year": null,
+      "previous_companies": [
+        "NetSuite"
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "B.S. in Biological Sciences and M.A. in Anthropology"
+        }
+      ],
+      "other_board_seats": [
+        "PagerDuty",
+        "Acumatica"
+      ],
+      "bio_claimed_title": null,
+      "summary": "Zachary Nelson is the former CEO of NetSuite, which Oracle acquired in 2016. His bio does not state a current Freshworks role."
+    },
+    "girish-mathrubootham": {
+      "standard_designation": "Founder and Executive Chairman",
+      "designation_acronyms": [
+        "CEO"
+      ],
+      "role_category": "Founder",
+      "function": "Executive Leadership",
+      "seniority_tier": 1,
+      "joined_freshworks_year": 2010,
+      "previous_companies": [],
+      "education": [],
+      "other_board_seats": [],
+      "bio_claimed_title": "Founder and Executive Chairman",
+      "summary": "Girish Mathrubootham founded Freshworks and served as its CEO from 2010 to 2024, taking it to a Nasdaq listing. His bio describes him as Founder and Executive Chairman."
+    },
+    "mika-yamamoto": {
+      "standard_designation": "Chief Integrated Customer Growth Officer",
+      "designation_acronyms": [],
+      "role_category": "C-Suite Executive",
+      "function": "Marketing",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2023,
+      "previous_companies": [
+        "F5",
+        "Marketo",
+        "Adobe",
+        "SAP",
+        "Amazon Books",
+        "Microsoft",
+        "Gartner",
+        "Accenture"
+      ],
+      "education": [
+        {
+          "institution": "Queen’s University",
+          "degree": "B.A. in commerce"
+        }
+      ],
+      "other_board_seats": [
+        "BlackLine",
+        "Rainier Valley Food Bank",
+        "United Way of King County"
+      ],
+      "bio_claimed_title": "Chief Integrated Customer Growth Officer",
+      "summary": "Mika Yamamoto joined Freshworks in November 2023 as Chief Integrated Customer Growth Officer. She was previously EVP and chief customer engagement and marketing officer at F5."
+    },
+    "ian-tickle": {
+      "standard_designation": "Chief Revenue Officer",
+      "designation_acronyms": [
+        "CRO"
+      ],
+      "role_category": "C-Suite Executive",
+      "function": "Sales & Revenue",
+      "seniority_tier": 2,
+      "joined_freshworks_year": 2024,
+      "previous_companies": [
+        "Domo",
+        "Oracle",
+        "Matillion",
+        "Adobe",
+        "Tripwire"
+      ],
+      "education": [],
+      "other_board_seats": [],
+      "bio_claimed_title": "Chief Revenue Officer",
+      "summary": "Ian Tickle's bio describes him as Chief Revenue Officer; he joined Freshworks in 2024 as SVP and GM of International Sales. He was previously President and CRO at Domo."
+    }
+  },
+  "entities": {
+    "founders": [
+      "Girish Mathrubootham",
+      "Shan Krishnasamy"
+    ],
+    "founded_year": 2010,
+    "founded_city": "Chennai",
+    "former_names": [
+      "Freshdesk"
+    ],
+    "acquisitions": [
+      {
+        "company": "1CLICK.io",
+        "year": 2015,
+        "description": null,
+        "deal_value": null
+      },
+      {
+        "company": "Konotor",
+        "year": 2015,
+        "description": null,
+        "deal_value": null
+      },
+      {
+        "company": "Frilp",
+        "year": 2015,
+        "description": null,
+        "deal_value": null
+      },
+      {
+        "company": "Device42",
+        "year": 2024,
+        "description": "American IT-management firm",
+        "deal_value": "$230 million"
+      },
+      {
+        "company": "FireHydrant",
+        "year": 2026,
+        "description": "Incident management platform powered by artificial intelligence; agreed December 2025, closed January 2026",
+        "deal_value": null
+      }
+    ],
+    "investors": [
+      {
+        "name": "Accel",
+        "investor_type": "Venture Capital"
+      },
+      {
+        "name": "CapitalG",
+        "investor_type": "Corporate VC"
+      },
+      {
+        "name": "Tiger Global Management",
+        "investor_type": "Growth Equity / Hedge Fund"
+      },
+      {
+        "name": "Sequoia Capital",
+        "investor_type": "Venture Capital"
+      }
+    ],
+    "competitors": [
+      "Intercom",
+      "LivePerson",
+      "Zendesk"
+    ],
+    "timeline": [
+      {
+        "year": 2010,
+        "month": null,
+        "category": "Founding",
+        "description": "Founded in Chennai, India as Freshdesk by Girish Mathrubootham and Shan Krishnasamy"
+      },
+      {
+        "year": 2014,
+        "month": null,
+        "category": "Product Launch",
+        "description": "Launched Freshservice, an ITSM product"
+      },
+      {
+        "year": 2015,
+        "month": null,
+        "category": "Acquisition",
+        "description": "Acquired 1CLICK.io, Konotor and Frilp"
+      },
+      {
+        "year": 2016,
+        "month": null,
+        "category": "Product Launch",
+        "description": "Launched Freshsales, its CRM product"
+      },
+      {
+        "year": 2017,
+        "month": null,
+        "category": "Rebrand",
+        "description": "Freshdesk changed its name to Freshworks Inc."
+      },
+      {
+        "year": 2018,
+        "month": null,
+        "category": "Headquarters",
+        "description": "Headquarters moved to San Mateo, California"
+      },
+      {
+        "year": 2020,
+        "month": null,
+        "category": "Legal",
+        "description": "Zoho accused Freshworks of stealing its intellectual property"
+      },
+      {
+        "year": 2021,
+        "month": null,
+        "category": "Legal",
+        "description": "Zoho lawsuit settled"
+      },
+      {
+        "year": 2024,
+        "month": "May",
+        "category": "Acquisition",
+        "description": "Acquired Device42 for $230 million"
+      },
+      {
+        "year": 2024,
+        "month": "May",
+        "category": "Leadership",
+        "description": "Girish Mathrubootham became executive chairman; Dennis Woodside succeeded him as CEO"
+      },
+      {
+        "year": 2025,
+        "month": "December",
+        "category": "Acquisition",
+        "description": "Agreed to acquire FireHydrant"
+      },
+      {
+        "year": 2025,
+        "month": null,
+        "category": "Financial",
+        "description": "First GAAP-profitable year: net income $183.7 million on revenue $838.8 million"
+      },
+      {
+        "year": 2026,
+        "month": "January",
+        "category": "Acquisition",
+        "description": "FireHydrant acquisition closed"
+      },
+      {
+        "year": 2026,
+        "month": "March",
+        "category": "Leadership",
+        "description": "Ian Tickle appointed chief revenue officer"
+      },
+      {
+        "year": 2026,
+        "month": "April",
+        "category": "Product Launch",
+        "description": "Introduced ITAM (IT Asset Management)"
+      }
+    ]
+  },
+  "company": {
+    "summary_short": "Freshworks provides AI-first service software for customer and employee experiences, serving 74,000+ customers in 120+ countries.",
+    "summary_long": "Freshworks Inc. (Nasdaq: FRSH) provides AI-first service software to deliver customer and employee experiences. Founded in 2010 in Chennai, India as Freshdesk and headquartered in San Mateo, California, it serves 74,000+ customers in 120+ countries. Its flagship products are Freshservice for IT service management and Freshdesk for customer service, alongside CRM and marketing tools. It reported revenue of US$838.8 million in 2025 and has about 5,300 employees.",
+    "business_model": "Cloud-based software for IT service management, customer service, CRM and marketing teams",
+    "industry_tags": [
+      "Information technology",
+      "Software development",
+      "Cloud computing",
+      "IT service management",
+      "Customer service software",
+      "CRM"
+    ],
+    "product_categories": [
+      {
+        "product": "Freshservice",
+        "category": "IT Service Management",
+        "audience": "IT teams"
+      },
+      {
+        "product": "Freshservice for MSPs",
+        "category": "IT Service Management",
+        "audience": "Managed service providers"
+      },
+      {
+        "product": "Freshservice for Business Teams",
+        "category": "IT Service Management",
+        "audience": "Business teams"
+      },
+      {
+        "product": "Freshdesk Omni",
+        "category": "Customer Service",
+        "audience": null
+      },
+      {
+        "product": "Freshdesk",
+        "category": "Customer Service",
+        "audience": "Customer support teams"
+      },
+      {
+        "product": "Freshchat",
+        "category": "Customer Service",
+        "audience": null
+      },
+      {
+        "product": "Freshsales",
+        "category": "CRM & Sales",
+        "audience": "Sales teams"
+      },
+      {
+        "product": "Freshsales Suite",
+        "category": "CRM & Sales",
+        "audience": "Sales teams"
+      },
+      {
+        "product": "Freshmarketer",
+        "category": "Marketing",
+        "audience": "Marketing teams"
+      },
+      {
+        "product": "Freshworks Platform",
+        "category": "Platform & AI",
+        "audience": null
+      },
+      {
+        "product": "Freshworks AI",
+        "category": "Platform & AI",
+        "audience": null
+      }
+    ]
+  }
+}

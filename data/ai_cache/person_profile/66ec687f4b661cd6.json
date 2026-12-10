@@ -1,0 +1,40 @@
+{
+ "task": "person_profile",
+ "item_id": "kady-srinivasan",
+ "key": "66ec687f4b661cd6",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Kady Srinivasan\nTitles shown on the official leadership page: Chief Marketing Officer\nGroups: Executive Team\n\nOfficial bio text:\nKady Srinivasan is the Chief Marketing Officer of Freshworks and previously the CMO of You.com, the leading AI Search Infrastructure platform for Enterprises. A globally recognized marketing leader, she has steered three companies to IPOs—Dropbox, Klaviyo, and Owlet—and prior to that served as CMO of Lightspeed Commerce (NYSE: LSPD). She has been recognized multiple times as one of the Top CMOs in the world. Known for her “gear-shifting” growth playbook, Kady specializes in scaling companies through bold go-to-market strategies and hybrid motions (SLG, PLG and Partner led). She also serves as advisor for high growth companies like High Touch, as an investor and holds computer science degree from Bangalore University and an MBA from UNC Chapel Hill.",
+ "response": {
+  "standard_designation": "Chief Marketing Officer",
+  "designation_acronyms": [
+   "CMO"
+  ],
+  "role_category": "C-Suite Executive",
+  "function": "Marketing",
+  "seniority_tier": 2,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "You.com",
+   "Lightspeed Commerce",
+   "Dropbox",
+   "Klaviyo",
+   "Owlet"
+  ],
+  "education": [
+   {
+    "institution": "Bangalore University",
+    "degree": "Computer science degree"
+   },
+   {
+    "institution": "UNC Chapel Hill",
+    "degree": "MBA"
+   }
+  ],
+  "other_board_seats": [],
+  "bio_claimed_title": "Chief Marketing Officer",
+  "summary": "Kady Srinivasan is Chief Marketing Officer of Freshworks and was previously CMO of You.com and Lightspeed Commerce. She helped steer Dropbox, Klaviyo and Owlet to IPOs."
+ }
+}

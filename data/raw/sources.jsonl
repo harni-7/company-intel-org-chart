@@ -1,0 +1,9 @@
+{"url": "https://www.freshworks.com/company/leadership/", "status": 200, "bytes": 484224, "fetched_at": "2026-12-06T09:19:09+00:00"}
+{"url": "https://www.freshworks.com/company/about/", "status": 200, "bytes": 366834, "fetched_at": "2026-12-06T09:19:10+00:00"}
+{"url": "https://www.freshworks.com/contact/", "status": 200, "bytes": 340687, "fetched_at": "2026-12-06T09:19:11+00:00"}
+{"url": "https://en.wikipedia.org/w/api.php?action=parse&page=Freshworks&prop=wikitext&section=0&format=json", "status": 200, "bytes": 4203, "fetched_at": "2026-12-06T09:19:12+00:00"}
+{"url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Freshworks&format=json", "status": 200, "bytes": 2482, "fetched_at": "2026-12-06T09:19:14+00:00"}
+{"url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q117782453&props=claims%7Clabels%7Cdescriptions&languages=en&format=json", "status": 200, "bytes": 2022, "fetched_at": "2026-12-06T09:19:17+00:00"}
+{"url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q169943%7CQ783794&props=labels&languages=en&format=json", "status": 200, "bytes": 214, "fetched_at": "2026-12-06T09:19:19+00:00"}
+{"url": "https://data.sec.gov/submissions/CIK0001544522.json", "status": 200, "bytes": 148944, "fetched_at": "2026-12-06T09:20:33+00:00"}
+{"url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001544522.json", "status": 200, "bytes": 1276879, "fetched_at": "2026-12-06T09:20:34+00:00"}

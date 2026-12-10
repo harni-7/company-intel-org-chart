@@ -1,0 +1,70 @@
+{
+  "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001544522.json",
+  "fetched_at": "2026-12-06T09:20:34+00:00",
+  "currency": "USD",
+  "annual": [
+    {
+      "fiscal_year": 2019,
+      "revenue": 172377000,
+      "gross_profit": 135915000,
+      "operating_income": -29670000,
+      "net_income": -31125000,
+      "rd_expense": 38559000,
+      "sales_marketing_expense": 111115000
+    },
+    {
+      "fiscal_year": 2020,
+      "revenue": 249659000,
+      "gross_profit": 197167000,
+      "operating_income": -56112000,
+      "net_income": -57294000,
+      "rd_expense": 69210000,
+      "sales_marketing_expense": 133277000
+    },
+    {
+      "fiscal_year": 2021,
+      "revenue": 371022000,
+      "gross_profit": 292992000,
+      "operating_income": -204782000,
+      "net_income": -191995000,
+      "rd_expense": 120407000,
+      "sales_marketing_expense": 260345000
+    },
+    {
+      "fiscal_year": 2022,
+      "revenue": 497999000,
+      "gross_profit": 402227000,
+      "operating_income": -233372000,
+      "net_income": -232132000,
+      "rd_expense": 135543000,
+      "sales_marketing_expense": 343207000
+    },
+    {
+      "fiscal_year": 2023,
+      "revenue": 596432000,
+      "gross_profit": 493063000,
+      "operating_income": -170172000,
+      "net_income": -137436000,
+      "rd_expense": 137756000,
+      "sales_marketing_expense": 357781000
+    },
+    {
+      "fiscal_year": 2024,
+      "revenue": 720420000,
+      "gross_profit": 607090000,
+      "operating_income": -138610000,
+      "net_income": -95368000,
+      "rd_expense": 164590000,
+      "sales_marketing_expense": 390817000
+    },
+    {
+      "fiscal_year": 2025,
+      "revenue": 838809000,
+      "gross_profit": 712664000,
+      "operating_income": 13205000,
+      "net_income": 183723000,
+      "rd_expense": 163208000,
+      "sales_marketing_expense": 394753000
+    }
+  ]
+}

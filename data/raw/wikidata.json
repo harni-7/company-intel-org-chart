@@ -1,0 +1,37 @@
+{
+  "source_url": "https://www.wikidata.org/wiki/Q117782453",
+  "fetched_at": "2026-12-06T09:19:19+00:00",
+  "label": "Freshworks",
+  "description": "Customer service software company",
+  "claims": {
+    "instance_of": [
+      {
+        "qid": "Q783794",
+        "value": "company"
+      }
+    ],
+    "headquarters": [
+      {
+        "qid": "Q169943",
+        "value": "San Mateo"
+      }
+    ],
+    "official_website": [
+      {
+        "value": "https://www.freshworks.com/"
+      }
+    ],
+    "isin": [
+      {
+        "value": "US3580541049"
+      }
+    ]
+  },
+  "properties_missing": [
+    "founded_by",
+    "ceo",
+    "subsidiary",
+    "industry",
+    "inception"
+  ]
+}

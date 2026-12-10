@@ -1,0 +1,36 @@
+{
+ "task": "person_profile",
+ "item_id": "randy-gottfried",
+ "key": "0ae83d702aea5d4a",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Randy Gottfried\nTitles shown on the official leadership page: Independent Director\nGroups: Board of Directors\n\nOfficial bio text:\nRandy Gottfried previously served as Chief Financial Officer of AppDynamics, Inc., an application performance management and IT operations analytics company. Randy also serves on the board of directors of Attentive Mobile, a marketing technology company. He holds a B.B.A. in Accounting from the University of Michigan and an M.B.A. in Strategy and Marketing from Northwestern University's Kellogg School of Management.",
+ "response": {
+  "standard_designation": "Independent Director",
+  "designation_acronyms": [],
+  "role_category": "Independent Director",
+  "function": "Board Governance",
+  "seniority_tier": 3,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "AppDynamics"
+  ],
+  "education": [
+   {
+    "institution": "University of Michigan",
+    "degree": "B.B.A. in Accounting"
+   },
+   {
+    "institution": "Kellogg School of Management",
+    "degree": "M.B.A. in Strategy and Marketing"
+   }
+  ],
+  "other_board_seats": [
+   "Attentive Mobile"
+  ],
+  "bio_claimed_title": null,
+  "summary": "Randy Gottfried is an independent director and former CFO of AppDynamics. He serves on the board of Attentive Mobile."
+ }
+}

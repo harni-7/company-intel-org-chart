@@ -1,0 +1,105 @@
+{
+  "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001544522",
+  "fetched_at": "2026-12-06T09:20:33+00:00",
+  "legal_name": "Freshworks Inc.",
+  "cik": "0001544522",
+  "tickers": [
+    "FRSH"
+  ],
+  "exchanges": [
+    "Nasdaq"
+  ],
+  "sic": "7372",
+  "sic_description": "Services-Prepackaged Software",
+  "state_of_incorporation": "DE",
+  "fiscal_year_end": "1231",
+  "filer_category": "Large accelerated filer",
+  "former_names": [
+    {
+      "name": "FreshDesk Inc.",
+      "from": "2012-03-14T04:00:00.000Z",
+      "to": "2016-11-16T05:00:00.000Z"
+    }
+  ],
+  "addresses": {
+    "mailing": {
+      "street1": "2950 S. DELAWARE ST.",
+      "street2": "SUITE 201",
+      "city": "SAN MATEO",
+      "stateOrCountry": "CA",
+      "zipCode": "94403",
+      "stateOrCountryDescription": "CA",
+      "isForeignLocation": 0,
+      "foreignStateTerritory": null,
+      "country": null,
+      "countryCode": null
+    },
+    "business": {
+      "street1": "2950 S. DELAWARE ST.",
+      "street2": "SUITE 201",
+      "city": "SAN MATEO",
+      "stateOrCountry": "CA",
+      "zipCode": "94403",
+      "stateOrCountryDescription": "CA",
+      "isForeignLocation": null,
+      "foreignStateTerritory": null,
+      "country": null,
+      "countryCode": null
+    }
+  },
+  "filing_counts_by_form": {
+    "4": 656,
+    "144": 84,
+    "8-K": 46,
+    "3": 26,
+    "SC 13G/A": 19,
+    "10-Q": 16,
+    "SC 13G": 14,
+    "S-8": 9,
+    "4/A": 8,
+    "D": 8,
+    "UPLOAD": 7,
+    "SCHEDULE 13G/A": 6,
+    "DEFA14A": 6,
+    "CORRESP": 6,
+    "DEF 14A": 5,
+    "10-K": 5,
+    "ARS": 4,
+    "SC 13D/A": 4,
+    "S-1/A": 3,
+    "DRSLTR": 3,
+    "DRS/A": 3,
+    "SCHEDULE 13G": 2,
+    "SCHEDULE 13D/A": 2,
+    "DEFR14A": 1,
+    "SCHEDULE 13D": 1,
+    "SC 13D": 1,
+    "3/A": 1,
+    "424B4": 1,
+    "EFFECT": 1,
+    "CERT": 1,
+    "8-A12B": 1,
+    "S-1": 1,
+    "DRS": 1
+  },
+  "filing_counts_by_year": {
+    "2012": 2,
+    "2013": 1,
+    "2014": 1,
+    "2015": 1,
+    "2016": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 67,
+    "2022": 195,
+    "2023": 224,
+    "2024": 199,
+    "2025": 165,
+    "2026": 94
+  },
+  "latest_10k": {
+    "date": "2026-02-26",
+    "accession": "0001544522-26-000036",
+    "doc": "frsh-20251231.htm"
+  }
+}

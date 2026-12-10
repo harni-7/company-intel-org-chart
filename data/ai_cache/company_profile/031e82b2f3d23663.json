@@ -1,0 +1,80 @@
+{
+ "task": "company_profile",
+ "item_id": "freshworks",
+ "key": "031e82b2f3d23663",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Write a company profile for Freshworks and categorise each product.\n\nTagline: We provide AI-first service software to deliver exceptional customer and employee experiences.\nSection headings: We provide AI-first service software to deliver exceptional customer and employee experiences.; Enterprise capability without enterprise complexity; Explore our flagship products; Modern and intuitive IT service management; Effortless customer service and support; What makes us different; Uncomplicated solutions; Rapid impact; People-first AI; No surprises; See where we're going; Discover a better, fresher way to work; Check out the latest news and announcements; Get to know our leadership team; Contact Freshworks\nHeadline figures: [{\"value\": \"74,000+\", \"label\": \"customers served in\"}, {\"value\": \"120+\", \"label\": \"countries\"}, {\"value\": \"1.3M\", \"label\": \"hours saved in support workflows last year\"}, {\"value\": \"50%\", \"label\": \"faster resolution times with Freddy AI Agent\"}, {\"value\": \"74,000+\", \"label\": \"customers served in\"}]\nProducts listed on the website: Freshservice, Freshservice for MSPs, Freshservice for Business Teams, Freshdesk Omni, Freshdesk, Freshchat, Freshsales, Freshsales Suite, Freshmarketer, Freshworks Platform, Freshworks AI\nWikipedia infobox: {\"industry\": \"Technology; Information technology; Software development; Cloud computing\", \"products\": \"Customer relationship management (CRM) and IT service management (ITSM) tools\", \"services\": \"Online office suite, online business management tools\", \"founded\": \"2010 in Chennai, India (as Freshdesk)\", \"hq_location\": \"San Mateo, California, United States\", \"num_employees\": \"~5,300 (2025)\", \"revenue\": \"US$ 838.8 million (2025)\", \"traded_as\": \"Nasdaq: FRSH\"}",
+ "response": {
+  "summary_short": "Freshworks provides AI-first service software for customer and employee experiences, serving 74,000+ customers in 120+ countries.",
+  "summary_long": "Freshworks Inc. (Nasdaq: FRSH) provides AI-first service software to deliver customer and employee experiences. Founded in 2010 in Chennai, India as Freshdesk and headquartered in San Mateo, California, it serves 74,000+ customers in 120+ countries. Its flagship products are Freshservice for IT service management and Freshdesk for customer service, alongside CRM and marketing tools. It reported revenue of US$838.8 million in 2025 and has about 5,300 employees.",
+  "business_model": "Cloud-based software for IT service management, customer service, CRM and marketing teams",
+  "industry_tags": [
+   "Information technology",
+   "Software development",
+   "Cloud computing",
+   "IT service management",
+   "Customer service software",
+   "CRM"
+  ],
+  "product_categories": [
+   {
+    "product": "Freshservice",
+    "category": "IT Service Management",
+    "audience": "IT teams"
+   },
+   {
+    "product": "Freshservice for MSPs",
+    "category": "IT Service Management",
+    "audience": "Managed service providers"
+   },
+   {
+    "product": "Freshservice for Business Teams",
+    "category": "IT Service Management",
+    "audience": "Business teams"
+   },
+   {
+    "product": "Freshdesk Omni",
+    "category": "Customer Service",
+    "audience": null
+   },
+   {
+    "product": "Freshdesk",
+    "category": "Customer Service",
+    "audience": "Customer support teams"
+   },
+   {
+    "product": "Freshchat",
+    "category": "Customer Service",
+    "audience": null
+   },
+   {
+    "product": "Freshsales",
+    "category": "CRM & Sales",
+    "audience": "Sales teams"
+   },
+   {
+    "product": "Freshsales Suite",
+    "category": "CRM & Sales",
+    "audience": "Sales teams"
+   },
+   {
+    "product": "Freshmarketer",
+    "category": "Marketing",
+    "audience": "Marketing teams"
+   },
+   {
+    "product": "Freshworks Platform",
+    "category": "Platform & AI",
+    "audience": null
+   },
+   {
+    "product": "Freshworks AI",
+    "category": "Platform & AI",
+    "audience": null
+   }
+  ]
+ }
+}

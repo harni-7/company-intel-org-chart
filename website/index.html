@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freshworks — Company Intelligence Dashboard</title>
+<meta name="repo-url" content="https://github.com/harni-7/company-intel-org-chart">
+<meta name="description" content="Company intelligence platform for Freshworks Inc. (Nasdaq: FRSH): leadership, network, locations, financials and data quality, built from automated scraping, public APIs and verified AI extraction.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322d3ee'/><text x='16' y='22' font-size='16' text-anchor='middle' font-family='Arial' font-weight='700' fill='%23070b14'>CI</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">CI</span>
+    <div>
+      <div class="brand-title">Company Intelligence</div>
+      <div class="brand-sub">Freshworks Inc. · Nasdaq: FRSH</div>
+    </div>
+  </div>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a href="#overview">Overview</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#org">Org chart</a>
+    <a href="#analytics">Analytics</a>
+    <a href="#network">Network</a>
+    <a href="#locations">Locations</a>
+    <a href="#financials">Financials</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#methodology">Data &amp; Method</a>
+  </nav>
+  <div class="top-search">
+    <input id="globalSearch" type="search" placeholder="Search people, companies, offices…" aria-label="Search the dataset" autocomplete="off">
+    <div id="searchResults" class="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+</header>
+
+<main id="main">
+
+<!-- ============================================================ OVERVIEW -->
+<section id="overview" class="section">
+  <div class="hero">
+    <div class="hero-text">
+      <div class="eyebrow">Company profile <span class="tag tag-reported">Reported</span></div>
+      <h1 id="coName">Freshworks</h1>
+      <p class="tagline" id="coTagline"></p>
+      <p class="summary" id="coSummary"></p>
+      <div class="ai-note" id="coAiNote"></div>
+      <div class="chips" id="coIndustry"></div>
+    </div>
+    <aside class="fact-card" aria-label="Quick facts">
+      <h2 class="card-title">Quick facts</h2>
+      <dl id="coFacts" class="facts"></dl>
+      <div class="social" id="coSocial"></div>
+    </aside>
+  </div>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h2 class="card-title">Products &amp; services</h2><span class="muted small" id="productCount"></span></div>
+      <div class="filter-row" id="productFilters" role="group" aria-label="Filter products by category"></div>
+      <div class="products" id="products"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2 class="card-title">Business categories</h2><button class="tbl-btn" data-table="chartCategories">Table</button></div>
+      <p class="muted small">Number of products per category (AI-categorised, checked against the product list scraped from freshworks.com).</p>
+      <div class="chart-box h-260"><canvas id="chartCategories" aria-label="Products per business category"></canvas></div>
+      <div class="chart-table" id="chartCategories-table" hidden></div>
+      <h3 class="sub-title">Business model</h3>
+      <p id="coModel" class="muted"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ LEADERSHIP -->
+<section id="leadership" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Leadership &amp; executive intelligence</div>
+      <h2>Executive leadership hierarchy</h2>
+      <p class="muted">Scraped from the official leadership page. Click any profile for background, education, board seats, LinkedIn and sources.</p>
+    </div>
+    <div class="lead-stats" id="leadStats"></div>
+  </div>
+
+  <div class="toolbar">
+    <input id="peopleSearch" type="search" placeholder="Filter by name, title, company or school…" aria-label="Filter people">
+    <div class="seg" role="group" aria-label="Group" id="groupSeg">
+      <button class="on" data-group="all">All</button>
+      <button data-group="exec">Executive team</button>
+      <button data-group="board">Board</button>
+      <button data-group="former">Not listed / founders</button>
+    </div>
+    <select id="functionSel" aria-label="Function"><option value="">All functions</option></select>
+  </div>
+
+  <div id="tiers"></div>
+  <p class="empty" id="peopleEmpty" hidden>No one matches these filters.</p>
+</section>
+
+<!-- ============================================================ ORG CHART -->
+<section id="org" class="section">
+  <div class="section-head">
+    <div>
+      <h2>Org chart</h2>
+      <p class="muted">Chairman → CEO → Directors → Stakeholders → Project Manager → Manager → TL → Senior employees → Junior employees. Every name links to its source and, where published, its LinkedIn profile.</p>
+    </div>
+  </div>
+  <div class="card org-wrap">
+    <div id="orgTree" class="org-tree" aria-label="Company hierarchy"></div>
+  </div>
+  <p class="muted small" id="orgNote"></p>
+</section>
+
+<!-- ============================================================ ANALYTICS -->
+<section id="analytics" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Data visualisations</div>
+      <h2>Leadership analytics</h2>
+      <p class="muted">Charts cover the people currently listed on the official page unless stated. Hover for values; "Table" shows the numbers.</p>
+    </div>
+  </div>
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">Leadership by designation</h3><button class="tbl-btn" data-table="chartRole">Table</button></div>
+      <div class="chart-box h-260"><canvas id="chartRole" aria-label="Leaders by designation category"></canvas></div>
+      <div class="chart-table" id="chartRole-table" hidden></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">C-suite coverage</h3><span class="muted small" id="csuiteCount"></span></div>
+      <p class="muted small">Which chief-officer roles are filled on the official page, and by whom. Click a name for the profile.</p>
+      <div class="csuite" id="csuite"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">Executive joining year</h3><button class="tbl-btn" data-table="chartJoined">Table</button></div>
+      <div class="chart-box h-260"><canvas id="chartJoined" aria-label="Executives by year joined"></canvas></div>
+      <div class="chart-table" id="chartJoined-table" hidden></div>
+      <p class="muted small" id="joinedNote"></p>
+    </div>
+    <div class="card span-2">
+      <div class="card-head"><h3 class="card-title">Talent network: most common prior organisations</h3><button class="tbl-btn" data-table="chartOrgs">Table</button></div>
+      <p class="muted small">Organisations named in two or more Freshworks leaders' bios (former employers and outside board seats, all people incl. not-listed).</p>
+      <div class="chart-box h-300"><canvas id="chartOrgs" aria-label="Organisations shared by Freshworks leaders"></canvas></div>
+      <div class="chart-table" id="chartOrgs-table" hidden></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">Education: degree level</h3><button class="tbl-btn" data-table="chartEdu">Table</button></div>
+      <div class="chart-box h-300"><canvas id="chartEdu" aria-label="Highest degrees held"></canvas></div>
+      <div class="chart-table" id="chartEdu-table" hidden></div>
+    </div>
+    <div class="card span-3">
+      <div class="card-head"><h3 class="card-title">Profile data completeness</h3><button class="tbl-btn" data-table="chartComplete">Table</button></div>
+      <p class="muted small">Share of key fields found per person (designation, LinkedIn, photo, bio, summary, joining year — joining year not expected for directors).</p>
+      <div class="chart-box h-320"><canvas id="chartComplete" aria-label="Data completeness per person"></canvas></div>
+      <div class="chart-table" id="chartComplete-table" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ NETWORK -->
+<section id="network" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Company network</div>
+      <h2>Relationships: people, investors, acquisitions &amp; affiliations</h2>
+      <p class="muted">Drag to explore, scroll to zoom, click a node for details. Edges come from the official site and Wikipedia; every edge keeps its source.</p>
+    </div>
+  </div>
+  <div class="toolbar" id="netFilters" role="group" aria-label="Network layers"></div>
+  <div class="net-wrap">
+    <div id="netGraph" class="net-graph" aria-label="Network graph"></div>
+    <aside class="net-side card" id="netSide">
+      <h3 class="card-title">Node details</h3>
+      <p class="muted">Select a node to see its relationships.</p>
+    </aside>
+  </div>
+  <div class="grid-3 mt">
+    <div class="card"><h3 class="card-title">Investors</h3><ul class="list" id="investorList"></ul></div>
+    <div class="card"><h3 class="card-title">Acquisitions</h3><ul class="list" id="acqList"></ul></div>
+    <div class="card"><h3 class="card-title">Comparable companies</h3><ul class="list" id="compList"></ul>
+      <p class="muted small">From Wikipedia's "See also" list.</p></div>
+  </div>
+</section>
+
+<!-- ============================================================ LOCATIONS -->
+<section id="locations" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Business presence</div>
+      <h2>Global offices</h2>
+      <p class="muted">Scraped from freshworks.com/contact, geocoded with OpenStreetMap. Click a pin or a card.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Region" id="regionSeg"></div>
+  </div>
+  <div class="grid-map">
+    <div id="map" class="map card" aria-label="Office map"></div>
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">Offices by region</h3><button class="tbl-btn" data-table="chartRegion">Table</button></div>
+      <div class="chart-box h-200"><canvas id="chartRegion" aria-label="Offices per region"></canvas></div>
+      <div class="chart-table" id="chartRegion-table" hidden></div>
+      <div class="card-head mt"><h3 class="card-title">Offices by country</h3><button class="tbl-btn" data-table="chartCountry">Table</button></div>
+      <div class="chart-box h-240"><canvas id="chartCountry" aria-label="Offices per country"></canvas></div>
+      <div class="chart-table" id="chartCountry-table" hidden></div>
+    </div>
+  </div>
+  <div class="offices" id="officeList"></div>
+</section>
+
+<!-- ============================================================ FINANCIALS -->
+<section id="financials" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Financial trend <span class="tag tag-reported">SEC XBRL</span></div>
+      <h2>Revenue &amp; profitability, FY2019–FY2025</h2>
+      <p class="muted">Annual figures from 10-K filings via the SEC EDGAR company-facts API (US$).</p>
+    </div>
+  </div>
+  <div class="kpis" id="finKpis"></div>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">Revenue (US$ millions)</h3><button class="tbl-btn" data-table="chartRevenue">Table</button></div>
+      <div class="chart-box h-280"><canvas id="chartRevenue" aria-label="Annual revenue"></canvas></div>
+      <div class="chart-table" id="chartRevenue-table" hidden></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">Net income (US$ millions)</h3><button class="tbl-btn" data-table="chartNet">Table</button></div>
+      <div class="chart-box h-280"><canvas id="chartNet" aria-label="Annual net income"></canvas></div>
+      <div class="chart-table" id="chartNet-table" hidden></div>
+    </div>
+    <div class="card span-2">
+      <div class="card-head"><h3 class="card-title">Margins (% of revenue)</h3><button class="tbl-btn" data-table="chartMargins">Table</button></div>
+      <div class="chart-box h-280"><canvas id="chartMargins" aria-label="Gross, operating and net margin"></canvas></div>
+      <div class="chart-table" id="chartMargins-table" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ TIMELINE -->
+<section id="timeline" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Company history</div>
+      <h2>Timeline</h2>
+      <p class="muted">Events extracted by AI from Wikipedia (verified), plus the IPO date from SEC filings and executive joining years from official bios.</p>
+    </div>
+  </div>
+  <div class="filter-row" id="timelineFilters" role="group" aria-label="Filter events"></div>
+  <ol class="timeline" id="timelineList"></ol>
+</section>
+
+<!-- ============================================================ METHODOLOGY -->
+<section id="methodology" class="section">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Data &amp; methodology</div>
+      <h2>How this dataset was built</h2>
+      <p class="muted">Every number on this site is generated by the pipeline in the GitHub repository; nothing was typed in by hand.</p>
+    </div>
+  </div>
+  <div class="pipeline" id="pipeline"></div>
+  <div class="grid-2 mt">
+    <div class="card">
+      <h3 class="card-title">AI verification</h3>
+      <div id="aiStats"></div>
+    </div>
+    <div class="card">
+      <h3 class="card-title">Sources</h3>
+      <div class="table-wrap"><table class="tbl" id="sourceTable"></table></div>
+    </div>
+  </div>
+  <div class="card mt">
+    <div class="card-head"><h3 class="card-title">Data quality log: conflicts, stale records, missing fields</h3>
+      <select id="dqSel" aria-label="Filter data quality issues"><option value="">All issues</option></select></div>
+    <div class="table-wrap"><table class="tbl" id="dqTable"></table></div>
+  </div>
+  <div class="card mt">
+    <h3 class="card-title">Download the dataset</h3>
+    <div class="downloads" id="downloads"></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div>Built by <strong>Harini Dhandapani</strong> for the Stage-X Space Data Analyst assessment. Data from public sources only; see Data &amp; Method.</div>
+  <div class="muted small" id="generatedAt"></div>
+</footer>
+
+<dialog id="profile" class="profile" aria-labelledby="pName">
+  <button class="close" id="profileClose" aria-label="Close">×</button>
+  <div id="profileBody"></div>
+</dialog>
+
+<script src="data/data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

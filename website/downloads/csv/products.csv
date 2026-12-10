@@ -1,0 +1,12 @@
+product_id,product,category,audience,url,source_id
+freshservice,Freshservice,IT Service Management,IT teams,https://www.freshworks.com/freshservice/,fw_about
+freshservice-for-msps,Freshservice for MSPs,IT Service Management,Managed service providers,https://www.freshworks.com/freshservice/msp/,fw_about
+freshservice-for-business-teams,Freshservice for Business Teams,IT Service Management,Business teams,https://www.freshworks.com/freshservice/business-teams/,fw_about
+freshdesk-omni,Freshdesk Omni,Customer Service,,https://www.freshworks.com/freshdesk/omni/,fw_about
+freshdesk,Freshdesk,Customer Service,Customer support teams,https://www.freshworks.com/freshdesk/,fw_about
+freshchat,Freshchat,Customer Service,,https://www.freshworks.com/live-chat-software/,fw_about
+freshsales,Freshsales,CRM & Sales,Sales teams,https://www.freshworks.com/crm/sales/,fw_about
+freshsales-suite,Freshsales Suite,CRM & Sales,Sales teams,https://www.freshworks.com/crm/suite/,fw_about
+freshmarketer,Freshmarketer,Marketing,Marketing teams,https://www.freshworks.com/crm/marketing/,fw_about
+freshworks-platform,Freshworks Platform,Platform & AI,,https://www.freshworks.com/platform/,fw_about
+freshworks-ai,Freshworks AI,Platform & AI,,https://www.freshworks.com/platform/ai-capability/,fw_about

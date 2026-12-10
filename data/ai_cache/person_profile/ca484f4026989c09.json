@@ -1,0 +1,37 @@
+{
+ "task": "person_profile",
+ "item_id": "jennifer-taylor",
+ "key": "ca484f4026989c09",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Jennifer Taylor\nTitles shown on the official leadership page: Independent Director\nGroups: Board of Directors\n\nOfficial bio text:\nJennifer Taylor is currently the CEO of Mixpanel. Prior to Mixpanel, she served as the president of Plaid, a financial technology company, VP of products at Cloudflare, VP of product management for Data.com and Search at Salesforce. Jennifer holds a B.A. in public policy from Brown University and an M.B.A. from Harvard Business School.",
+ "response": {
+  "standard_designation": "Independent Director",
+  "designation_acronyms": [],
+  "role_category": "Independent Director",
+  "function": "Board Governance",
+  "seniority_tier": 3,
+  "joined_freshworks_year": null,
+  "previous_companies": [
+   "Mixpanel",
+   "Plaid",
+   "Cloudflare",
+   "Salesforce"
+  ],
+  "education": [
+   {
+    "institution": "Brown University",
+    "degree": "B.A. in public policy"
+   },
+   {
+    "institution": "Harvard Business School",
+    "degree": "M.B.A."
+   }
+  ],
+  "other_board_seats": [],
+  "bio_claimed_title": null,
+  "summary": "Jennifer Taylor is an independent director and CEO of Mixpanel. She was previously president of Plaid and held product leadership roles at Cloudflare and Salesforce."
+ }
+}

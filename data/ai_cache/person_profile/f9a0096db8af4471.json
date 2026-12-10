@@ -1,0 +1,34 @@
+{
+ "task": "person_profile",
+ "item_id": "ryan-manning",
+ "key": "f9a0096db8af4471",
+ "model": "claude-opus-5-5",
+ "generated_at": "2026-12-06T09:13:06+00:00",
+ "generated_via": "Claude Opus 5.5 inside a Claude Code development session (same system prompt, prompt and schema as --live mode; no API key was available)",
+ "request_id": null,
+ "prompt": "Extract a structured profile for this person.\n\nName: Ryan Manning\nTitles shown on the official leadership page: Chief Product and Technology Officer\nGroups: Executive Team\n\nOfficial bio text:\nRyan Manning is the Chief Product and Technology Officer of Freshworks, where he leads the company's global product and engineering organizations. He joined Freshworks in August 2026.\nRyan came to Freshworks from BMC Helix, where he held senior product leadership roles from 2024 to 2026, most recently as Senior Vice President and Chief Product Officer. His work there spanned the company's IT service management, IT operations management and AI portfolio.\nEarlier in his career, Ryan was Vice President, Product Strategy at Coupa Software, the cloud-based business spend management provider, and co-founded servis.ai, a customer relationship management software company, where he served as Chief Revenue Officer.\nRyan holds a B.S. in Business Administration with an emphasis in Finance from San Diego State University.",
+ "response": {
+  "standard_designation": "Chief Product and Technology Officer",
+  "designation_acronyms": [
+   "CPTO"
+  ],
+  "role_category": "C-Suite Executive",
+  "function": "Product",
+  "seniority_tier": 2,
+  "joined_freshworks_year": 2026,
+  "previous_companies": [
+   "BMC Helix",
+   "Coupa Software",
+   "servis.ai"
+  ],
+  "education": [
+   {
+    "institution": "San Diego State University",
+    "degree": "B.S. in Business Administration"
+   }
+  ],
+  "other_board_seats": [],
+  "bio_claimed_title": "Chief Product and Technology Officer",
+  "summary": "Ryan Manning joined Freshworks in August 2026 as Chief Product and Technology Officer, leading global product and engineering. He was previously SVP and Chief Product Officer at BMC Helix."
+ }
+}

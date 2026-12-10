@@ -1,0 +1,98 @@
+{
+  "San Mateo, CA": {
+    "lat": 37.496904,
+    "lon": -122.3330573,
+    "display_name": "San Mateo County, California, United States",
+    "country": "United States",
+    "country_code": "US",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Denver, CO": {
+    "lat": 39.7392364,
+    "lon": -104.984862,
+    "display_name": "Denver, Colorado, United States",
+    "country": "United States",
+    "country_code": "US",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Bellevue, WA": {
+    "lat": 47.6144219,
+    "lon": -122.192337,
+    "display_name": "Bellevue, King County, Washington, United States",
+    "country": "United States",
+    "country_code": "US",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Boston, MA": {
+    "lat": 42.3588336,
+    "lon": -71.0578303,
+    "display_name": "Boston, Suffolk County, Massachusetts, United States",
+    "country": "United States",
+    "country_code": "US",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Chennai, India": {
+    "lat": 13.0800915,
+    "lon": 80.2807978,
+    "display_name": "Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, India",
+    "country": "India",
+    "country_code": "IN",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Bangalore, India": {
+    "lat": 12.9767936,
+    "lon": 77.590082,
+    "display_name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+    "country": "India",
+    "country_code": "IN",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Hyderabad, India": {
+    "lat": 17.360589,
+    "lon": 78.4740613,
+    "display_name": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+    "country": "India",
+    "country_code": "IN",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Paris, France": {
+    "lat": 48.8588897,
+    "lon": 2.320041,
+    "display_name": "Paris, Ile-de-France, Metropolitan France, France",
+    "country": "France",
+    "country_code": "FR",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Utrecht, Netherlands": {
+    "lat": 52.0841923,
+    "lon": 5.0988034,
+    "display_name": "Utrecht, Netherlands",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "London, UK": {
+    "lat": 51.5074456,
+    "lon": -0.1277653,
+    "display_name": "Greater London, England, United Kingdom",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Berlin, Germany": {
+    "lat": 52.5173885,
+    "lon": 13.3951309,
+    "display_name": "Berlin, Germany",
+    "country": "Germany",
+    "country_code": "DE",
+    "source": "OpenStreetMap Nominatim"
+  },
+  "Sydney, Australia": {
+    "lat": -33.8698439,
+    "lon": 151.2082848,
+    "display_name": "Sydney, New South Wales, Australia",
+    "country": "Australia",
+    "country_code": "AU",
+    "source": "OpenStreetMap Nominatim"
+  }
+}

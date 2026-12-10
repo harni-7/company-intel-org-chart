@@ -1,0 +1,26 @@
+issue_type,entity,field,detail,resolution,severity
+Conflict,Enrique Ortegon,designation,Card title 'Interim Global Revenue Officer' differs from bio title 'Interim Chief Revenue Officer',Card title shown as designation; bio wording kept in the profile,Low
+Stale record,Zachary Nelson,status,Bio still in the page's CMS ('Director (role not stated in bio)') but no visible card,"Shown as 'Not currently listed', excluded from current-leadership counts",Medium
+Stale record,Mika Yamamoto,status,Bio still in the page's CMS ('Chief Integrated Customer Growth Officer') but no visible card,"Shown as 'Not currently listed', excluded from current-leadership counts",Medium
+Stale record,Ian Tickle,status,Bio still in the page's CMS ('Chief Revenue Officer') but no visible card,"Shown as 'Not currently listed', excluded from current-leadership counts",Medium
+Conflict,Girish Mathrubootham,role,Wikipedia infobox lists him as executive chairman; the official leadership page does not list him (board chair is Roxanne S. Austin),Official page treated as current; Wikipedia role kept in timeline,High
+Conflict,Ian Tickle,role,Wikipedia: 'Ian Tickle appointed chief revenue officer' (March 2026); official page now lists Enrique Ortegon as interim revenue chief (appointed November 2026),Official page treated as current; Ian Tickle marked not currently listed,High
+Conflict,Freshworks,customers,"Founder bio says 67,000 customers; about page says 74,000+",About page figure used (current page; bio text is older),Low
+Conflict,Freshworks,office_count,Founder bio says 13 global locations; contact page lists 12 offices,Contact page list used (it has full addresses),Low
+Cross-check passed,Freshworks,revenue,Wikipedia 2025 revenue US$838.8M vs SEC XBRL US$838.8M,Values agree,Info
+Cross-check passed,Freshworks,headquarters,"SEC business address '2950 S. Delaware St., San Mateo' vs contact page '2950 S. Delaware Street, Suite 201, San Mateo, CA 94403'",Values agree,Info
+Missing,Kady Srinivasan,joined_year,Year joined Freshworks not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Johanna Jackman,joined_year,Year joined Freshworks not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Pam Sergeeff,joined_year,Year joined Freshworks not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Frank Pelzer,linkedin_url,LinkedIn profile not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Zachary Nelson,linkedin_url,LinkedIn profile not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Zachary Nelson,joined_year,Year joined Freshworks not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Mika Yamamoto,linkedin_url,LinkedIn profile not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Shan Krishnasamy,linkedin_url,LinkedIn profile not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Shan Krishnasamy,photo_url,Photo not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Shan Krishnasamy,bio,Official bio not available in collected sources,Left blank; flagged on dashboard,Low
+Missing,Freshworks (Wikidata),founded_by,Wikidata item has no 'founded_by' statement,Filled from Wikipedia / official site instead,Info
+Missing,Freshworks (Wikidata),ceo,Wikidata item has no 'ceo' statement,Filled from Wikipedia / official site instead,Info
+Missing,Freshworks (Wikidata),subsidiary,Wikidata item has no 'subsidiary' statement,Filled from Wikipedia / official site instead,Info
+Missing,Freshworks (Wikidata),industry,Wikidata item has no 'industry' statement,Filled from Wikipedia / official site instead,Info
+Missing,Freshworks (Wikidata),inception,Wikidata item has no 'inception' statement,Filled from Wikipedia / official site instead,Info

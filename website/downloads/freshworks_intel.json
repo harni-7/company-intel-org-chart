@@ -1,0 +1,3806 @@
+{
+ "company": {
+  "company_id": "freshworks",
+  "name": "Freshworks",
+  "legal_name": "Freshworks Inc.",
+  "ticker": "FRSH",
+  "exchange": "Nasdaq",
+  "cik": "0001544522",
+  "sic_code": "7372",
+  "sic_description": "Services-Prepackaged Software",
+  "state_of_incorporation": "DE",
+  "filer_category": "Large accelerated filer",
+  "founded_year": 2010,
+  "founded_city": "Chennai",
+  "former_name": "Freshdesk",
+  "founders": "Girish Mathrubootham, Shan Krishnasamy",
+  "hq_city": "San Mateo, California, United States",
+  "hq_address": "2950 S. Delaware Street, Suite 201, San Mateo, CA 94403",
+  "hq_phone": "+1 855 747 6767",
+  "website": "https://www.freshworks.com/",
+  "tagline": "We provide AI-first service software to deliver exceptional customer and employee experiences.",
+  "customers": "74,000+",
+  "countries_served": "120+",
+  "employees_approx": 5300,
+  "employees_as_of": "2025",
+  "industry": "Technology; Information technology; Software development; Cloud computing",
+  "industry_tags": "Information technology, Software development, Cloud computing, IT service management, Customer service software, CRM",
+  "business_model": "Cloud-based software for IT service management, customer service, CRM and marketing teams",
+  "summary_short": "Freshworks provides AI-first service software for customer and employee experiences, serving 74,000+ customers in 120+ countries.",
+  "summary_long": "Freshworks Inc. (Nasdaq: FRSH) provides AI-first service software to deliver customer and employee experiences. Founded in 2010 in Chennai, India as Freshdesk and headquartered in San Mateo, California, it serves 74,000+ customers in 120+ countries. Its flagship products are Freshservice for IT service management and Freshdesk for customer service, alongside CRM and marketing tools. It reported revenue of US$838.8 million in 2025 and has about 5,300 employees.",
+  "latest_fiscal_year": 2025,
+  "latest_revenue_usd": 838809000,
+  "latest_net_income_usd": 183723000,
+  "ipo_prospectus_date": "2021-09-22",
+  "office_count": 12,
+  "data_as_of": "2026-12-06T09:34:57+00:00"
+ },
+ "people": [
+  {
+   "person_id": "dennis-woodside",
+   "name": "Dennis Woodside",
+   "designation": "Chief Executive Officer and President",
+   "title_on_official_page": "CEO and President / Director",
+   "designation_acronyms": "CEO",
+   "role_category": "CEO",
+   "function": "Executive Leadership",
+   "seniority_tier": 1,
+   "group": "Executive Team & Board of Directors",
+   "is_executive": true,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": 2022,
+   "tenure_years": 4,
+   "linkedin_url": "https://www.linkedin.com/in/dennis-woodside-341302/",
+   "photo_url": "https://dam.freshworks.com/m/a1b0249ce54ed08/webimage-Dennis_928_620.jpg",
+   "summary": "Dennis Woodside is CEO and President of Freshworks, which he joined as President in 2022. He was previously COO of Dropbox and spent over 10 years at Google, including as CEO of Motorola Mobility.",
+   "bio": "Dennis Woodside is the CEO and President of Freshworks. He joined Freshworks as President in 2022. Dennis has spent more than two decades at innovative companies in Silicon Valley. Previous roles include Chief Operating Officer of Dropbox and sales and strategy leadership roles at Google for more than 10 years, including CEO of Motorola Mobility after Google acquired the company. \nDennis serves on the board of the Boys & Girls Club of the Peninsula in California and previously served on the boards of the American Red Cross and ServiceNow. Dennis holds a B.S. in Industrial Relations from Cornell University and a J.D. from Stanford Law School.",
+   "previous_companies_count": 3,
+   "education_count": 2,
+   "board_seats_count": 3,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "name": "Kady Srinivasan",
+   "designation": "Chief Marketing Officer",
+   "title_on_official_page": "Chief Marketing Officer",
+   "designation_acronyms": "CMO",
+   "role_category": "C-Suite Executive",
+   "function": "Marketing",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/kadysrinivasan/",
+   "photo_url": "https://dam.freshworks.com/m/4c8597e4f7013a8b/webimage-kady-headshot-2.jpg",
+   "summary": "Kady Srinivasan is Chief Marketing Officer of Freshworks and was previously CMO of You.com and Lightspeed Commerce. She helped steer Dropbox, Klaviyo and Owlet to IPOs.",
+   "bio": "Kady Srinivasan is the Chief Marketing Officer of Freshworks and previously the CMO of You.com, the leading AI Search Infrastructure platform for Enterprises. A globally recognized marketing leader, she has steered three companies to IPOs—Dropbox, Klaviyo, and Owlet—and prior to that served as CMO of Lightspeed Commerce (NYSE: LSPD). She has been recognized multiple times as one of the Top CMOs in the world. Known for her “gear-shifting” growth playbook, Kady specializes in scaling companies through bold go-to-market strategies and hybrid motions (SLG, PLG and Partner led). She also serves as advisor for high growth companies like High Touch, as an investor and holds computer science degree from Bangalore University and an MBA from UNC Chapel Hill.",
+   "previous_companies_count": 5,
+   "education_count": 2,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 83
+  },
+  {
+   "person_id": "tyler-sloat",
+   "name": "Tyler Sloat",
+   "designation": "Chief Financial Officer and Chief Operating Officer",
+   "title_on_official_page": "Chief Financial Officer and Chief Operating Officer",
+   "designation_acronyms": "CFO, COO",
+   "role_category": "C-Suite Executive",
+   "function": "Finance & Operations",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": 2020,
+   "tenure_years": 6,
+   "linkedin_url": "https://www.linkedin.com/in/tylersloat/",
+   "photo_url": "https://dam.freshworks.com/m/4388258c64a80102/webimage-Tyler_928_620.jpg",
+   "summary": "Tyler Sloat joined Freshworks as CFO in 2020, guided its 2021 Nasdaq IPO and became CFO and COO in 2024. He was previously CFO of Zuora for nearly a decade.",
+   "bio": "Tyler Sloat is Chief Financial Officer and Chief Operating Officer at Freshworks, a role he assumed in 2024 when the company united financial and operational leadership under one executive. He oversees accounting, finance, IT, security, workplace, revenue operations, and revenue enablement. \nTyler joined Freshworks as CFO in 2020 and helped guide the company through its 2021 Nasdaq IPO. Before Freshworks, he spent nearly a decade as CFO of Zuora, where he led the finance organization from startup through its 2018 IPO and into its first years as a public company. Earlier in his career, he held executive finance roles at NetApp and Siebel Systems.\nTyler currently serves on the board of Hinge Health and has previously held board positions at Oanda and Compass. He holds an MBA from Stanford University, a B.A. from Boston College and is a CPA (inactive) in the state of California.",
+   "previous_companies_count": 3,
+   "education_count": 2,
+   "board_seats_count": 3,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "enrique-ortegon",
+   "name": "Enrique Ortegon",
+   "designation": "Interim Global Revenue Officer",
+   "title_on_official_page": "Interim Global Revenue Officer",
+   "designation_acronyms": "CRO",
+   "role_category": "Interim Executive",
+   "function": "Sales & Revenue",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": 2025,
+   "tenure_years": 1,
+   "linkedin_url": "https://www.linkedin.com/in/eortegon/",
+   "photo_url": "https://dam.freshworks.com/asset/40be8386-1e39-4452-a6b4-34932f9fc5e0/thumbnail/webimage-enrique-ortegon-headshot",
+   "summary": "Enrique Ortegon leads Freshworks' global go-to-market organization on an interim basis since November 2026, after joining in October 2025 as SVP and GM of Americas Field Sales. He previously held roles at DocuSign and Salesforce.",
+   "bio": "Enrique Ortegon is Interim Chief Revenue Officer at Freshworks, leading the global go-to-market organization. Appointed in November 2026, he oversees sales, customer success, and customer experience to drive mid-market and enterprise growth. Previously, Enrique served as SVP and GM of Americas Field Sales after joining Freshworks in October 2025. He brings over two decades of SaaS leadership experience, including roles at DocuSign and Salesforce, and holds an MBA from Stanford Graduate School of Business.",
+   "previous_companies_count": 2,
+   "education_count": 1,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "johanna-jackman",
+   "name": "Johanna Jackman",
+   "designation": "Chief People Officer",
+   "title_on_official_page": "Chief People Officer",
+   "designation_acronyms": "CPO",
+   "role_category": "C-Suite Executive",
+   "function": "People & HR",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/johannajackman/",
+   "photo_url": "https://dam.freshworks.com/m/1ba10deab2b09cbd/webimage-Johanna_928_620.jpg",
+   "summary": "Johanna Jackman is Chief People Officer, responsible for Freshworks' global HR strategy and operations. She was previously CPO at Airtable, CHRO at Pure Storage and VP of HR at LinkedIn.",
+   "bio": "Johanna Jackman (JJ), Chief People Officer, is responsible for the company’s global human resources strategy and operations, which oversees HR business partnerships, talent acquisition and employee development, facilities, compensation and benefits, corporate social responsibility programs, and diversity, equity, and inclusion strategy. Prior to joining Freshworks, JJ held several executive positions at prominent technology companies, including CPO at Airtable, CHRO at Pure Storage, and Vice President of HR at LinkedIn. She serves on the board of directors for Grafana Labs and holds a Bachelor of Business degree from the Queensland University of Technology, Australia.",
+   "previous_companies_count": 3,
+   "education_count": 1,
+   "board_seats_count": 1,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 83
+  },
+  {
+   "person_id": "murali-swaminathan",
+   "name": "Murali Swaminathan",
+   "designation": "Chief Technology Officer",
+   "title_on_official_page": "Chief Technology Officer",
+   "designation_acronyms": "CTO",
+   "role_category": "C-Suite Executive",
+   "function": "Technology & Engineering",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": 2024,
+   "tenure_years": 2,
+   "linkedin_url": "https://www.linkedin.com/in/muraliswaminathan/",
+   "photo_url": "https://dam.freshworks.com/m/6fce95a5ee959905/webimage-leadership-headshot-murali-1.jpg",
+   "summary": "Murali Swaminathan joined Freshworks as CTO in September 2024 and leads its global engineering and architecture teams. He has over 30 years in software engineering, including leadership roles at ServiceNow, Recommind and CA Technologies.",
+   "bio": "Murali Swaminathan joined Freshworks as Chief Technology Officer in September 2024. Swaminathan is responsible for Freshworks’ technology roadmap and strategy, leading the company’s global engineering and architecture teams. With over 30 years of experience in software engineering, he has held leadership roles at ServiceNow, Recommind (now OpenText), and CA Technologies (now Broadcom), where he delivered scalable, secure solutions that enabled digital transformation and business agility. Murali holds a master’s degree in Software Engineering Management from Carnegie Mellon University and a bachelor’s degree in electronics and instrumentation from Annamalai University in India.",
+   "previous_companies_count": 3,
+   "education_count": 2,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "name": "Pam Sergeeff",
+   "designation": "Chief Legal Officer and General Counsel",
+   "title_on_official_page": "Chief Legal Officer and General Counsel",
+   "designation_acronyms": "CLO",
+   "role_category": "C-Suite Executive",
+   "function": "Legal & Compliance",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/pamsergeeff/",
+   "photo_url": "https://dam.freshworks.com/m/24c4402e3ee4b9fa/webimage-Pam_928_620.jpg",
+   "summary": "Pam Sergeeff leads Freshworks' worldwide legal organization as Chief Legal Officer and General Counsel. She was previously EVP, general counsel and chief compliance officer at TiVo.",
+   "bio": "Pam Sergeeff is the Chief Legal Officer and general counsel for Freshworks, where she leads the company’s worldwide legal organization, responsible for corporate legal strategy, governance, data protection, privacy, and compliance. Pam was most recently executive Vice President, general counsel, and chief compliance officer at TiVo. Before that, she was executive Vice President and general counsel at Rovi Corporation (which acquired TiVo in 2016) and previously held other senior legal roles at Macrovision and Veritas Software. Pam holds a B.A. in economics from UCLA and a J.D. from UC Berkeley School of Law.",
+   "previous_companies_count": 4,
+   "education_count": 2,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 83
+  },
+  {
+   "person_id": "alex-glanz",
+   "name": "Alex Glanz",
+   "designation": "Chief Strategy Officer",
+   "title_on_official_page": "Chief Strategy Officer",
+   "designation_acronyms": "CSO",
+   "role_category": "C-Suite Executive",
+   "function": "Strategy & Corporate Development",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": 2024,
+   "tenure_years": 2,
+   "linkedin_url": "https://www.linkedin.com/in/alexglanz/",
+   "photo_url": "https://dam.freshworks.com/asset/451fdcb2-659d-44ea-9fcb-4bf983c18e4f/thumbnail/webimage-Alex_v3",
+   "summary": "Alex Glanz is Chief Strategy Officer, responsible for corporate strategy, corporate development and strategic partnerships since joining in 2024. He was previously EVP of Strategy and Corporate Development at Medallia.",
+   "bio": "Alex is the Chief Strategy Officer of Freshworks, where he is responsible for driving corporate strategy, corporate development, and strategic partnerships. Since joining the company in 2024, he has built a consistent track record of executing growth and innovation strategies to accelerate Freshworks' market leadership.\nPrior to Freshworks, Alex was EVP of Strategy and Corporate Development at Medallia. He holds an MBA from UCLA Anderson and a Bachelor of Commerce degree from McGill University.",
+   "previous_companies_count": 1,
+   "education_count": 2,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "ryan-manning",
+   "name": "Ryan Manning",
+   "designation": "Chief Product and Technology Officer",
+   "title_on_official_page": "Chief Product and Technology Officer",
+   "designation_acronyms": "CPTO",
+   "role_category": "C-Suite Executive",
+   "function": "Product",
+   "seniority_tier": 2,
+   "group": "Executive Team",
+   "is_executive": true,
+   "is_board_member": false,
+   "status": "Current (official page)",
+   "joined_year": 2026,
+   "tenure_years": 0,
+   "linkedin_url": "https://www.linkedin.com/in/rpmanning2/",
+   "photo_url": "https://dam.freshworks.com/asset/0d25fab3-97fa-4f91-a8c7-b00c9160f4aa/thumbnail/webimage-Ryan_Manning_928x620",
+   "summary": "Ryan Manning joined Freshworks in August 2026 as Chief Product and Technology Officer, leading global product and engineering. He was previously SVP and Chief Product Officer at BMC Helix.",
+   "bio": "Ryan Manning is the Chief Product and Technology Officer of Freshworks, where he leads the company's global product and engineering organizations. He joined Freshworks in August 2026.\nRyan came to Freshworks from BMC Helix, where he held senior product leadership roles from 2024 to 2026, most recently as Senior Vice President and Chief Product Officer. His work there spanned the company's IT service management, IT operations management and AI portfolio.\nEarlier in his career, Ryan was Vice President, Product Strategy at Coupa Software, the cloud-based business spend management provider, and co-founded servis.ai, a customer relationship management software company, where he served as Chief Revenue Officer.\nRyan holds a B.S. in Business Administration with an emphasis in Finance from San Diego State University.",
+   "previous_companies_count": 3,
+   "education_count": 1,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "roxanne-austin",
+   "name": "Roxanne S. Austin",
+   "designation": "Chairperson of the Board",
+   "title_on_official_page": "Chairperson of the Board",
+   "designation_acronyms": "",
+   "role_category": "Board Chair",
+   "function": "Board Governance",
+   "seniority_tier": 1,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/roxanne-austin-634604104/",
+   "photo_url": "https://dam.freshworks.com/m/730c1ed746cad637/webimage-roxanne.jpg",
+   "summary": "Roxanne S. Austin chairs the Freshworks board and is President and CEO of Austin Investment Advisors. She is a former CEO of DIRECTV and sits on the boards of Verizon, CrowdStrike and AbbVie.",
+   "bio": "Roxanne S. Austin is the President and CEO of Austin Investment Advisors, a private investment and consulting firm. Until 2023, Roxanne chaired the U.S. Mid-Market Investment Advisors Committee of EQT Partners, an investment organization. Roxanne has also served as the President and CEO of Move Networks, Inc., President and CEO of DIRECTV, Inc., EVP and CFO of Hughes Electronics Corporation, and partner at Deloitte & Touche LLP. Currently, she serves on the boards of directors of Verizon Communications, CrowdStrike, and AbbVie. Roxanne holds a B.B.A. in Accounting and Business Administration from the University of Texas at San Antonio.",
+   "previous_companies_count": 6,
+   "education_count": 1,
+   "board_seats_count": 3,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "johanna-flower",
+   "name": "Johanna Flower",
+   "designation": "Independent Director",
+   "title_on_official_page": "Independent Director",
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/jflower/",
+   "photo_url": "https://dam.freshworks.com/m/705707c809c95e21/webimage-Johanna_Modal_1000_1000.jpg",
+   "summary": "Johanna Flower is an independent director and former Chief Marketing Officer of CrowdStrike. She serves on the boards of CrowdStrike, Theta Lake, Seismic and Yellowbrick Data.",
+   "bio": "Johanna Flower most recently served as Chief Marketing Officer of CrowdStrike. She currently serves on the board of directors of CrowdStrike, Theta Lake (a cybersecurity software company), Seismic (an enablement and marketing content management software company), and Yellowbrick Data (a database company). Johanna holds a B.A. in Business Administration from Brighton University, United Kingdom.",
+   "previous_companies_count": 1,
+   "education_count": 1,
+   "board_seats_count": 4,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "sameer-gandhi",
+   "name": "Sameer Gandhi",
+   "designation": "Independent Director",
+   "title_on_official_page": "Independent Director",
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/skgandhi/",
+   "photo_url": "https://dam.freshworks.com/m/2c979d518a8c8e4a/webimage-Sameer_Modal_1000_1000.jpg",
+   "summary": "Sameer Gandhi is an independent director and a partner at the venture capital firm Accel. He also serves on the board of CrowdStrike.",
+   "bio": "Sameer Gandhi is a partner of Accel, a venture capital firm, where he focuses on consumer, software, and services companies. Sameer currently serves on the board of directors of CrowdStrike and several privately-held companies. He holds a B.S. in electrical engineering and an M.S. in electrical engineering and computer science from the Massachusetts Institute of Technology and an M.B.A. from the Stanford Graduate School of Business.",
+   "previous_companies_count": 1,
+   "education_count": 2,
+   "board_seats_count": 1,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "randy-gottfried",
+   "name": "Randy Gottfried",
+   "designation": "Independent Director",
+   "title_on_official_page": "Independent Director",
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/randy-gottfried-06784/",
+   "photo_url": "https://dam.freshworks.com/m/233fcc22448e57c0/webimage-Randy-Gottfried.jpg",
+   "summary": "Randy Gottfried is an independent director and former CFO of AppDynamics. He serves on the board of Attentive Mobile.",
+   "bio": "Randy Gottfried previously served as Chief Financial Officer of AppDynamics, Inc., an application performance management and IT operations analytics company. Randy also serves on the board of directors of Attentive Mobile, a marketing technology company. He holds a B.B.A. in Accounting from the University of Michigan and an M.B.A. in Strategy and Marketing from Northwestern University's Kellogg School of Management.",
+   "previous_companies_count": 1,
+   "education_count": 2,
+   "board_seats_count": 1,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "barry-padgett",
+   "name": "Barry Padgett",
+   "designation": "Independent Director",
+   "title_on_official_page": "Independent Director",
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/barrypadgett/",
+   "photo_url": "https://dam.freshworks.com/m/1c2d102be35abf17/webimage-Barry_Modal_1000_1000.jpg",
+   "summary": "Barry Padgett is an independent director and President and COO of SentinelOne. He was previously CEO of Amperity, CRO of Stripe and President of SAP.",
+   "bio": "Barry Padgett is currently the president and chief operating officer of SentinelOne. He previously served as chief growth officer at SentinelOne and CEO of Amperity, a data unification business. He also served as the Chief Revenue Officer of Stripe and as President of SAP. He holds a B.S. in Applied Mathematics from Union College, an M.B.A. from the University of New South Wales, and an M.S. in Software Engineering from the University of Oxford.",
+   "previous_companies_count": 4,
+   "education_count": 3,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "frank-pelzer",
+   "name": "Frank Pelzer",
+   "designation": "Independent Director",
+   "title_on_official_page": "Independent Director",
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": null,
+   "photo_url": "https://dam.freshworks.com/m/33a63ba08b74936f/webimage-Frank_Modal_1000_1000.jpg",
+   "summary": "Frank Pelzer is an independent director and COO of Spotnana. He previously led the Cloud Business Group at SAP as president and COO.",
+   "bio": "Frank Pelzer is currently the COO of Spotnana, a travel technology and infrastructure services company. He previously served as the president and chief operating officer of the Cloud Business Group at SAP. Frank previously served on the board of directors of Duck Creek Technologies and Benefitfocus. He has a B.A. from Dartmouth College and an M.B.A. from the Tuck School of Business at Dartmouth College.",
+   "previous_companies_count": 2,
+   "education_count": 2,
+   "board_seats_count": 2,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 80
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "name": "Jennifer Taylor",
+   "designation": "Independent Director",
+   "title_on_official_page": "Independent Director",
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Board of Directors",
+   "is_executive": false,
+   "is_board_member": true,
+   "status": "Current (official page)",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/talkwjt/",
+   "photo_url": "https://dam.freshworks.com/m/1bd79e8e04398f2f/webimage-Jennifer_Modal_1000_1000.jpg",
+   "summary": "Jennifer Taylor is an independent director and CEO of Mixpanel. She was previously president of Plaid and held product leadership roles at Cloudflare and Salesforce.",
+   "bio": "Jennifer Taylor is currently the CEO of Mixpanel. Prior to Mixpanel, she served as the president of Plaid, a financial technology company, VP of products at Cloudflare, VP of product management for Data.com and Search at Salesforce. Jennifer holds a B.A. in public policy from Brown University and an M.B.A. from Harvard Business School.",
+   "previous_companies_count": 4,
+   "education_count": 2,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "zachary-nelson",
+   "name": "Zachary Nelson",
+   "designation": "Director (role not stated in bio)",
+   "title_on_official_page": null,
+   "designation_acronyms": "",
+   "role_category": "Independent Director",
+   "function": "Board Governance",
+   "seniority_tier": 3,
+   "group": "Not on current leadership page",
+   "is_executive": false,
+   "is_board_member": false,
+   "status": "Not currently listed",
+   "joined_year": null,
+   "tenure_years": null,
+   "linkedin_url": null,
+   "photo_url": "https://dam.freshworks.com/m/4676207a0fea74d1/webimage-Zachary_Modal_1000_1000.jpg",
+   "summary": "Zachary Nelson is the former CEO of NetSuite, which Oracle acquired in 2016. His bio does not state a current Freshworks role.",
+   "bio": "Zachary Nelson was previously the CEO at NetSuite, a business management software company that was acquired by Oracle Corporation, a computer technology company, in November 2016. Zachary also serves on the board of directors of PagerDuty, an incident management platform company, and privately held Acumatica, an enterprise resource planning software company. He holds a B.S. in Biological Sciences and an M.A. in Anthropology from Stanford University.",
+   "previous_companies_count": 1,
+   "education_count": 1,
+   "board_seats_count": 2,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 67
+  },
+  {
+   "person_id": "girish-mathrubootham",
+   "name": "Girish Mathrubootham",
+   "designation": "Founder and Executive Chairman",
+   "title_on_official_page": null,
+   "designation_acronyms": "CEO",
+   "role_category": "Founder",
+   "function": "Executive Leadership",
+   "seniority_tier": 1,
+   "group": "Not on current leadership page",
+   "is_executive": false,
+   "is_board_member": false,
+   "status": "Not currently listed",
+   "joined_year": 2010,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/girish1/",
+   "photo_url": "https://dam.freshworks.com/m/30e94fc1a7787b42/webimage-Girish_Modal_1000_1000.jpg",
+   "summary": "Girish Mathrubootham founded Freshworks and served as its CEO from 2010 to 2024, taking it to a Nasdaq listing. His bio describes him as Founder and Executive Chairman.",
+   "bio": "Girish Mathrubootham is the Founder and Executive Chairman of Freshworks. Within 10 years, with backing from leading investors including Accel, Sequoia, Tiger Global Management, and CapitalG, Girish took Freshworks from an idea to a leading software company listed on Nasdaq (FRSH).\nGirish served as CEO from 2010 to 2024. Under his leadership, Freshworks expanded its operations to 13 global locations to serve over 67,000 customers worldwide. He is also a prominent venture capital investor and advisor to over 60 companies. Girish is a founding member of SaaSBoomi, Asia’s largest community of founders and product builders, and a founding partner of Together Fund, a founder-first VC. Additionally, Girish founded FC Madras, a football academy with aspirations to be India’s most progressive finishing school for meritorious football talent.",
+   "previous_companies_count": 0,
+   "education_count": 0,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": true,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "name": "Mika Yamamoto",
+   "designation": "Chief Integrated Customer Growth Officer",
+   "title_on_official_page": null,
+   "designation_acronyms": "",
+   "role_category": "C-Suite Executive",
+   "function": "Marketing",
+   "seniority_tier": 2,
+   "group": "Not on current leadership page",
+   "is_executive": false,
+   "is_board_member": false,
+   "status": "Not currently listed",
+   "joined_year": 2023,
+   "tenure_years": null,
+   "linkedin_url": null,
+   "photo_url": "https://dam.freshworks.com/m/60cfd0a6a94e1682/webimage-Mika-Yamamoto_1000_1000.jpg",
+   "summary": "Mika Yamamoto joined Freshworks in November 2023 as Chief Integrated Customer Growth Officer. She was previously EVP and chief customer engagement and marketing officer at F5.",
+   "bio": "Mika Yamamoto joined Freshworks in November 2023. As Chief Integrated Customer Growth Officer she leads Marketing, Customer Support, Small Business, Commercial Sales, and Customer Success teams. Her global experience has focused on leading diverse teams and transforming organizations to scale growth. Prior to Freshworks she was executive VP and chief customer engagement and marketing officer at F5. Prior to F5 she was global president of Marketo, becoming SVP and general manager of Marketo at Adobe after it was acquired. Mika has also served as chief digital marketing officer and CMO of SMB for SAP. In addition, she has held senior leadership roles at Amazon Books, Microsoft Windows and Microsoft Stores, Gartner, and Accenture. She holds a B.A. in commerce with a focus on economics and marketing from Queen’s University in Canada and serves on the boards of BlackLine, the Rainier Valley Food Bank, and the United Way of King County.",
+   "previous_companies_count": 8,
+   "education_count": 1,
+   "board_seats_count": 3,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 83
+  },
+  {
+   "person_id": "ian-tickle",
+   "name": "Ian Tickle",
+   "designation": "Chief Revenue Officer",
+   "title_on_official_page": null,
+   "designation_acronyms": "CRO",
+   "role_category": "C-Suite Executive",
+   "function": "Sales & Revenue",
+   "seniority_tier": 2,
+   "group": "Not on current leadership page",
+   "is_executive": false,
+   "is_board_member": false,
+   "status": "Not currently listed",
+   "joined_year": 2024,
+   "tenure_years": null,
+   "linkedin_url": "https://www.linkedin.com/in/ian-tickle-5a463a2/",
+   "photo_url": "https://dam.freshworks.com/m/3ea2c58e3b68ae52/webimage-Ian_1000x1000-copy.jpg",
+   "summary": "Ian Tickle's bio describes him as Chief Revenue Officer; he joined Freshworks in 2024 as SVP and GM of International Sales. He was previously President and CRO at Domo.",
+   "bio": "Ian Tickle is the Chief Revenue Officer of Freshworks, where he is responsible for overseeing all sales, customer success and customer experience functions and driving the company’s mid-market and enterprise new business growth. Previously, Ian was Freshworks’ Chief of Global Field Operations and prior to that, he led the field sales group for Europe.\nIan joined Freshworks in 2024 as Senior Vice President and General Manager of International Sales. Prior to Freshworks, he was President and Chief Revenue Officer at Domo and Vice President EMEA, SaaS Solutions, at Oracle. Ian has also held leadership roles at SaaS companies Matillion, Adobe, and Tripwire. Throughout his career, Ian has consistently demonstrated expertise in scaling international operations, fostering significant revenue growth in highly competitive markets, and guiding organizations through critical transformation initiatives across Europe, the Middle East, and Africa.",
+   "previous_companies_count": 5,
+   "education_count": 0,
+   "board_seats_count": 0,
+   "source_id": "fw_leadership",
+   "source_url": "https://www.freshworks.com/company/leadership/",
+   "scraped_at": "2026-12-06T09:19:09+00:00",
+   "is_founder": false,
+   "data_completeness_pct": 100
+  },
+  {
+   "person_id": "shan-krishnasamy",
+   "name": "Shan Krishnasamy",
+   "designation": "Co-founder",
+   "title_on_official_page": null,
+   "designation_acronyms": "",
+   "role_category": "Founder",
+   "function": "Executive Leadership",
+   "seniority_tier": 1,
+   "group": "Founder (Wikipedia)",
+   "is_executive": false,
+   "is_board_member": false,
+   "status": "Not currently listed",
+   "joined_year": 2010,
+   "tenure_years": null,
+   "linkedin_url": null,
+   "photo_url": null,
+   "summary": "Shan Krishnasamy co-founded Freshworks (as Freshdesk) in Chennai in 2010, according to Wikipedia. No official Freshworks bio is published.",
+   "bio": null,
+   "previous_companies_count": 0,
+   "education_count": 0,
+   "board_seats_count": 0,
+   "source_id": "wikipedia",
+   "source_url": "https://en.wikipedia.org/wiki/Freshworks",
+   "scraped_at": "2026-12-06T09:19:14+00:00",
+   "is_founder": true,
+   "data_completeness_pct": 50
+  }
+ ],
+ "person_experience": [
+  {
+   "person_id": "dennis-woodside",
+   "organisation": "Dropbox",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "dennis-woodside",
+   "organisation": "Google",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "dennis-woodside",
+   "organisation": "Motorola Mobility",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "dennis-woodside",
+   "organisation": "Boys & Girls Club of the Peninsula",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "dennis-woodside",
+   "organisation": "American Red Cross",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "dennis-woodside",
+   "organisation": "ServiceNow",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "organisation": "You.com",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "organisation": "Lightspeed Commerce",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "organisation": "Dropbox",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "organisation": "Klaviyo",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "organisation": "Owlet",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "organisation": "Zuora",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "organisation": "NetApp",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "organisation": "Siebel Systems",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "organisation": "Hinge Health",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "organisation": "Oanda",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "organisation": "Compass",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "enrique-ortegon",
+   "organisation": "DocuSign",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "enrique-ortegon",
+   "organisation": "Salesforce",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "johanna-jackman",
+   "organisation": "Airtable",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "johanna-jackman",
+   "organisation": "Pure Storage",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "johanna-jackman",
+   "organisation": "LinkedIn",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "johanna-jackman",
+   "organisation": "Grafana Labs",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "murali-swaminathan",
+   "organisation": "ServiceNow",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "murali-swaminathan",
+   "organisation": "Recommind",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "murali-swaminathan",
+   "organisation": "CA Technologies",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "organisation": "TiVo",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "organisation": "Rovi Corporation",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "organisation": "Macrovision",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "organisation": "Veritas Software",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "alex-glanz",
+   "organisation": "Medallia",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ryan-manning",
+   "organisation": "BMC Helix",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ryan-manning",
+   "organisation": "Coupa Software",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ryan-manning",
+   "organisation": "servis.ai",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "Austin Investment Advisors",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "EQT Partners",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "Move Networks",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "DIRECTV",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "Hughes Electronics Corporation",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "Deloitte & Touche LLP",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "Verizon Communications",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "CrowdStrike",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "organisation": "AbbVie",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "johanna-flower",
+   "organisation": "CrowdStrike",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "johanna-flower",
+   "organisation": "CrowdStrike",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "johanna-flower",
+   "organisation": "Theta Lake",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "johanna-flower",
+   "organisation": "Seismic",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "johanna-flower",
+   "organisation": "Yellowbrick Data",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "sameer-gandhi",
+   "organisation": "Accel",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "sameer-gandhi",
+   "organisation": "CrowdStrike",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "randy-gottfried",
+   "organisation": "AppDynamics",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "randy-gottfried",
+   "organisation": "Attentive Mobile",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "barry-padgett",
+   "organisation": "SentinelOne",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "barry-padgett",
+   "organisation": "Amperity",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "barry-padgett",
+   "organisation": "Stripe",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "barry-padgett",
+   "organisation": "SAP",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "frank-pelzer",
+   "organisation": "Spotnana",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "frank-pelzer",
+   "organisation": "SAP",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "frank-pelzer",
+   "organisation": "Duck Creek Technologies",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "frank-pelzer",
+   "organisation": "Benefitfocus",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "organisation": "Mixpanel",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "organisation": "Plaid",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "organisation": "Cloudflare",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "organisation": "Salesforce",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "zachary-nelson",
+   "organisation": "NetSuite",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "zachary-nelson",
+   "organisation": "PagerDuty",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "zachary-nelson",
+   "organisation": "Acumatica",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "F5",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Marketo",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Adobe",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "SAP",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Amazon Books",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Microsoft",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Gartner",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Accenture",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "BlackLine",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "Rainier Valley Food Bank",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "organisation": "United Way of King County",
+   "relation": "Board seat"
+  },
+  {
+   "person_id": "ian-tickle",
+   "organisation": "Domo",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ian-tickle",
+   "organisation": "Oracle",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ian-tickle",
+   "organisation": "Matillion",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ian-tickle",
+   "organisation": "Adobe",
+   "relation": "Previous / other employer"
+  },
+  {
+   "person_id": "ian-tickle",
+   "organisation": "Tripwire",
+   "relation": "Previous / other employer"
+  }
+ ],
+ "person_education": [
+  {
+   "person_id": "dennis-woodside",
+   "institution": "Cornell University",
+   "degree": "B.S. in Industrial Relations"
+  },
+  {
+   "person_id": "dennis-woodside",
+   "institution": "Stanford Law School",
+   "degree": "J.D."
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "institution": "Bangalore University",
+   "degree": "Computer science degree"
+  },
+  {
+   "person_id": "kady-srinivasan",
+   "institution": "UNC Chapel Hill",
+   "degree": "MBA"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "institution": "Stanford University",
+   "degree": "MBA"
+  },
+  {
+   "person_id": "tyler-sloat",
+   "institution": "Boston College",
+   "degree": "B.A."
+  },
+  {
+   "person_id": "enrique-ortegon",
+   "institution": "Stanford Graduate School of Business",
+   "degree": "MBA"
+  },
+  {
+   "person_id": "johanna-jackman",
+   "institution": "Queensland University of Technology",
+   "degree": "Bachelor of Business"
+  },
+  {
+   "person_id": "murali-swaminathan",
+   "institution": "Carnegie Mellon University",
+   "degree": "Master's in Software Engineering Management"
+  },
+  {
+   "person_id": "murali-swaminathan",
+   "institution": "Annamalai University",
+   "degree": "Bachelor's in electronics and instrumentation"
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "institution": "UCLA",
+   "degree": "B.A. in economics"
+  },
+  {
+   "person_id": "pam-sergeeff",
+   "institution": "UC Berkeley School of Law",
+   "degree": "J.D."
+  },
+  {
+   "person_id": "alex-glanz",
+   "institution": "UCLA Anderson",
+   "degree": "MBA"
+  },
+  {
+   "person_id": "alex-glanz",
+   "institution": "McGill University",
+   "degree": "Bachelor of Commerce"
+  },
+  {
+   "person_id": "ryan-manning",
+   "institution": "San Diego State University",
+   "degree": "B.S. in Business Administration"
+  },
+  {
+   "person_id": "roxanne-austin",
+   "institution": "University of Texas at San Antonio",
+   "degree": "B.B.A. in Accounting and Business Administration"
+  },
+  {
+   "person_id": "johanna-flower",
+   "institution": "Brighton University",
+   "degree": "B.A. in Business Administration"
+  },
+  {
+   "person_id": "sameer-gandhi",
+   "institution": "Massachusetts Institute of Technology",
+   "degree": "B.S. and M.S. in electrical engineering and computer science"
+  },
+  {
+   "person_id": "sameer-gandhi",
+   "institution": "Stanford Graduate School of Business",
+   "degree": "M.B.A."
+  },
+  {
+   "person_id": "randy-gottfried",
+   "institution": "University of Michigan",
+   "degree": "B.B.A. in Accounting"
+  },
+  {
+   "person_id": "randy-gottfried",
+   "institution": "Kellogg School of Management",
+   "degree": "M.B.A. in Strategy and Marketing"
+  },
+  {
+   "person_id": "barry-padgett",
+   "institution": "Union College",
+   "degree": "B.S. in Applied Mathematics"
+  },
+  {
+   "person_id": "barry-padgett",
+   "institution": "University of New South Wales",
+   "degree": "M.B.A."
+  },
+  {
+   "person_id": "barry-padgett",
+   "institution": "University of Oxford",
+   "degree": "M.S. in Software Engineering"
+  },
+  {
+   "person_id": "frank-pelzer",
+   "institution": "Dartmouth College",
+   "degree": "B.A."
+  },
+  {
+   "person_id": "frank-pelzer",
+   "institution": "Tuck School of Business",
+   "degree": "M.B.A."
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "institution": "Brown University",
+   "degree": "B.A. in public policy"
+  },
+  {
+   "person_id": "jennifer-taylor",
+   "institution": "Harvard Business School",
+   "degree": "M.B.A."
+  },
+  {
+   "person_id": "zachary-nelson",
+   "institution": "Stanford University",
+   "degree": "B.S. in Biological Sciences and M.A. in Anthropology"
+  },
+  {
+   "person_id": "mika-yamamoto",
+   "institution": "Queen’s University",
+   "degree": "B.A. in commerce"
+  }
+ ],
+ "offices": [
+  {
+   "office_id": "san-mateo-ca",
+   "city": "San Mateo",
+   "label": "San Mateo, CA",
+   "country": "United States",
+   "country_code": "US",
+   "region": "Americas",
+   "is_hq": true,
+   "address": "2950 S. Delaware Street, Suite 201, San Mateo, CA 94403",
+   "phone": "+1 855 747 6767",
+   "latitude": 37.496904,
+   "longitude": -122.3330573,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "denver-co",
+   "city": "Denver",
+   "label": "Denver, CO",
+   "country": "United States",
+   "country_code": "US",
+   "region": "Americas",
+   "is_hq": false,
+   "address": "1200 17th St, Suite 25-00, Denver, CO 80202",
+   "phone": "+1 855 747 6767",
+   "latitude": 39.7392364,
+   "longitude": -104.984862,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "bellevue-wa",
+   "city": "Bellevue",
+   "label": "Bellevue, WA",
+   "country": "United States",
+   "country_code": "US",
+   "region": "Americas",
+   "is_hq": false,
+   "address": "10900 NE 8th St., Suite 600, Bellevue, WA 98004",
+   "phone": null,
+   "latitude": 47.6144219,
+   "longitude": -122.192337,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "boston-ma",
+   "city": "Boston",
+   "label": "Boston, MA",
+   "country": "United States",
+   "country_code": "US",
+   "region": "Americas",
+   "is_hq": false,
+   "address": "1 Federal St., Floor 22, Suite C, Boston, MA 02110",
+   "phone": null,
+   "latitude": 42.3588336,
+   "longitude": -71.0578303,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "chennai-india",
+   "city": "Chennai",
+   "label": "Chennai, India",
+   "country": "India",
+   "country_code": "IN",
+   "region": "APAC",
+   "is_hq": false,
+   "address": "Global Infocity, Block B, 40 MGR Road, Chennai 600 096",
+   "phone": "+91 44 6667 8040",
+   "latitude": 13.0800915,
+   "longitude": 80.2807978,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "bangalore-india",
+   "city": "Bangalore",
+   "label": "Bangalore, India",
+   "country": "India",
+   "country_code": "IN",
+   "region": "APAC",
+   "is_hq": false,
+   "address": "Campus 32, 5th floor, RMZ EcoWorld, Sarjapur, Marathahalli Outer Ring Road, Bhoganahalli Village, Varthur Hobli, Bengaluru East Taluk, Bengaluru — 560103",
+   "phone": "+91 44 6667 8040",
+   "latitude": 12.9767936,
+   "longitude": 77.590082,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "hyderabad-india",
+   "city": "Hyderabad",
+   "label": "Hyderabad, India",
+   "country": "India",
+   "country_code": "IN",
+   "region": "APAC",
+   "is_hq": false,
+   "address": "Sky Two, Wing A | 13th Floor, Prestige Sky Tech, ISB Road, Nanakramguda, Hyderabad, Telangana 500032",
+   "phone": "+91 44 6667 8072",
+   "latitude": 17.360589,
+   "longitude": 78.4740613,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "paris-france",
+   "city": "Paris",
+   "label": "Paris, France",
+   "country": "France",
+   "country_code": "FR",
+   "region": "EMEA",
+   "is_hq": false,
+   "address": "Freshworks SAS, 32 Avenue de l'Opéra, 2nd Floor, 75002 Paris, France",
+   "phone": null,
+   "latitude": 48.8588897,
+   "longitude": 2.320041,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "utrecht-netherlands",
+   "city": "Utrecht",
+   "label": "Utrecht, Netherlands",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "region": "EMEA",
+   "is_hq": false,
+   "address": "Stationsplein 32, 3511 ED Utrecht",
+   "phone": "+31 85 001 3362",
+   "latitude": 52.0841923,
+   "longitude": 5.0988034,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "london-uk",
+   "city": "London",
+   "label": "London, UK",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "region": "EMEA",
+   "is_hq": false,
+   "address": "79 Hatton Garden, London EC1N 8JS",
+   "phone": "+44 8081 698 824",
+   "latitude": 51.5074456,
+   "longitude": -0.1277653,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "berlin-germany",
+   "city": "Berlin",
+   "label": "Berlin, Germany",
+   "country": "Germany",
+   "country_code": "DE",
+   "region": "EMEA",
+   "is_hq": false,
+   "address": "Neue Grünstraße 17, 10179 Berlin",
+   "phone": "+49 305 884 9246",
+   "latitude": 52.5173885,
+   "longitude": 13.3951309,
+   "source_id": "fw_contact"
+  },
+  {
+   "office_id": "sydney-australia",
+   "city": "Sydney",
+   "label": "Sydney, Australia",
+   "country": "Australia",
+   "country_code": "AU",
+   "region": "APAC",
+   "is_hq": false,
+   "address": "135 King St, Suite 2126, Sydney NSW 2000, Australia",
+   "phone": "+61 1800 861 302",
+   "latitude": -33.8698439,
+   "longitude": 151.2082848,
+   "source_id": "fw_contact"
+  }
+ ],
+ "products": [
+  {
+   "product_id": "freshservice",
+   "product": "Freshservice",
+   "category": "IT Service Management",
+   "audience": "IT teams",
+   "url": "https://www.freshworks.com/freshservice/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshservice-for-msps",
+   "product": "Freshservice for MSPs",
+   "category": "IT Service Management",
+   "audience": "Managed service providers",
+   "url": "https://www.freshworks.com/freshservice/msp/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshservice-for-business-teams",
+   "product": "Freshservice for Business Teams",
+   "category": "IT Service Management",
+   "audience": "Business teams",
+   "url": "https://www.freshworks.com/freshservice/business-teams/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshdesk-omni",
+   "product": "Freshdesk Omni",
+   "category": "Customer Service",
+   "audience": null,
+   "url": "https://www.freshworks.com/freshdesk/omni/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshdesk",
+   "product": "Freshdesk",
+   "category": "Customer Service",
+   "audience": "Customer support teams",
+   "url": "https://www.freshworks.com/freshdesk/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshchat",
+   "product": "Freshchat",
+   "category": "Customer Service",
+   "audience": null,
+   "url": "https://www.freshworks.com/live-chat-software/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshsales",
+   "product": "Freshsales",
+   "category": "CRM & Sales",
+   "audience": "Sales teams",
+   "url": "https://www.freshworks.com/crm/sales/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshsales-suite",
+   "product": "Freshsales Suite",
+   "category": "CRM & Sales",
+   "audience": "Sales teams",
+   "url": "https://www.freshworks.com/crm/suite/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshmarketer",
+   "product": "Freshmarketer",
+   "category": "Marketing",
+   "audience": "Marketing teams",
+   "url": "https://www.freshworks.com/crm/marketing/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshworks-platform",
+   "product": "Freshworks Platform",
+   "category": "Platform & AI",
+   "audience": null,
+   "url": "https://www.freshworks.com/platform/",
+   "source_id": "fw_about"
+  },
+  {
+   "product_id": "freshworks-ai",
+   "product": "Freshworks AI",
+   "category": "Platform & AI",
+   "audience": null,
+   "url": "https://www.freshworks.com/platform/ai-capability/",
+   "source_id": "fw_about"
+  }
+ ],
+ "financials": [
+  {
+   "fiscal_year": 2019,
+   "revenue": 172377000,
+   "gross_profit": 135915000,
+   "operating_income": -29670000,
+   "net_income": -31125000,
+   "rd_expense": 38559000,
+   "sales_marketing_expense": 111115000,
+   "gross_margin_pct": 78.8,
+   "operating_margin_pct": -17.2,
+   "net_margin_pct": -18.1,
+   "revenue_growth_pct": null,
+   "source_id": "sec_edgar"
+  },
+  {
+   "fiscal_year": 2020,
+   "revenue": 249659000,
+   "gross_profit": 197167000,
+   "operating_income": -56112000,
+   "net_income": -57294000,
+   "rd_expense": 69210000,
+   "sales_marketing_expense": 133277000,
+   "gross_margin_pct": 79.0,
+   "operating_margin_pct": -22.5,
+   "net_margin_pct": -22.9,
+   "revenue_growth_pct": 44.8,
+   "source_id": "sec_edgar"
+  },
+  {
+   "fiscal_year": 2021,
+   "revenue": 371022000,
+   "gross_profit": 292992000,
+   "operating_income": -204782000,
+   "net_income": -191995000,
+   "rd_expense": 120407000,
+   "sales_marketing_expense": 260345000,
+   "gross_margin_pct": 79.0,
+   "operating_margin_pct": -55.2,
+   "net_margin_pct": -51.7,
+   "revenue_growth_pct": 48.6,
+   "source_id": "sec_edgar"
+  },
+  {
+   "fiscal_year": 2022,
+   "revenue": 497999000,
+   "gross_profit": 402227000,
+   "operating_income": -233372000,
+   "net_income": -232132000,
+   "rd_expense": 135543000,
+   "sales_marketing_expense": 343207000,
+   "gross_margin_pct": 80.8,
+   "operating_margin_pct": -46.9,
+   "net_margin_pct": -46.6,
+   "revenue_growth_pct": 34.2,
+   "source_id": "sec_edgar"
+  },
+  {
+   "fiscal_year": 2023,
+   "revenue": 596432000,
+   "gross_profit": 493063000,
+   "operating_income": -170172000,
+   "net_income": -137436000,
+   "rd_expense": 137756000,
+   "sales_marketing_expense": 357781000,
+   "gross_margin_pct": 82.7,
+   "operating_margin_pct": -28.5,
+   "net_margin_pct": -23.0,
+   "revenue_growth_pct": 19.8,
+   "source_id": "sec_edgar"
+  },
+  {
+   "fiscal_year": 2024,
+   "revenue": 720420000,
+   "gross_profit": 607090000,
+   "operating_income": -138610000,
+   "net_income": -95368000,
+   "rd_expense": 164590000,
+   "sales_marketing_expense": 390817000,
+   "gross_margin_pct": 84.3,
+   "operating_margin_pct": -19.2,
+   "net_margin_pct": -13.2,
+   "revenue_growth_pct": 20.8,
+   "source_id": "sec_edgar"
+  },
+  {
+   "fiscal_year": 2025,
+   "revenue": 838809000,
+   "gross_profit": 712664000,
+   "operating_income": 13205000,
+   "net_income": 183723000,
+   "rd_expense": 163208000,
+   "sales_marketing_expense": 394753000,
+   "gross_margin_pct": 85.0,
+   "operating_margin_pct": 1.6,
+   "net_margin_pct": 21.9,
+   "revenue_growth_pct": 16.4,
+   "source_id": "sec_edgar"
+  }
+ ],
+ "organisations": [
+  {
+   "org_id": "crowdstrike",
+   "name": "CrowdStrike",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 3
+  },
+  {
+   "org_id": "sap",
+   "name": "SAP",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 3
+  },
+  {
+   "org_id": "adobe",
+   "name": "Adobe",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 2
+  },
+  {
+   "org_id": "dropbox",
+   "name": "Dropbox",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 2
+  },
+  {
+   "org_id": "salesforce",
+   "name": "Salesforce",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 2
+  },
+  {
+   "org_id": "servicenow",
+   "name": "ServiceNow",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 2
+  },
+  {
+   "org_id": "abbvie",
+   "name": "AbbVie",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "accel",
+   "name": "Accel",
+   "org_type": "Investor (Venture Capital)",
+   "source_id": "wikipedia",
+   "linked_people": 1
+  },
+  {
+   "org_id": "accenture",
+   "name": "Accenture",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "acumatica",
+   "name": "Acumatica",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "airtable",
+   "name": "Airtable",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "amazon-books",
+   "name": "Amazon Books",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "american-red-cross",
+   "name": "American Red Cross",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "amperity",
+   "name": "Amperity",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "appdynamics",
+   "name": "AppDynamics",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "attentive-mobile",
+   "name": "Attentive Mobile",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "austin-investment-advisors",
+   "name": "Austin Investment Advisors",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "bmc-helix",
+   "name": "BMC Helix",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "benefitfocus",
+   "name": "Benefitfocus",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "blackline",
+   "name": "BlackLine",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "boys-girls-club-of-the-peninsula",
+   "name": "Boys & Girls Club of the Peninsula",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "ca-technologies",
+   "name": "CA Technologies",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "cloudflare",
+   "name": "Cloudflare",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "compass",
+   "name": "Compass",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "coupa-software",
+   "name": "Coupa Software",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "directv",
+   "name": "DIRECTV",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "deloitte-touche-llp",
+   "name": "Deloitte & Touche LLP",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "docusign",
+   "name": "DocuSign",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "domo",
+   "name": "Domo",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "duck-creek-technologies",
+   "name": "Duck Creek Technologies",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "eqt-partners",
+   "name": "EQT Partners",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "f5",
+   "name": "F5",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "gartner",
+   "name": "Gartner",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "google",
+   "name": "Google",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "grafana-labs",
+   "name": "Grafana Labs",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "hinge-health",
+   "name": "Hinge Health",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "hughes-electronics-corporation",
+   "name": "Hughes Electronics Corporation",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "klaviyo",
+   "name": "Klaviyo",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "lightspeed-commerce",
+   "name": "Lightspeed Commerce",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "linkedin",
+   "name": "LinkedIn",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "macrovision",
+   "name": "Macrovision",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "marketo",
+   "name": "Marketo",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "matillion",
+   "name": "Matillion",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "medallia",
+   "name": "Medallia",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "microsoft",
+   "name": "Microsoft",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "mixpanel",
+   "name": "Mixpanel",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "motorola-mobility",
+   "name": "Motorola Mobility",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "move-networks",
+   "name": "Move Networks",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "netapp",
+   "name": "NetApp",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "netsuite",
+   "name": "NetSuite",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "oanda",
+   "name": "Oanda",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "oracle",
+   "name": "Oracle",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "owlet",
+   "name": "Owlet",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "pagerduty",
+   "name": "PagerDuty",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "plaid",
+   "name": "Plaid",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "pure-storage",
+   "name": "Pure Storage",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "rainier-valley-food-bank",
+   "name": "Rainier Valley Food Bank",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "recommind",
+   "name": "Recommind",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "rovi-corporation",
+   "name": "Rovi Corporation",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "seismic",
+   "name": "Seismic",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "sentinelone",
+   "name": "SentinelOne",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "siebel-systems",
+   "name": "Siebel Systems",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "spotnana",
+   "name": "Spotnana",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "stripe",
+   "name": "Stripe",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "theta-lake",
+   "name": "Theta Lake",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "tivo",
+   "name": "TiVo",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "tripwire",
+   "name": "Tripwire",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "united-way-of-king-county",
+   "name": "United Way of King County",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "veritas-software",
+   "name": "Veritas Software",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "verizon-communications",
+   "name": "Verizon Communications",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "yellowbrick-data",
+   "name": "Yellowbrick Data",
+   "org_type": "Board affiliation",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "you-com",
+   "name": "You.com",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "zuora",
+   "name": "Zuora",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "servis-ai",
+   "name": "servis.ai",
+   "org_type": "Former employer",
+   "source_id": "fw_leadership",
+   "linked_people": 1
+  },
+  {
+   "org_id": "1click-io",
+   "name": "1CLICK.io",
+   "org_type": "Acquired company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "capitalg",
+   "name": "CapitalG",
+   "org_type": "Investor (Corporate VC)",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "device42",
+   "name": "Device42",
+   "org_type": "Acquired company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "firehydrant",
+   "name": "FireHydrant",
+   "org_type": "Acquired company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "frilp",
+   "name": "Frilp",
+   "org_type": "Acquired company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "intercom",
+   "name": "Intercom",
+   "org_type": "Comparable company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "konotor",
+   "name": "Konotor",
+   "org_type": "Acquired company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "liveperson",
+   "name": "LivePerson",
+   "org_type": "Comparable company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "sequoia-capital",
+   "name": "Sequoia Capital",
+   "org_type": "Investor (Venture Capital)",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "tiger-global-management",
+   "name": "Tiger Global Management",
+   "org_type": "Investor (Growth Equity / Hedge Fund)",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  },
+  {
+   "org_id": "zendesk",
+   "name": "Zendesk",
+   "org_type": "Comparable company",
+   "source_id": "wikipedia",
+   "linked_people": 0
+  }
+ ],
+ "relationships": [
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "1click-io",
+   "target_type": "Organisation",
+   "relationship": "Acquired",
+   "year": 2015,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "konotor",
+   "target_type": "Organisation",
+   "relationship": "Acquired",
+   "year": 2015,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "frilp",
+   "target_type": "Organisation",
+   "relationship": "Acquired",
+   "year": 2015,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "device42",
+   "target_type": "Organisation",
+   "relationship": "Acquired",
+   "year": 2024,
+   "detail": "$230 million",
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "firehydrant",
+   "target_type": "Organisation",
+   "relationship": "Acquired",
+   "year": 2026,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "accel",
+   "source_type": "Organisation",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Invested in",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "capitalg",
+   "source_type": "Organisation",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Invested in",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "tiger-global-management",
+   "source_type": "Organisation",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Invested in",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "sequoia-capital",
+   "source_type": "Organisation",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Invested in",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "intercom",
+   "target_type": "Organisation",
+   "relationship": "Comparable to",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "liveperson",
+   "target_type": "Organisation",
+   "relationship": "Comparable to",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "freshworks",
+   "source_type": "Company",
+   "target_id_node": "zendesk",
+   "target_type": "Organisation",
+   "relationship": "Comparable to",
+   "year": null,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": 2022,
+   "detail": "Chief Executive Officer and President",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "kady-srinivasan",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": null,
+   "detail": "Chief Marketing Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": 2020,
+   "detail": "Chief Financial Officer and Chief Operating Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "enrique-ortegon",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": 2025,
+   "detail": "Interim Global Revenue Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-jackman",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": null,
+   "detail": "Chief People Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "murali-swaminathan",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": 2024,
+   "detail": "Chief Technology Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "pam-sergeeff",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": null,
+   "detail": "Chief Legal Officer and General Counsel",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "alex-glanz",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": 2024,
+   "detail": "Chief Strategy Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ryan-manning",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Executive",
+   "year": 2026,
+   "detail": "Chief Product and Technology Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Chair",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-flower",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "sameer-gandhi",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "randy-gottfried",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "barry-padgett",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "frank-pelzer",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "jennifer-taylor",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Board member",
+   "year": null,
+   "detail": "Director",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "zachary-nelson",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Former / unlisted",
+   "year": null,
+   "detail": "Director (role not stated in bio)",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "girish-mathrubootham",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Founded",
+   "year": 2010,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Former / unlisted",
+   "year": 2023,
+   "detail": "Chief Integrated Customer Growth Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ian-tickle",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Former / unlisted",
+   "year": 2024,
+   "detail": "Chief Revenue Officer",
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "shan-krishnasamy",
+   "source_type": "Person",
+   "target_id_node": "freshworks",
+   "target_type": "Company",
+   "relationship": "Founded",
+   "year": 2010,
+   "detail": null,
+   "evidence_source": "wikipedia"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "dropbox",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "google",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "motorola-mobility",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "boys-girls-club-of-the-peninsula",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "american-red-cross",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "dennis-woodside",
+   "source_type": "Person",
+   "target_id_node": "servicenow",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "kady-srinivasan",
+   "source_type": "Person",
+   "target_id_node": "you-com",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "kady-srinivasan",
+   "source_type": "Person",
+   "target_id_node": "lightspeed-commerce",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "kady-srinivasan",
+   "source_type": "Person",
+   "target_id_node": "dropbox",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "kady-srinivasan",
+   "source_type": "Person",
+   "target_id_node": "klaviyo",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "kady-srinivasan",
+   "source_type": "Person",
+   "target_id_node": "owlet",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "zuora",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "netapp",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "siebel-systems",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "hinge-health",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "oanda",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "tyler-sloat",
+   "source_type": "Person",
+   "target_id_node": "compass",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "enrique-ortegon",
+   "source_type": "Person",
+   "target_id_node": "docusign",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "enrique-ortegon",
+   "source_type": "Person",
+   "target_id_node": "salesforce",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-jackman",
+   "source_type": "Person",
+   "target_id_node": "airtable",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-jackman",
+   "source_type": "Person",
+   "target_id_node": "pure-storage",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-jackman",
+   "source_type": "Person",
+   "target_id_node": "linkedin",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-jackman",
+   "source_type": "Person",
+   "target_id_node": "grafana-labs",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "murali-swaminathan",
+   "source_type": "Person",
+   "target_id_node": "servicenow",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "murali-swaminathan",
+   "source_type": "Person",
+   "target_id_node": "recommind",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "murali-swaminathan",
+   "source_type": "Person",
+   "target_id_node": "ca-technologies",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "pam-sergeeff",
+   "source_type": "Person",
+   "target_id_node": "tivo",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "pam-sergeeff",
+   "source_type": "Person",
+   "target_id_node": "rovi-corporation",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "pam-sergeeff",
+   "source_type": "Person",
+   "target_id_node": "macrovision",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "pam-sergeeff",
+   "source_type": "Person",
+   "target_id_node": "veritas-software",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "alex-glanz",
+   "source_type": "Person",
+   "target_id_node": "medallia",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ryan-manning",
+   "source_type": "Person",
+   "target_id_node": "bmc-helix",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ryan-manning",
+   "source_type": "Person",
+   "target_id_node": "coupa-software",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ryan-manning",
+   "source_type": "Person",
+   "target_id_node": "servis-ai",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "austin-investment-advisors",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "eqt-partners",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "move-networks",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "directv",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "hughes-electronics-corporation",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "deloitte-touche-llp",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "verizon-communications",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "crowdstrike",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "roxanne-austin",
+   "source_type": "Person",
+   "target_id_node": "abbvie",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-flower",
+   "source_type": "Person",
+   "target_id_node": "crowdstrike",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-flower",
+   "source_type": "Person",
+   "target_id_node": "crowdstrike",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-flower",
+   "source_type": "Person",
+   "target_id_node": "theta-lake",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-flower",
+   "source_type": "Person",
+   "target_id_node": "seismic",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "johanna-flower",
+   "source_type": "Person",
+   "target_id_node": "yellowbrick-data",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "sameer-gandhi",
+   "source_type": "Person",
+   "target_id_node": "accel",
+   "target_type": "Organisation",
+   "relationship": "Partner at investor",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "sameer-gandhi",
+   "source_type": "Person",
+   "target_id_node": "crowdstrike",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "randy-gottfried",
+   "source_type": "Person",
+   "target_id_node": "appdynamics",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "randy-gottfried",
+   "source_type": "Person",
+   "target_id_node": "attentive-mobile",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "barry-padgett",
+   "source_type": "Person",
+   "target_id_node": "sentinelone",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "barry-padgett",
+   "source_type": "Person",
+   "target_id_node": "amperity",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "barry-padgett",
+   "source_type": "Person",
+   "target_id_node": "stripe",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "barry-padgett",
+   "source_type": "Person",
+   "target_id_node": "sap",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "frank-pelzer",
+   "source_type": "Person",
+   "target_id_node": "spotnana",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "frank-pelzer",
+   "source_type": "Person",
+   "target_id_node": "sap",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "frank-pelzer",
+   "source_type": "Person",
+   "target_id_node": "duck-creek-technologies",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "frank-pelzer",
+   "source_type": "Person",
+   "target_id_node": "benefitfocus",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "jennifer-taylor",
+   "source_type": "Person",
+   "target_id_node": "mixpanel",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "jennifer-taylor",
+   "source_type": "Person",
+   "target_id_node": "plaid",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "jennifer-taylor",
+   "source_type": "Person",
+   "target_id_node": "cloudflare",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "jennifer-taylor",
+   "source_type": "Person",
+   "target_id_node": "salesforce",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "zachary-nelson",
+   "source_type": "Person",
+   "target_id_node": "netsuite",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "zachary-nelson",
+   "source_type": "Person",
+   "target_id_node": "pagerduty",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "zachary-nelson",
+   "source_type": "Person",
+   "target_id_node": "acumatica",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "f5",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "marketo",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "adobe",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "sap",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "amazon-books",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "microsoft",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "gartner",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "accenture",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "blackline",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "rainier-valley-food-bank",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "mika-yamamoto",
+   "source_type": "Person",
+   "target_id_node": "united-way-of-king-county",
+   "target_type": "Organisation",
+   "relationship": "Board seat",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ian-tickle",
+   "source_type": "Person",
+   "target_id_node": "domo",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ian-tickle",
+   "source_type": "Person",
+   "target_id_node": "oracle",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ian-tickle",
+   "source_type": "Person",
+   "target_id_node": "matillion",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ian-tickle",
+   "source_type": "Person",
+   "target_id_node": "adobe",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  },
+  {
+   "source_id_node": "ian-tickle",
+   "source_type": "Person",
+   "target_id_node": "tripwire",
+   "target_type": "Organisation",
+   "relationship": "Previously worked at",
+   "year": null,
+   "detail": null,
+   "evidence_source": "fw_leadership"
+  }
+ ],
+ "timeline": [
+  {
+   "year": 2010,
+   "month": null,
+   "category": "Founding",
+   "description": "Founded in Chennai, India as Freshdesk by Girish Mathrubootham and Shan Krishnasamy",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2014,
+   "month": null,
+   "category": "Product Launch",
+   "description": "Launched Freshservice, an ITSM product",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2015,
+   "month": null,
+   "category": "Acquisition",
+   "description": "Acquired 1CLICK.io, Konotor and Frilp",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2016,
+   "month": null,
+   "category": "Product Launch",
+   "description": "Launched Freshsales, its CRM product",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2017,
+   "month": null,
+   "category": "Rebrand",
+   "description": "Freshdesk changed its name to Freshworks Inc.",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2018,
+   "month": null,
+   "category": "Headquarters",
+   "description": "Headquarters moved to San Mateo, California",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2020,
+   "month": null,
+   "category": "Legal",
+   "description": "Zoho accused Freshworks of stealing its intellectual property",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2020,
+   "month": null,
+   "category": "Leadership",
+   "description": "Tyler Sloat joined Freshworks",
+   "source_id": "fw_leadership"
+  },
+  {
+   "year": 2021,
+   "month": null,
+   "category": "Legal",
+   "description": "Zoho lawsuit settled",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2021,
+   "month": "September",
+   "category": "IPO",
+   "description": "IPO on Nasdaq (FRSH); final prospectus (424B4) filed 2021-09-22",
+   "source_id": "sec_edgar"
+  },
+  {
+   "year": 2022,
+   "month": null,
+   "category": "Leadership",
+   "description": "Dennis Woodside joined Freshworks",
+   "source_id": "fw_leadership"
+  },
+  {
+   "year": 2024,
+   "month": null,
+   "category": "Leadership",
+   "description": "Murali Swaminathan joined Freshworks",
+   "source_id": "fw_leadership"
+  },
+  {
+   "year": 2024,
+   "month": null,
+   "category": "Leadership",
+   "description": "Alex Glanz joined Freshworks",
+   "source_id": "fw_leadership"
+  },
+  {
+   "year": 2024,
+   "month": "May",
+   "category": "Acquisition",
+   "description": "Acquired Device42 for $230 million",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2024,
+   "month": "May",
+   "category": "Leadership",
+   "description": "Girish Mathrubootham became executive chairman; Dennis Woodside succeeded him as CEO",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2025,
+   "month": null,
+   "category": "Financial",
+   "description": "First GAAP-profitable year: net income $183.7 million on revenue $838.8 million",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2025,
+   "month": null,
+   "category": "Leadership",
+   "description": "Enrique Ortegon joined Freshworks",
+   "source_id": "fw_leadership"
+  },
+  {
+   "year": 2025,
+   "month": "December",
+   "category": "Acquisition",
+   "description": "Agreed to acquire FireHydrant",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2026,
+   "month": null,
+   "category": "Leadership",
+   "description": "Ryan Manning joined Freshworks",
+   "source_id": "fw_leadership"
+  },
+  {
+   "year": 2026,
+   "month": "January",
+   "category": "Acquisition",
+   "description": "FireHydrant acquisition closed",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2026,
+   "month": "March",
+   "category": "Leadership",
+   "description": "Ian Tickle appointed chief revenue officer",
+   "source_id": "wikipedia"
+  },
+  {
+   "year": 2026,
+   "month": "April",
+   "category": "Product Launch",
+   "description": "Introduced ITAM (IT Asset Management)",
+   "source_id": "wikipedia"
+  }
+ ],
+ "kpis": [
+  {
+   "value": "74,000+",
+   "label": "customers served",
+   "source_id": "fw_about"
+  },
+  {
+   "value": "120+",
+   "label": "countries",
+   "source_id": "fw_about"
+  },
+  {
+   "value": "1.3M",
+   "label": "hours saved in support workflows last year",
+   "source_id": "fw_about"
+  },
+  {
+   "value": "50%",
+   "label": "faster resolution times with Freddy AI Agent",
+   "source_id": "fw_about"
+  }
+ ],
+ "social_links": [
+  {
+   "platform": "LinkedIn",
+   "url": "https://linkedin.com/company/freshworks-inc",
+   "source_id": "fw_about"
+  },
+  {
+   "platform": "X (Twitter)",
+   "url": "https://twitter.com/FreshworksInc",
+   "source_id": "fw_about"
+  },
+  {
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/FreshworksInc",
+   "source_id": "fw_about"
+  },
+  {
+   "platform": "YouTube",
+   "url": "https://www.youtube.com/c/FreshworksInc",
+   "source_id": "fw_about"
+  }
+ ],
+ "data_quality": [
+  {
+   "issue_type": "Conflict",
+   "entity": "Enrique Ortegon",
+   "field": "designation",
+   "detail": "Card title 'Interim Global Revenue Officer' differs from bio title 'Interim Chief Revenue Officer'",
+   "resolution": "Card title shown as designation; bio wording kept in the profile",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Stale record",
+   "entity": "Zachary Nelson",
+   "field": "status",
+   "detail": "Bio still in the page's CMS ('Director (role not stated in bio)') but no visible card",
+   "resolution": "Shown as 'Not currently listed', excluded from current-leadership counts",
+   "severity": "Medium"
+  },
+  {
+   "issue_type": "Stale record",
+   "entity": "Mika Yamamoto",
+   "field": "status",
+   "detail": "Bio still in the page's CMS ('Chief Integrated Customer Growth Officer') but no visible card",
+   "resolution": "Shown as 'Not currently listed', excluded from current-leadership counts",
+   "severity": "Medium"
+  },
+  {
+   "issue_type": "Stale record",
+   "entity": "Ian Tickle",
+   "field": "status",
+   "detail": "Bio still in the page's CMS ('Chief Revenue Officer') but no visible card",
+   "resolution": "Shown as 'Not currently listed', excluded from current-leadership counts",
+   "severity": "Medium"
+  },
+  {
+   "issue_type": "Conflict",
+   "entity": "Girish Mathrubootham",
+   "field": "role",
+   "detail": "Wikipedia infobox lists him as executive chairman; the official leadership page does not list him (board chair is Roxanne S. Austin)",
+   "resolution": "Official page treated as current; Wikipedia role kept in timeline",
+   "severity": "High"
+  },
+  {
+   "issue_type": "Conflict",
+   "entity": "Ian Tickle",
+   "field": "role",
+   "detail": "Wikipedia: 'Ian Tickle appointed chief revenue officer' (March 2026); official page now lists Enrique Ortegon as interim revenue chief (appointed November 2026)",
+   "resolution": "Official page treated as current; Ian Tickle marked not currently listed",
+   "severity": "High"
+  },
+  {
+   "issue_type": "Conflict",
+   "entity": "Freshworks",
+   "field": "customers",
+   "detail": "Founder bio says 67,000 customers; about page says 74,000+",
+   "resolution": "About page figure used (current page; bio text is older)",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Conflict",
+   "entity": "Freshworks",
+   "field": "office_count",
+   "detail": "Founder bio says 13 global locations; contact page lists 12 offices",
+   "resolution": "Contact page list used (it has full addresses)",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Cross-check passed",
+   "entity": "Freshworks",
+   "field": "revenue",
+   "detail": "Wikipedia 2025 revenue US$838.8M vs SEC XBRL US$838.8M",
+   "resolution": "Values agree",
+   "severity": "Info"
+  },
+  {
+   "issue_type": "Cross-check passed",
+   "entity": "Freshworks",
+   "field": "headquarters",
+   "detail": "SEC business address '2950 S. Delaware St., San Mateo' vs contact page '2950 S. Delaware Street, Suite 201, San Mateo, CA 94403'",
+   "resolution": "Values agree",
+   "severity": "Info"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Kady Srinivasan",
+   "field": "joined_year",
+   "detail": "Year joined Freshworks not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Johanna Jackman",
+   "field": "joined_year",
+   "detail": "Year joined Freshworks not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Pam Sergeeff",
+   "field": "joined_year",
+   "detail": "Year joined Freshworks not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Frank Pelzer",
+   "field": "linkedin_url",
+   "detail": "LinkedIn profile not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Zachary Nelson",
+   "field": "linkedin_url",
+   "detail": "LinkedIn profile not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Zachary Nelson",
+   "field": "joined_year",
+   "detail": "Year joined Freshworks not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Mika Yamamoto",
+   "field": "linkedin_url",
+   "detail": "LinkedIn profile not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Shan Krishnasamy",
+   "field": "linkedin_url",
+   "detail": "LinkedIn profile not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Shan Krishnasamy",
+   "field": "photo_url",
+   "detail": "Photo not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Shan Krishnasamy",
+   "field": "bio",
+   "detail": "Official bio not available in collected sources",
+   "resolution": "Left blank; flagged on dashboard",
+   "severity": "Low"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Freshworks (Wikidata)",
+   "field": "founded_by",
+   "detail": "Wikidata item has no 'founded_by' statement",
+   "resolution": "Filled from Wikipedia / official site instead",
+   "severity": "Info"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Freshworks (Wikidata)",
+   "field": "ceo",
+   "detail": "Wikidata item has no 'ceo' statement",
+   "resolution": "Filled from Wikipedia / official site instead",
+   "severity": "Info"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Freshworks (Wikidata)",
+   "field": "subsidiary",
+   "detail": "Wikidata item has no 'subsidiary' statement",
+   "resolution": "Filled from Wikipedia / official site instead",
+   "severity": "Info"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Freshworks (Wikidata)",
+   "field": "industry",
+   "detail": "Wikidata item has no 'industry' statement",
+   "resolution": "Filled from Wikipedia / official site instead",
+   "severity": "Info"
+  },
+  {
+   "issue_type": "Missing",
+   "entity": "Freshworks (Wikidata)",
+   "field": "inception",
+   "detail": "Wikidata item has no 'inception' statement",
+   "resolution": "Filled from Wikipedia / official site instead",
+   "severity": "Info"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "fw_leadership",
+   "name": "Freshworks leadership page",
+   "url": "https://www.freshworks.com/company/leadership/",
+   "method": "requests + BeautifulSoup; Next.js __NEXT_DATA__ JSON",
+   "type": "Official website"
+  },
+  {
+   "source_id": "fw_about",
+   "name": "Freshworks about page",
+   "url": "https://www.freshworks.com/company/about/",
+   "method": "requests + BeautifulSoup (HTML)",
+   "type": "Official website"
+  },
+  {
+   "source_id": "fw_contact",
+   "name": "Freshworks contact page (global offices)",
+   "url": "https://www.freshworks.com/contact/",
+   "method": "requests + BeautifulSoup; __NEXT_DATA__ JSON",
+   "type": "Official website"
+  },
+  {
+   "source_id": "wikipedia",
+   "name": "Wikipedia - Freshworks",
+   "url": "https://en.wikipedia.org/wiki/Freshworks",
+   "method": "MediaWiki API (parse + extracts)",
+   "type": "Public API"
+  },
+  {
+   "source_id": "wikidata",
+   "name": "Wikidata - Q117782453",
+   "url": "https://www.wikidata.org/wiki/Q117782453",
+   "method": "Wikidata wbgetentities API",
+   "type": "Public API"
+  },
+  {
+   "source_id": "sec_edgar",
+   "name": "SEC EDGAR submissions + XBRL company facts",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001544522.json",
+   "method": "data.sec.gov REST API",
+   "type": "Regulatory filing API"
+  },
+  {
+   "source_id": "nominatim",
+   "name": "OpenStreetMap Nominatim geocoder",
+   "url": "https://nominatim.openstreetmap.org/",
+   "method": "REST API (1 request/second)",
+   "type": "Public API"
+  },
+  {
+   "source_id": "claude_ai",
+   "name": "Claude Opus 5.5 (AI extraction)",
+   "url": "https://www.anthropic.com/",
+   "method": "Structured-output extraction, verified against source text",
+   "type": "AI processing"
+  }
+ ],
+ "ai_verification": {
+  "checks": 199,
+  "passed": 199,
+  "pass_rate": 1.0,
+  "by_task": {
+   "person_profile": {
+    "checks": 154,
+    "passed": 154
+   },
+   "web_entities": {
+    "checks": 32,
+    "passed": 32
+   },
+   "company_profile": {
+    "checks": 13,
+    "passed": 13
+   }
+  }
+ },
+ "generated_at": "2026-12-06T09:34:57+00:00"
+}

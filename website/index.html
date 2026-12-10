@@ -74,6 +74,18 @@
       <h3 class="sub-title">Business model</h3>
       <p id="coModel" class="muted"></p>
     </div>
+    <div class="card">
+      <div class="card-head"><h2 class="card-title">Revenue vs. net income (US$M)</h2><button class="tbl-btn" data-table="chartOverviewRevNet">Table</button></div>
+      <p class="muted small">Annual revenue scale-up alongside net income progression (SEC 10-K filings, FY2019–FY2025).</p>
+      <div class="chart-box h-260"><canvas id="chartOverviewRevNet" aria-label="Revenue versus net income"></canvas></div>
+      <div class="chart-table" id="chartOverviewRevNet-table" hidden></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2 class="card-title">Revenue growth % by fiscal year</h2><button class="tbl-btn" data-table="chartOverviewGrowth">Table</button></div>
+      <p class="muted small">Year-over-year revenue growth rate calculated from audited annual SEC XBRL totals.</p>
+      <div class="chart-box h-260"><canvas id="chartOverviewGrowth" aria-label="Revenue growth percentage by fiscal year"></canvas></div>
+      <div class="chart-table" id="chartOverviewGrowth-table" hidden></div>
+    </div>
   </div>
 </section>
 
@@ -97,24 +109,45 @@
       <button data-group="former">Not listed / founders</button>
     </div>
     <select id="functionSel" aria-label="Function"><option value="">All functions</option></select>
+    <select id="roleSel" aria-label="Designation"><option value="">All designations</option></select>
+    <select id="prevOrgSel" aria-label="Previous company"><option value="">All prior companies</option></select>
+    <select id="eduSel" aria-label="Education"><option value="">All education</option></select>
+    <button class="tbl-btn" id="clearPeopleFilters" type="button">Reset filters</button>
   </div>
 
   <div id="tiers"></div>
   <p class="empty" id="peopleEmpty" hidden>No one matches these filters.</p>
+
+  <div class="card mt" id="compareBox">
+    <div class="card-head">
+      <div>
+        <h3 class="card-title">Compare two leaders side-by-side</h3>
+        <p class="muted small">Select any two executives, directors, or founders to compare career history, education, board seats, tenure and LinkedIn coverage.</p>
+      </div>
+      <div class="compare-controls">
+        <select id="cmpA" aria-label="First leader"></select>
+        <span class="muted small">vs</span>
+        <select id="cmpB" aria-label="Second leader"></select>
+      </div>
+    </div>
+    <div id="compareGrid" class="compare-grid"></div>
+  </div>
 </section>
 
 <!-- ============================================================ ORG CHART -->
 <section id="org" class="section">
   <div class="section-head">
     <div>
+      <div class="eyebrow">Organisational hierarchy</div>
       <h2>Org chart</h2>
-      <p class="muted">Chairman → CEO → Directors → Stakeholders → Project Manager → Manager → TL → Senior employees → Junior employees. Every name links to its source and, where published, its LinkedIn profile.</p>
+      <p class="muted">Hierarchical subtree built strictly from verified Freshworks records: Chairman → CEO → Directors &amp; Executive Leadership → Stakeholders. Click any leader for their profile or open their LinkedIn directly.</p>
     </div>
+    <div class="lead-stats" id="orgStats"></div>
   </div>
   <div class="card org-wrap">
     <div id="orgTree" class="org-tree" aria-label="Company hierarchy"></div>
   </div>
-  <p class="muted small" id="orgNote"></p>
+  <p class="muted small mt" id="orgNote"></p>
 </section>
 
 <!-- ============================================================ ANALYTICS -->
@@ -173,11 +206,17 @@
     </div>
   </div>
   <div class="toolbar" id="netFilters" role="group" aria-label="Network layers"></div>
+  <div class="toolbar">
+    <input id="orgSearch" type="search" list="orgOptions" placeholder="Search &amp; focus an organisation (e.g. CrowdStrike, SAP, Google)…" aria-label="Search organisation in network">
+    <datalist id="orgOptions"></datalist>
+    <select id="relTypeSel" aria-label="Filter relationship type"><option value="">All relationship types</option></select>
+    <button class="tbl-btn" id="resetNetBtn" type="button">Reset network</button>
+  </div>
   <div class="net-wrap">
     <div id="netGraph" class="net-graph" aria-label="Network graph"></div>
     <aside class="net-side card" id="netSide">
       <h3 class="card-title">Node details</h3>
-      <p class="muted">Select a node to see its relationships.</p>
+      <p class="muted">Select a node or search an organisation to see its relationships and connected leaders.</p>
     </aside>
   </div>
   <div class="grid-3 mt">
@@ -185,6 +224,15 @@
     <div class="card"><h3 class="card-title">Acquisitions</h3><ul class="list" id="acqList"></ul></div>
     <div class="card"><h3 class="card-title">Comparable companies</h3><ul class="list" id="compList"></ul>
       <p class="muted small">From Wikipedia's "See also" list.</p></div>
+  </div>
+  <div class="card mt">
+    <div class="card-head">
+      <div>
+        <h3 class="card-title">Top 10 prior &amp; affiliated organisations</h3>
+        <p class="muted small">Organisations associated with the highest number of Freshworks leaders. Click any organisation to highlight it in the network graph.</p>
+      </div>
+    </div>
+    <div class="table-wrap"><table class="tbl" id="topOrgsTable"></table></div>
   </div>
 </section>
 
@@ -194,9 +242,19 @@
     <div>
       <div class="eyebrow">Business presence</div>
       <h2>Global offices</h2>
-      <p class="muted">Scraped from freshworks.com/contact, geocoded with OpenStreetMap. Click a pin or a card.</p>
+      <p class="muted">Scraped from freshworks.com/contact, geocoded with OpenStreetMap. Filter by region, country, office type or search by city.</p>
     </div>
     <div class="seg" role="group" aria-label="Region" id="regionSeg"></div>
+  </div>
+  <div class="toolbar">
+    <input id="officeSearch" type="search" placeholder="Search office city, country or address…" aria-label="Search offices">
+    <select id="countrySel" aria-label="Filter by country"><option value="">All countries</option></select>
+    <select id="officeTypeSel" aria-label="Filter by office type">
+      <option value="">All office types</option>
+      <option value="hq">Headquarters</option>
+      <option value="regional">Regional offices</option>
+    </select>
+    <span class="chip" id="officeFilterCount"></span>
   </div>
   <div class="grid-map">
     <div id="map" class="map card" aria-label="Office map"></div>
@@ -222,6 +280,10 @@
     </div>
   </div>
   <div class="kpis" id="finKpis"></div>
+  <div class="card mt" id="finInsightsCard">
+    <div class="card-head"><h3 class="card-title">Automated financial insights</h3><span class="tag tag-reported">Calculated from SEC XBRL</span></div>
+    <ul class="insights-list" id="finInsights"></ul>
+  </div>
   <div class="grid-2">
     <div class="card">
       <div class="card-head"><h3 class="card-title">Revenue (US$ millions)</h3><button class="tbl-btn" data-table="chartRevenue">Table</button></div>
@@ -233,10 +295,15 @@
       <div class="chart-box h-280"><canvas id="chartNet" aria-label="Annual net income"></canvas></div>
       <div class="chart-table" id="chartNet-table" hidden></div>
     </div>
-    <div class="card span-2">
+    <div class="card">
       <div class="card-head"><h3 class="card-title">Margins (% of revenue)</h3><button class="tbl-btn" data-table="chartMargins">Table</button></div>
       <div class="chart-box h-280"><canvas id="chartMargins" aria-label="Gross, operating and net margin"></canvas></div>
       <div class="chart-table" id="chartMargins-table" hidden></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3 class="card-title">YoY revenue growth (%)</h3><button class="tbl-btn" data-table="chartRevGrowth">Table</button></div>
+      <div class="chart-box h-280"><canvas id="chartRevGrowth" aria-label="Year over year revenue growth"></canvas></div>
+      <div class="chart-table" id="chartRevGrowth-table" hidden></div>
     </div>
   </div>
 </section>
@@ -275,12 +342,28 @@
     </div>
   </div>
   <div class="card mt">
+    <div class="card-head">
+      <div>
+        <h3 class="card-title">Automated data quality monitoring</h3>
+        <p class="muted small">Pipeline validation checks run automatically on every build (`Quality Score = Passed Checks / Total Checks × 100`).</p>
+      </div>
+    </div>
+    <div id="dqMonitorStats" class="stat-row"></div>
+    <div class="table-wrap"><table class="tbl" id="dqMonitorTable"></table></div>
+  </div>
+  <div class="card mt">
     <div class="card-head"><h3 class="card-title">Data quality log: conflicts, stale records, missing fields</h3>
       <select id="dqSel" aria-label="Filter data quality issues"><option value="">All issues</option></select></div>
     <div class="table-wrap"><table class="tbl" id="dqTable"></table></div>
   </div>
   <div class="card mt">
-    <h3 class="card-title">Download the dataset</h3>
+    <div class="card-head">
+      <div>
+        <h3 class="card-title">Download dataset &amp; analytical reports</h3>
+        <p class="muted small">Analytical CSVs, full Excel workbook, SQLite database (with SQL views), JSON payload, and printable PDF brief.</p>
+      </div>
+      <button class="btn" id="printReportBtn" type="button">Print / Save PDF brief</button>
+    </div>
     <div class="downloads" id="downloads"></div>
   </div>
 </section>

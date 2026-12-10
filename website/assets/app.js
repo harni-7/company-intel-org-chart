@@ -100,13 +100,48 @@
   $("#coSocial").innerHTML = D.social_links.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.platform)} ↗</a>`).join("");
   $("#coModel").textContent = C.business_model;
 
+  const lastFin = D.financials[D.financials.length - 1];
+  const prevFin = D.financials[D.financials.length - 2];
   const kpiTiles = [
-    [C.customers, "Customers", "freshworks.com/about"], [C.countries_served, "Countries served", "freshworks.com/about"],
-    [`~${C.employees_approx.toLocaleString()}`, "Employees", `Wikipedia, ${C.employees_as_of}`],
     [`$${fmtM(C.latest_revenue_usd)}M`, `Revenue FY${C.latest_fiscal_year}`, "SEC 10-K (XBRL)"],
-    [C.office_count, "Global offices", "freshworks.com/contact"], [current.length, "Leaders listed", "Official leadership page"],
+    [`${lastFin?.revenue_growth_pct != null ? `${lastFin.revenue_growth_pct > 0 ? "+" : ""}${lastFin.revenue_growth_pct}%` : "—"}`, `Revenue growth FY${C.latest_fiscal_year}`, `from $${fmtM(prevFin?.revenue || 0)}M in FY${prevFin?.fiscal_year}`],
+    [`$${fmtM(lastFin?.net_income || 0)}M`, `Net profit FY${C.latest_fiscal_year}`, `Net margin: ${lastFin?.net_margin_pct ?? "—"}%`],
+    [D.products.length, "Total products", "freshworks.com/about"],
+    [current.length, "Leadership count", "Official leadership page"],
+    [C.office_count, "Global offices", "freshworks.com/contact"],
+    [C.customers, "Customers", "freshworks.com/about"],
+    [`~${C.employees_approx.toLocaleString()}`, "Employees", `Wikipedia, ${C.employees_as_of}`],
   ];
   $("#kpis").innerHTML = kpiTiles.map(([v, l, s]) => `<div class="kpi"><div class="v">${esc(v)}</div><div class="l">${esc(l)}</div><div class="s">${esc(s)}</div></div>`).join("");
+
+  const ovFy = D.financials.map((r) => `FY${r.fiscal_year}`);
+  new Chart($("#chartOverviewRevNet"), {
+    type: "bar",
+    data: {
+      labels: ovFy,
+      datasets: [
+        { label: "Revenue (US$M)", data: D.financials.map((r) => +(r.revenue / 1e6).toFixed(1)), backgroundColor: SERIES[0], borderRadius: 4 },
+        { label: "Net income (US$M)", data: D.financials.map((r) => +(r.net_income / 1e6).toFixed(1)), backgroundColor: D.financials.map((r) => (r.net_income >= 0 ? SERIES[2] : SERIES[7])), borderRadius: 4 },
+      ],
+    },
+    options: {
+      interaction: { mode: "index", intersect: false },
+      plugins: { legend: { position: "top", align: "start" }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: $${c.raw}M` } } },
+      scales: { y: { grid: { color: GRID }, border: { color: AXIS }, ticks: { callback: (v) => `$${v}M` } }, x: { grid: { display: false }, border: { color: AXIS } } },
+    },
+  });
+  tables.chartOverviewRevNet = {
+    head: ["Fiscal year", "Revenue (US$M)", "Net income (US$M)", "Net margin"],
+    rows: D.financials.map((r) => [`FY${r.fiscal_year}`, `$${fmtM(r.revenue)}M`, `$${fmtM(r.net_income)}M`, `${r.net_margin_pct}%`]),
+  };
+
+  const growthRows = D.financials.filter((r) => r.revenue_growth_pct != null);
+  barChart(
+    "chartOverviewGrowth",
+    growthRows.map((r) => `FY${r.fiscal_year}`),
+    growthRows.map((r) => r.revenue_growth_pct),
+    { horizontal: false, label: "YoY Growth %", colors: SERIES[2], fmt: (v) => `${v}%`, tableHead: ["Fiscal year", "YoY growth (%)"] }
+  );
 
   let productCat = "";
   function renderProducts() {
@@ -129,6 +164,16 @@
   // ================================================================== LEADERSHIP
   const funcs = [...new Set(people.map((p) => p.function))].sort();
   $("#functionSel").innerHTML += funcs.map((f) => `<option>${esc(f)}</option>`).join("");
+  const roleCats = [...new Set(people.map((p) => p.role_category))].sort();
+  $("#roleSel").innerHTML += roleCats.map((r) => `<option>${esc(r)}</option>`).join("");
+  const prevOrgs = [...new Set(D.person_experience.map((e) => e.organisation))].sort((a, b) => a.localeCompare(b));
+  $("#prevOrgSel").innerHTML += prevOrgs.map((o) => `<option>${esc(o)}</option>`).join("");
+  const eduSchools = [...new Set(D.person_education.map((e) => e.institution))].sort((a, b) => a.localeCompare(b));
+  $("#eduSel").innerHTML += eduSchools.map((s) => `<option>${esc(s)}</option>`).join("");
+
+  const expOrgsByPerson = Object.fromEntries(people.map((p) => [p.person_id, new Set(D.person_experience.filter((e) => e.person_id === p.person_id).map((e) => e.organisation))]));
+  const eduInstByPerson = Object.fromEntries(people.map((p) => [p.person_id, new Set(D.person_education.filter((e) => e.person_id === p.person_id).map((e) => e.institution))]));
+
   const nExec = current.filter((p) => p.is_executive).length, nBoard = current.filter((p) => p.is_board_member).length;
   $("#leadStats").innerHTML = `<div><b>${nExec}</b><span>Executives</span></div><div><b>${nBoard}</b><span>Board members</span></div>
     <div><b>${current.filter((p) => p.linkedin_url).length}/${current.length}</b><span>LinkedIn found</span></div>`;
@@ -137,7 +182,7 @@
     ...D.person_experience.filter((e) => e.person_id === p.person_id).map((e) => e.organisation),
     ...D.person_education.filter((e) => e.person_id === p.person_id).map((e) => e.institution)].join(" ").toLowerCase();
   const SEARCH = Object.fromEntries(people.map((p) => [p.person_id, searchText(p)]));
-  const state = { q: "", group: "all", fn: "" };
+  const state = { q: "", group: "all", fn: "", role: "", prevOrg: "", edu: "" };
 
   function personCard(p) {
     const flags = issuesFor(p.name).length;
@@ -153,7 +198,11 @@
   }
 
   function renderPeople() {
-    const match = (p) => (!state.q || SEARCH[p.person_id].includes(state.q)) && (!state.fn || p.function === state.fn) &&
+    const match = (p) => (!state.q || SEARCH[p.person_id].includes(state.q)) &&
+      (!state.fn || p.function === state.fn) &&
+      (!state.role || p.role_category === state.role) &&
+      (!state.prevOrg || expOrgsByPerson[p.person_id]?.has(state.prevOrg)) &&
+      (!state.edu || eduInstByPerson[p.person_id]?.has(state.edu)) &&
       (state.group === "all" || (state.group === "exec" && p.is_executive && p.status.startsWith("Current")) ||
        (state.group === "board" && p.is_board_member && p.status.startsWith("Current")) || (state.group === "former" && !p.status.startsWith("Current")));
     const list = people.filter(match);
@@ -171,12 +220,64 @@
   }
   $("#peopleSearch").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); renderPeople(); });
   $("#functionSel").addEventListener("change", (e) => { state.fn = e.target.value; renderPeople(); });
+  $("#roleSel").addEventListener("change", (e) => { state.role = e.target.value; renderPeople(); });
+  $("#prevOrgSel").addEventListener("change", (e) => { state.prevOrg = e.target.value; renderPeople(); });
+  $("#eduSel").addEventListener("change", (e) => { state.edu = e.target.value; renderPeople(); });
   $("#groupSeg").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     state.group = b.dataset.group; $$("#groupSeg button").forEach((x) => x.classList.toggle("on", x === b)); renderPeople();
   });
+  $("#clearPeopleFilters").addEventListener("click", () => {
+    state.q = ""; state.group = "all"; state.fn = ""; state.role = ""; state.prevOrg = ""; state.edu = "";
+    $("#peopleSearch").value = ""; $("#functionSel").value = ""; $("#roleSel").value = ""; $("#prevOrgSel").value = ""; $("#eduSel").value = "";
+    $$("#groupSeg button").forEach((x) => x.classList.toggle("on", x.dataset.group === "all"));
+    renderPeople();
+  });
   $("#tiers").addEventListener("click", (e) => { const c = e.target.closest(".person"); if (c) openProfile(c.dataset.id); });
   renderPeople();
+
+  // Compare two leaders
+  const cmpOpts = people.map((p) => `<option value="${esc(p.person_id)}">${esc(p.name)} (${esc(p.role_category)})</option>`).join("");
+  $("#cmpA").innerHTML = cmpOpts;
+  $("#cmpB").innerHTML = cmpOpts;
+  if (people.length >= 2) {
+    $("#cmpA").value = byId["dennis-woodside"] ? "dennis-woodside" : people[0].person_id;
+    $("#cmpB").value = byId["tyler-sloat"] ? "tyler-sloat" : people[1].person_id;
+  }
+  function renderCompare() {
+    const ids = [$("#cmpA").value, $("#cmpB").value];
+    $("#compareGrid").innerHTML = ids.map((id) => {
+      const p = byId[id]; if (!p) return "";
+      const exp = D.person_experience.filter((e) => e.person_id === id);
+      const prev = exp.filter((e) => e.relation !== "Board seat").map((e) => e.organisation);
+      const boards = exp.filter((e) => e.relation === "Board seat").map((e) => e.organisation);
+      const edu = D.person_education.filter((e) => e.person_id === id).map((e) => `${e.institution}${e.degree ? ` (${e.degree})` : ""}`);
+      const img = p.photo_url ? `<img src="${esc(p.photo_url)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+      return `<div class="compare-col">
+        <div class="compare-head">
+          <span class="avatar">${img || esc(initials(p.name))}</span>
+          <div>
+            <button class="link-btn org-name" data-cmp-open="${esc(p.person_id)}">${esc(p.name)}</button>
+            <div class="muted small">${esc(p.designation)}</div>
+          </div>
+        </div>
+        <dl class="compare-dl">
+          <dt>Role &amp; group</dt><dd>${esc(p.role_category)} · ${esc(p.function)}</dd>
+          <dt>Status</dt><dd>${esc(p.status)}</dd>
+          <dt>Joined / tenure</dt><dd>${p.joined_year ? `${p.joined_year}${p.tenure_years != null ? ` (${p.tenure_years} yrs)` : ""}` : "Not stated"}</dd>
+          <dt>LinkedIn</dt><dd>${p.linkedin_url ? `<a href="${esc(p.linkedin_url)}" target="_blank" rel="noopener">View profile ↗</a>` : "Not published"}</dd>
+          <dt>Prior companies</dt><dd>${prev.length ? esc(prev.join(", ")) : "Not stated"}</dd>
+          <dt>Education</dt><dd>${edu.length ? esc(edu.join("; ")) : "Not stated"}</dd>
+          <dt>Board seats</dt><dd>${boards.length ? esc(boards.join(", ")) : "None listed"}</dd>
+          <dt>Completeness</dt><dd>${p.data_completeness_pct}%</dd>
+        </dl>
+      </div>`;
+    }).join("");
+  }
+  $("#cmpA").addEventListener("change", renderCompare);
+  $("#cmpB").addEventListener("change", renderCompare);
+  $("#compareGrid").addEventListener("click", (e) => { const b = e.target.closest("[data-cmp-open]"); if (b) openProfile(b.dataset.cmpOpen); });
+  renderCompare();
 
   // ------------------------------------------------------------------ profile dialog
   const dlg = $("#profile");
@@ -202,6 +303,13 @@
       </div></div>
       <div class="p-body">
         <div class="full"><h4>Summary <span class="tag tag-ai">AI · verified</span></h4><p>${esc(p.summary)}</p></div>
+        <div class="full"><h4>Career movement</h4>
+          <div class="career-flow">
+            <div class="career-step"><div class="career-step-lbl">1. Prior employers</div>${prev.length ? esc(prev.join(", ")) : "Not stated in source"}</div>
+            <div class="career-step current"><div class="career-step-lbl">2. Freshworks role</div><b>${esc(p.designation)}</b>${p.joined_year ? ` (Joined ${p.joined_year})` : ""}</div>
+            <div class="career-step"><div class="career-step-lbl">3. Outside boards</div>${boards.length ? esc(boards.join(", ")) : "None stated"}</div>
+          </div>
+        </div>
         ${flags.length ? `<div class="full flag-box"><b>Data flags</b><ul>${flags.map((f) => `<li>${esc(f.detail)} — <i>${esc(f.resolution)}</i></li>`).join("")}</ul></div>` : ""}
         <div><h4>Previous / other organisations</h4>${list(prev)}</div>
         <div><h4>Education</h4>${edu.length ? `<ul>${edu.map((e) => `<li><b>${esc(e.institution)}</b>${e.degree ? ` — ${esc(e.degree)}` : ""}</li>`).join("")}</ul>` : `<p class="muted">Not stated in source</p>`}</div>
@@ -313,29 +421,73 @@
     arrows: { to: { enabled: ["Acquired", "Invested in", "Founded"].includes(r.relationship), scaleFactor: 0.5 } },
   }));
   const nodes = new vis.DataSet(nodeData), edges = new vis.DataSet(edgeData);
+  const relTypes = [...new Set(D.relationships.map((r) => r.relationship))].sort();
+  $("#relTypeSel").innerHTML += relTypes.map((t) => `<option>${esc(t)}</option>`).join("");
+  $("#orgOptions").innerHTML = D.organisations.map((o) => `<option value="${esc(o.name)}">`).join("");
+
+  let activeRelType = "";
   const activeLayers = () => new Set($$("#netFilters input:checked").map((i) => i.dataset.layer).concat("core"));
-  const nodeView = new vis.DataView(nodes, { filter: (n) => activeLayers().has(n.layer) });
-  const network = new vis.Network($("#netGraph"), { nodes: nodeView, edges }, {
+  const activeEdgeNodes = () => {
+    if (!activeRelType) return null;
+    const s = new Set(["freshworks"]);
+    D.relationships.filter((r) => r.relationship === activeRelType).forEach((r) => { s.add(r.source_id_node); s.add(r.target_id_node); });
+    return s;
+  };
+  const edgeView = new vis.DataView(edges, { filter: (e) => !activeRelType || e.rel === activeRelType });
+  const nodeView = new vis.DataView(nodes, { filter: (n) => {
+    const okLayer = activeLayers().has(n.layer);
+    const relNodes = activeEdgeNodes();
+    return okLayer && (!relNodes || relNodes.has(n.id));
+  } });
+  const network = new vis.Network($("#netGraph"), { nodes: nodeView, edges: edgeView }, {
     physics: { solver: "forceAtlas2Based", forceAtlas2Based: { gravitationalConstant: -60, springLength: 110, avoidOverlap: 0.6 },
       stabilization: { iterations: 250 } },
     interaction: { hover: true, tooltipDelay: 120, navigationButtons: false, keyboard: true },
     nodes: { shapeProperties: { useBorderWithImage: true } },
   });
-  $("#netFilters").addEventListener("change", () => { nodeView.refresh(); network.stabilize(120); });
+  function refreshNetwork() { nodeView.refresh(); edgeView.refresh(); network.stabilize(120); }
+  $("#netFilters").addEventListener("change", refreshNetwork);
+  $("#relTypeSel").addEventListener("change", (e) => { activeRelType = e.target.value; refreshNetwork(); });
+
   function showNode(id) {
-    const rels = D.relationships.filter((r) => r.source_id_node === id || r.target_id_node === id);
+    const rels = D.relationships.filter((r) => (r.source_id_node === id || r.target_id_node === id) && (!activeRelType || r.relationship === activeRelType));
     const p = byId[id];
+    const org = D.organisations.find((o) => o.org_id === id);
     $("#netSide").innerHTML = `<h3 class="card-title">${esc(nodeLabel(id))}</h3>
-      <p class="muted small">${esc(p ? p.designation : id === "freshworks" ? "The company" : D.organisations.find((o) => o.org_id === id)?.org_type)}</p>
+      <p class="muted small">${esc(p ? p.designation : id === "freshworks" ? "The company" : org?.org_type)}</p>
       ${p ? `<button class="btn" id="netOpen">Open profile</button>` : ""}
       <ul class="list">${rels.slice(0, 60).map((r) => {
         const other = r.source_id_node === id ? r.target_id_node : r.source_id_node;
-        return `<li><span>${esc(r.relationship)} ${r.source_id_node === id ? "→" : "←"} <b>${esc(nodeLabel(other))}</b></span><span class="r">${r.year ?? ""}</span></li>`;
+        const otherPerson = byId[other];
+        const labelHtml = otherPerson
+          ? `<button class="link-btn" data-net-person="${esc(other)}"><b>${esc(nodeLabel(other))}</b></button>`
+          : `<b>${esc(nodeLabel(other))}</b>`;
+        return `<li><span>${esc(r.relationship)} ${r.source_id_node === id ? "→" : "←"} ${labelHtml}</span><span class="r">${r.year ?? ""}</span></li>`;
       }).join("")}</ul><p class="muted small">${rels.length} relationship${rels.length === 1 ? "" : "s"}</p>`;
     $("#netOpen")?.addEventListener("click", () => openProfile(id));
+    $$("#netSide [data-net-person]").forEach((btn) => btn.addEventListener("click", () => openProfile(btn.dataset.netPerson)));
   }
   network.on("click", (e) => { if (e.nodes.length) showNode(e.nodes[0]); });
-  window.__focusNode = (id) => { network.selectNodes([id]); network.focus(id, { scale: 0.85, animation: true }); showNode(id); };
+  window.__focusNode = (id) => {
+    const box = $(`#netFilters input[data-layer="${layerOf(id)}"]`);
+    if (box && !box.checked) { box.checked = true; refreshNetwork(); }
+    network.selectNodes([id]);
+    network.focus(id, { scale: 0.9, animation: true });
+    showNode(id);
+  };
+  const focusOrgByName = (q) => {
+    const needle = q.trim().toLowerCase(); if (!needle) return;
+    const match = D.organisations.find((o) => o.name.toLowerCase() === needle) || D.organisations.find((o) => o.name.toLowerCase().includes(needle));
+    if (match) window.__focusNode(match.org_id);
+  };
+  $("#orgSearch").addEventListener("change", (e) => focusOrgByName(e.target.value));
+  $("#orgSearch").addEventListener("keydown", (e) => { if (e.key === "Enter") focusOrgByName(e.target.value); });
+  $("#resetNetBtn").addEventListener("click", () => {
+    $("#orgSearch").value = ""; $("#relTypeSel").value = ""; activeRelType = "";
+    NET_LAYERS.forEach((l) => { const cb = $(`#netFilters input[data-layer="${l.key}"]`); if (cb) cb.checked = l.on; });
+    refreshNetwork(); network.fit({ animation: true });
+    $("#netSide").innerHTML = `<h3 class="card-title">Node details</h3><p class="muted">Select a node or search an organisation to see its relationships and connected leaders.</p>`;
+  });
 
   const acqs = D.relationships.filter((r) => r.relationship === "Acquired").sort((a, b) => (a.year || 0) - (b.year || 0));
   $("#acqList").innerHTML = acqs.map((r) => `<li><span>${esc(nodeLabel(r.target_id_node))}</span><span class="r">${r.year ?? ""}${r.detail ? ` · ${esc(r.detail)}` : ""}</span></li>`).join("");
@@ -343,6 +495,20 @@
   const boardLink = (oid) => D.relationships.filter((r) => r.target_id_node === oid && r.relationship === "Partner at investor").map((r) => byId[r.source_id_node]?.name);
   $("#investorList").innerHTML = inv.map((o) => `<li><span>${esc(o.name)}${boardLink(o.org_id).length ? `<br><span class="muted small">Board: ${esc(boardLink(o.org_id).join(", "))}</span>` : ""}</span><span class="r">${esc(o.org_type.replace(/^Investor \(|\)$/g, ""))}</span></li>`).join("");
   $("#compList").innerHTML = D.organisations.filter((o) => o.org_type === "Comparable company").map((o) => `<li><span>${esc(o.name)}</span></li>`).join("");
+
+  const topOrgs = D.organisations
+    .filter((o) => o.linked_people >= 1 && /employer|Board affiliation/i.test(o.org_type))
+    .sort((a, b) => b.linked_people - a.linked_people || a.name.localeCompare(b.name))
+    .slice(0, 10);
+  $("#topOrgsTable").innerHTML = `<thead><tr><th>#</th><th>Organisation</th><th>Affiliation type</th><th>Leaders</th><th>Connected Freshworks leaders</th></tr></thead>
+    <tbody>${topOrgs.map((o, idx) => {
+      const names = [...new Set(orgPeople(o.org_id).filter(Boolean))];
+      return `<tr class="clickable-row" data-org-focus="${esc(o.org_id)}"><td>${idx + 1}</td><td><b>${esc(o.name)}</b></td><td>${esc(o.org_type)}</td><td>${o.linked_people}</td><td class="muted">${esc(names.join(", "))}</td></tr>`;
+    }).join("")}</tbody>`;
+  $("#topOrgsTable").addEventListener("click", (e) => {
+    const row = e.target.closest("[data-org-focus]");
+    if (row) { window.__focusNode(row.dataset.orgFocus); $("#netGraph").scrollIntoView({ behavior: "smooth", block: "center" }); }
+  });
 
   // ================================================================== LOCATIONS
   const map = L.map("map", { scrollWheelZoom: false, worldCopyJump: true }).setView([30, 20], 2);
@@ -356,22 +522,43 @@
     markers[o.office_id] = L.marker([o.latitude, o.longitude], { icon, title: o.label, keyboard: true }).addTo(map)
       .bindPopup(`<b>${esc(o.label)}${o.is_hq ? " · HQ" : ""}</b><br>${esc(o.address)}${o.phone ? `<br>${esc(o.phone)}` : ""}<br><span style="color:${MUTED}">${esc(o.region)} · ${esc(o.country)}</span>`);
   });
-  let region = "";
+  const locState = { region: "", country: "", type: "", q: "" };
   const regionsPresent = REGIONS.filter((r) => D.offices.some((o) => o.region === r));
   $("#regionSeg").innerHTML = `<button class="on" data-region="">All regions</button>` + regionsPresent.map((r) => `<button data-region="${r}">${r}</button>`).join("");
+  const countriesPresent = [...new Set(D.offices.map((o) => o.country))].sort((a, b) => a.localeCompare(b));
+  $("#countrySel").innerHTML += countriesPresent.map((c) => `<option>${esc(c)}</option>`).join("");
+
   function renderOffices() {
-    const list = D.offices.filter((o) => !region || o.region === region);
-    $("#officeList").innerHTML = list.map((o) => `<button class="office" data-id="${esc(o.office_id)}"><div class="rg">${esc(o.region)}${o.is_hq ? " · Headquarters" : ""}</div>
-      <b>${esc(o.label)}</b><div class="a">${esc(o.address)}</div>${o.phone ? `<div class="a">${esc(o.phone)}</div>` : ""}</button>`).join("");
+    const list = D.offices.filter((o) =>
+      (!locState.region || o.region === locState.region) &&
+      (!locState.country || o.country === locState.country) &&
+      (!locState.type || (locState.type === "hq" ? o.is_hq : !o.is_hq)) &&
+      (!locState.q || `${o.label} ${o.country} ${o.address}`.toLowerCase().includes(locState.q))
+    );
+    const visibleIds = new Set(list.map((o) => o.office_id));
+    Object.entries(markers).forEach(([id, m]) => {
+      if (visibleIds.has(id)) { if (!map.hasLayer(m)) m.addTo(map); }
+      else { if (map.hasLayer(m)) map.removeLayer(m); }
+    });
+    const uniqueCountries = new Set(list.map((o) => o.country)).size;
+    $("#officeFilterCount").textContent = `${list.length} of ${D.offices.length} offices · ${uniqueCountries} countr${uniqueCountries === 1 ? "y" : "ies"}`;
+    $("#officeList").innerHTML = list.length
+      ? list.map((o) => `<button class="office" data-id="${esc(o.office_id)}"><div class="rg">${esc(o.region)}${o.is_hq ? " · Headquarters" : ""}</div>
+          <b>${esc(o.label)}</b><div class="a">${esc(o.address)}</div>${o.phone ? `<div class="a">${esc(o.phone)}</div>` : ""}</button>`).join("")
+      : `<p class="empty" style="grid-column:1/-1">No offices match the selected filters.</p>`;
     const pts = list.filter((o) => o.latitude != null).map((o) => [o.latitude, o.longitude]);
     if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 5 });
   }
   $("#regionSeg").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
-    region = b.dataset.region; $$("#regionSeg button").forEach((x) => x.classList.toggle("on", x === b)); renderOffices();
+    locState.region = b.dataset.region; $$("#regionSeg button").forEach((x) => x.classList.toggle("on", x === b)); renderOffices();
   });
+  $("#countrySel").addEventListener("change", (e) => { locState.country = e.target.value; renderOffices(); });
+  $("#officeTypeSel").addEventListener("change", (e) => { locState.type = e.target.value; renderOffices(); });
+  $("#officeSearch").addEventListener("input", (e) => { locState.q = e.target.value.trim().toLowerCase(); renderOffices(); });
   function focusOffice(id) {
     const o = D.offices.find((x) => x.office_id === id); if (!o || !markers[id]) return;
+    if (!map.hasLayer(markers[id])) markers[id].addTo(map);
     map.setView([o.latitude, o.longitude], 6, { animate: true }); markers[id].openPopup();
   }
   $("#officeList").addEventListener("click", (e) => { const c = e.target.closest(".office"); if (c) { focusOffice(c.dataset.id); $("#map").scrollIntoView({ behavior: "smooth", block: "center" }); } });
@@ -415,6 +602,24 @@
   });
   tables.chartMargins = { head: ["Fiscal year", "Gross", "Operating", "Net"], rows: F.map((r) => [`FY${r.fiscal_year}`, `${r.gross_margin_pct}%`, `${r.operating_margin_pct}%`, `${r.net_margin_pct}%`]) };
 
+  const revGrowthSeries = F.filter((r) => r.revenue_growth_pct != null);
+  new Chart($("#chartRevGrowth"), {
+    type: "line",
+    data: {
+      labels: revGrowthSeries.map((r) => `FY${r.fiscal_year}`),
+      datasets: [{ label: "YoY revenue growth (%)", data: revGrowthSeries.map((r) => r.revenue_growth_pct), borderColor: SERIES[2], backgroundColor: SERIES[2], borderWidth: 2, pointRadius: 4, pointHoverRadius: 6, tension: 0.25 }],
+    },
+    options: {
+      interaction: { mode: "index", intersect: false },
+      plugins: { legend: { position: "top", align: "start" }, tooltip: { callbacks: { label: (c) => ` YoY growth: ${c.raw}%` } } },
+      scales: { y: { beginAtZero: true, grid: { color: GRID }, border: { color: AXIS }, ticks: { callback: (v) => `${v}%` } }, x: { grid: { display: false }, border: { color: AXIS } } },
+    },
+  });
+  tables.chartRevGrowth = { head: ["Fiscal year", "Revenue growth (%)"], rows: revGrowthSeries.map((r) => [`FY${r.fiscal_year}`, `${r.revenue_growth_pct}%`]) };
+
+  const insights = D.financial_insights?.statements || [];
+  $("#finInsights").innerHTML = insights.map((s) => `<li>${esc(s)}</li>`).join("");
+
   // ================================================================== TIMELINE
   let tlCat = "";
   const tlPresent = TL_CATS.filter((c) => D.timeline.some((e) => e.category === c));
@@ -451,11 +656,25 @@
   const renderDQ = (t) => { $("#dqTable").innerHTML = `<thead><tr><th>Type</th><th>Severity</th><th>Entity</th><th>Field</th><th>Detail</th><th>Resolution</th></tr></thead><tbody>${D.data_quality.filter((q) => !t || q.issue_type === t).map((q) => `<tr><td>${esc(q.issue_type)}</td><td><span class="sev sev-${esc(q.severity)}">${esc(q.severity)}</span></td><td>${esc(q.entity)}</td><td>${esc(q.field)}</td><td>${esc(q.detail)}</td><td class="muted">${esc(q.resolution)}</td></tr>`).join("")}</tbody>`; };
   $("#dqSel").addEventListener("change", (e) => renderDQ(e.target.value));
   renderDQ("");
-  const files = ["people", "offices", "products", "financials", "relationships", "organisations", "person_experience", "person_education", "timeline", "data_quality", "company", "sources"];
+
+  const qm = D.quality_monitoring;
+  if (qm) {
+    $("#dqMonitorStats").innerHTML = `
+      <div><b>${qm.score_pct}%</b><span>Quality score (${qm.passed}/${qm.total_checks})</span></div>
+      <div><b>${qm.passed}</b><span>Passed checks</span></div>
+      <div><b>${qm.warnings}</b><span>Warnings</span></div>
+      <div><b>${qm.errors}</b><span>Errors</span></div>
+      <div><b>${esc(new Date(qm.freshness).toLocaleDateString("en-GB", { dateStyle: "medium" }))}</b><span>Last pipeline check</span></div>`;
+    $("#dqMonitorTable").innerHTML = `<thead><tr><th>Validation check</th><th>Category</th><th>Status</th><th>Detail</th></tr></thead>
+      <tbody>${qm.checks.map((c) => `<tr><td><b>${esc(c.check)}</b></td><td>${esc(c.category)}</td><td><span class="sev sev-${esc(c.status)}">${esc(c.status)}</span></td><td class="muted">${esc(c.detail)}</td></tr>`).join("")}</tbody>`;
+  }
+
+  const files = ["executive_analysis", "financial_analysis", "top_organisations", "people", "offices", "products", "financials", "relationships", "organisations", "person_experience", "person_education", "timeline", "data_quality", "company", "sources"];
   $("#downloads").innerHTML = [`<a class="btn" href="downloads/freshworks_intel.xlsx" download>Excel workbook (all tables)</a>`,
     `<a class="btn" href="downloads/freshworks_intel.db" download>SQLite database</a>`, `<a class="btn" href="downloads/freshworks_intel.json" download>JSON</a>`,
     ...files.map((f) => `<a class="btn" href="downloads/csv/${f}.csv" download>${f}.csv</a>`),
     REPO_URL ? `<a class="btn li" href="${esc(REPO_URL)}" target="_blank" rel="noopener">GitHub repository ↗</a>` : ""].join("");
+  $("#printReportBtn").addEventListener("click", () => window.print());
   $("#generatedAt").textContent = `Data generated ${new Date(D.generated_at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
 
   // ================================================================== GLOBAL SEARCH
@@ -488,35 +707,36 @@
   links.forEach((a) => a.addEventListener("click", () => $("#nav").classList.remove("open")));
 
   // ================================================================== ORG CHART
-  // Hierarchy: each tier sits under the tier above it. Members of a tier are cards
-  // inside that tier's box, grouped by sub-group when one is set.
+  // Visual hierarchical tree: Chairman -> CEO -> Directors & Executive Leadership -> Stakeholders.
   function orgCard(m) {
+    const img = m.photo_url ? `<img src="${esc(m.photo_url)}" alt="" loading="lazy" onerror="this.remove()">` : "";
+    const avatar = m.kind === "person" ? `<span class="avatar">${img || esc(initials(m.name))}</span>` : "";
     const name = m.kind === "person"
       ? `<button class="link-btn org-name" data-person="${esc(m.id)}">${esc(m.name)}</button>`
       : `<span class="org-name">${esc(m.name)}</span>`;
     const li = m.linkedin_url
-      ? `<a href="${esc(m.linkedin_url)}" target="_blank" rel="noopener">LinkedIn ↗</a>`
-      : `<span class="muted small">LinkedIn not published</span>`;
+      ? `<a class="org-li-pill" href="${esc(m.linkedin_url)}" target="_blank" rel="noopener">in · LinkedIn ↗</a>`
+      : (m.kind === "person" ? `<span class="muted small">LinkedIn not published</span>` : "");
     const src = m.source_url ? `<a href="${esc(m.source_url)}" target="_blank" rel="noopener">source ↗</a>` : "";
-    return `<div class="org-card">${name}<div class="org-role">${esc(m.designation)}</div><div class="org-links">${li}${src ? ` · ${src}` : ""}</div></div>`;
+    return `<div class="org-card">${avatar}<div class="org-card-body">${name}<div class="org-role">${esc(m.designation)}</div><div class="org-links">${li}${src ? `${li ? " · " : ""}${src}` : ""}</div></div></div>`;
   }
 
   function orgLevel(oc, idx) {
     const t = oc.tiers[idx];
-    let body;
-    if (!t.members.length) {
-      body = `<p class="org-empty">${esc(t.note)}</p>`;
-    } else {
-      const subs = [...new Set(t.members.map((m) => m.sub || ""))];
-      body = subs.map((s) => {
-        const ms = t.members.filter((m) => (m.sub || "") === s);
-        return `${s ? `<div class="org-sub">${esc(s)}</div>` : ""}<div class="org-cards">${ms.map(orgCard).join("")}</div>`;
-      }).join("");
-    }
+    const subs = [...new Set(t.members.map((m) => m.sub || ""))];
+    const body = subs.length > 1
+      ? `<div class="org-branches">${subs.map((s) => {
+          const ms = t.members.filter((m) => (m.sub || "") === s);
+          return `<div class="org-branch"><div class="org-sub">${esc(s)} · ${ms.length}</div><div class="org-cards">${ms.map(orgCard).join("")}</div></div>`;
+        }).join("")}</div>`
+      : subs.map((s) => {
+          const ms = t.members.filter((m) => (m.sub || "") === s);
+          return `${s ? `<div class="org-sub">${esc(s)}</div>` : ""}<div class="org-cards">${ms.map(orgCard).join("")}</div>`;
+        }).join("");
     const child = idx + 1 < oc.tiers.length ? orgLevel(oc, idx + 1) : "";
     return `<div class="org-level">
       <div class="org-node">
-        <div class="org-tier-title">${esc(t.tier)} <span class="muted small">· ${t.count} listed</span></div>
+        <div class="org-tier-title"><span>${esc(t.tier)}</span><span class="org-tier-badge">Level ${t.level} · ${t.count} listed</span></div>
         ${body}
       </div>
       ${child}
@@ -526,6 +746,12 @@
   function renderOrg() {
     const oc = D.org_chart;
     if (!oc || !oc.tiers.length) return;
+    const peopleNodes = oc.tiers.flatMap((t) => t.members).filter((m) => m.kind === "person");
+    const withLi = peopleNodes.filter((m) => m.linkedin_url).length;
+    $("#orgStats").innerHTML = `<div><b>${oc.tiers[0]?.count ?? 0}</b><span>Chairman</span></div>
+      <div><b>${oc.tiers[1]?.count ?? 0}</b><span>CEO</span></div>
+      <div><b>${oc.tiers[2]?.count ?? 0}</b><span>Directors &amp; Execs</span></div>
+      <div><b>${withLi}/${peopleNodes.length}</b><span>LinkedIn linked</span></div>`;
     const host = $("#orgTree");
     host.innerHTML = orgLevel(oc, 0);
     host.addEventListener("click", (e) => {

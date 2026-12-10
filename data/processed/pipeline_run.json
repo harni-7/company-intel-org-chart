@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-06T09:34:57+00:00",
+  "started_at": "2026-12-10T11:05:49+00:00",
   "offline": true,
   "stages": [
     {
@@ -8,16 +8,16 @@
     },
     {
       "stage": "AI extraction (Claude)",
-      "seconds": 0.05
+      "seconds": 0.04
     },
     {
       "stage": "Verify AI output against sources",
-      "seconds": 0.02
+      "seconds": 0.01
     },
     {
       "stage": "Build database + exports",
-      "seconds": 0.92
+      "seconds": 0.97
     }
   ],
-  "finished_at": "2026-12-06T09:34:58+00:00"
+  "finished_at": "2026-12-10T11:05:50+00:00"
 }

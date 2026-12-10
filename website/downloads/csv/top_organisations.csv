@@ -1,0 +1,21 @@
+org_id,name,org_type,source_id,linked_people
+crowdstrike,CrowdStrike,Board affiliation,fw_leadership,3
+sap,SAP,Former employer,fw_leadership,3
+adobe,Adobe,Former employer,fw_leadership,2
+dropbox,Dropbox,Former employer,fw_leadership,2
+salesforce,Salesforce,Former employer,fw_leadership,2
+servicenow,ServiceNow,Board affiliation,fw_leadership,2
+abbvie,AbbVie,Board affiliation,fw_leadership,1
+accel,Accel,Investor (Venture Capital),wikipedia,1
+accenture,Accenture,Former employer,fw_leadership,1
+acumatica,Acumatica,Board affiliation,fw_leadership,1
+airtable,Airtable,Former employer,fw_leadership,1
+amazon-books,Amazon Books,Former employer,fw_leadership,1
+american-red-cross,American Red Cross,Board affiliation,fw_leadership,1
+amperity,Amperity,Former employer,fw_leadership,1
+appdynamics,AppDynamics,Former employer,fw_leadership,1
+attentive-mobile,Attentive Mobile,Board affiliation,fw_leadership,1
+austin-investment-advisors,Austin Investment Advisors,Former employer,fw_leadership,1
+bmc-helix,BMC Helix,Former employer,fw_leadership,1
+benefitfocus,Benefitfocus,Board affiliation,fw_leadership,1
+blackline,BlackLine,Board affiliation,fw_leadership,1

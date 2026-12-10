@@ -108,7 +108,7 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
 .social a { font-size: 12.5px; background: var(--surface-3); padding: 5px 10px; border-radius: 8px; color: var(--text); }
 
 /* ---------- KPI tiles */
-.kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
 .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
 .kpi .v { font-size: 26px; font-weight: 700; letter-spacing: -0.01em; }
 .kpi .l { color: var(--muted); font-size: 12.5px; }
@@ -192,25 +192,51 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
   position: sticky; top: 0; background: var(--surface); font-size: 12px; }
 .tbl td { padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; font-variant-numeric: tabular-nums; }
 /* ---------- org hierarchy */
-.org-wrap { padding: 18px; overflow-x: auto; }
-.org-level { margin-left: 12px; padding-left: 12px; border-left: 2px solid var(--border-strong); position: relative; }
+.org-wrap { padding: 20px; overflow-x: auto; }
+.org-tree { display: flex; flex-direction: column; gap: 14px; }
+.org-level { margin-left: 16px; padding-left: 16px; border-left: 2px solid rgba(34, 211, 238, 0.28); position: relative; }
 .org-tree > .org-level { margin-left: 0; padding-left: 0; border-left: 0; }
-.org-level + .org-level { margin-top: 6px; }
-.org-node { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
-.org-tier-title { font-weight: 700; font-size: 13px; letter-spacing: .02em; margin-bottom: 8px; }
-.org-sub { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; margin: 10px 0 6px; }
+.org-level::before { content: ""; position: absolute; left: -2px; top: 22px; width: 16px; height: 2px; background: rgba(34, 211, 238, 0.28); }
+.org-tree > .org-level::before { display: none; }
+.org-level + .org-level { margin-top: 10px; }
+.org-node { background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+.org-tier-title { font-weight: 700; font-size: 13.5px; letter-spacing: .02em; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+.org-tier-badge { font-size: 11px; padding: 2px 8px; border-radius: 99px; background: rgba(34, 211, 238, 0.14); color: var(--accent); border: 1px solid rgba(34, 211, 238, 0.35); }
+.org-branches { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.org-branch { background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+.org-sub { color: var(--accent); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 10px; }
 .org-cards { display: flex; flex-wrap: wrap; gap: 10px; }
-.org-card { background: rgba(255,255,255,0.05); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; min-width: 200px; max-width: 260px; font-size: 13px; }
-.org-name { font-weight: 600; }
-.org-role { color: var(--muted); margin-top: 2px; }
-.org-links { margin-top: 6px; font-size: 12px; }
-.org-empty { color: var(--muted); font-style: italic; font-size: 13px; border: 1px dashed var(--border-strong); border-radius: 10px; padding: 10px 12px; margin: 0; }
+.org-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px; padding: 10px 12px; min-width: 220px; max-width: 290px; flex: 1 1 220px; font-size: 13px; display: flex; gap: 10px; align-items: flex-start; transition: border-color .15s; }
+.org-card:hover { border-color: var(--accent); }
+.org-card .avatar { width: 40px; height: 40px; border-radius: 9px; font-size: 13px; }
+.org-card-body { min-width: 0; flex: 1; }
+.org-name { font-weight: 650; text-align: left; }
+.org-role { color: var(--muted); font-size: 12px; margin-top: 2px; line-height: 1.35; }
+.org-links { margin-top: 7px; font-size: 11.5px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.org-li-pill { display: inline-flex; align-items: center; gap: 4px; background: var(--linkedin); color: #fff; padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 600; }
+.org-li-pill:hover { text-decoration: none; filter: brightness(1.1); }
 .link-btn { background: none; border: 0; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
 .sev { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 1px 7px; white-space: nowrap; }
-.sev-High { background: rgba(220, 60, 61, .16); color: #fca5a5; }
-.sev-Medium { background: rgba(241, 138, 89, .16); color: #fdba74; }
+.sev-High, .sev-Fail { background: rgba(220, 60, 61, .16); color: #fca5a5; }
+.sev-Medium, .sev-Warning { background: rgba(241, 138, 89, .16); color: #fdba74; }
 .sev-Low { background: rgba(251, 179, 21, .12); color: #fcd34d; }
-.sev-Info { background: rgba(10, 172, 35, .14); color: #86efac; }
+.sev-Info, .sev-Pass { background: rgba(10, 172, 35, .14); color: #86efac; }
+
+/* ---------- compare executives & career flow */
+.compare-controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
+.compare-col { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+.compare-head { display: flex; gap: 12px; align-items: center; margin-bottom: 10px; }
+.compare-dl { display: grid; grid-template-columns: 115px 1fr; gap: 6px 10px; font-size: 13px; margin: 0; }
+.compare-dl dt { color: var(--muted); }
+.compare-dl dd { margin: 0; }
+.career-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 6px; }
+.career-step { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+.career-step.current { border-color: var(--accent); background: rgba(34, 211, 238, 0.06); }
+.career-step-lbl { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--accent); margin-bottom: 4px; }
+.insights-list { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 6px; color: var(--text); font-size: 14px; }
+.clickable-row { cursor: pointer; }
+.clickable-row:hover { background: rgba(34, 211, 238, 0.07); }
 
 /* ---------- network */
 .net-wrap { display: grid; grid-template-columns: 1fr 300px; gap: 16px; }
@@ -280,7 +306,7 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
   .top-search { order: 2; width: 100%; }
   .search-results { width: 100%; }
   main { padding: 0 16px; }
-  .hero, .grid-2, .grid-3, .grid-map, .net-wrap { grid-template-columns: 1fr; }
+  .hero, .grid-2, .grid-3, .grid-map, .net-wrap, .compare-grid, .career-flow { grid-template-columns: 1fr; }
   .span-2, .span-3 { grid-column: auto; }
   .hero h1 { font-size: 34px; }
   .products { grid-template-columns: 1fr; }
@@ -303,3 +329,11 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
 .cs .who i { color: var(--muted); font-style: normal; }
 /* dark-styled OpenStreetMap tiles */
 .leaflet-tile-pane { filter: invert(1) hue-rotate(185deg) brightness(0.82) contrast(0.92) saturate(0.6); }
+
+@media print {
+  body { background: #fff; color: #111; }
+  .topbar, .tbl-btn, .toolbar, .filter-row, .seg, .menu-btn, #printReportBtn { display: none !important; }
+  .card, .kpi, .org-node, .org-card { border-color: #ccc; background: #fff; color: #111; }
+  .muted, .kpi .l, .kpi .s { color: #444; }
+  .section { page-break-inside: avoid; }
+}

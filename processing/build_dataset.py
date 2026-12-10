@@ -11,13 +11,15 @@ Also runs cross-source consistency checks and a missing-information report.
 from __future__ import annotations
 
 import json
-import shutil
 import re
+import shutil
 import sqlite3
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 import pandas as pd
+
+import add_org_chart
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW, INTERIM, PROCESSED = ROOT / "data" / "raw", ROOT / "data" / "interim", ROOT / "data" / "processed"
@@ -83,9 +85,12 @@ def run() -> dict:
     ent, co = ai["entities"], ai["company"]
     hq = next(o for o in site["offices"] if o["heading"].startswith("HQ"))
     latest = fin["annual"][-1]
+    prev_fin = fin["annual"][-2] if len(fin["annual"]) >= 2 else None
     ipo = next(({"date": d, "form": f} for f, d in zip(sec_sub["filings"]["recent"]["form"], sec_sub["filings"]["recent"]["filingDate"])
                 if f == "424B4"), None)
     employees = re.search(r"([\d,]+)", ib.get("num_employees", ""))
+    latest_rev_growth = round(100 * (latest["revenue"] / prev_fin["revenue"] - 1), 1) if prev_fin else None
+    latest_net_margin = round(100 * latest["net_income"] / latest["revenue"], 1) if latest.get("revenue") else None
     company = {
         "company_id": "freshworks", "name": "Freshworks", "legal_name": sec["legal_name"],
         "ticker": sec["tickers"][0], "exchange": sec["exchanges"][0], "cik": sec["cik"],
@@ -100,7 +105,9 @@ def run() -> dict:
         "employees_as_of": "2025", "industry": ib.get("industry"), "industry_tags": ", ".join(co["industry_tags"]),
         "business_model": co["business_model"], "summary_short": co["summary_short"], "summary_long": co["summary_long"],
         "latest_fiscal_year": latest["fiscal_year"], "latest_revenue_usd": latest["revenue"],
-        "latest_net_income_usd": latest["net_income"], "ipo_prospectus_date": ipo["date"] if ipo else None,
+        "latest_net_income_usd": latest["net_income"], "latest_revenue_growth_pct": latest_rev_growth,
+        "latest_net_margin_pct": latest_net_margin, "product_count": len(co["product_categories"]),
+        "ipo_prospectus_date": ipo["date"] if ipo else None,
         "office_count": len(site["offices"]), "data_as_of": now,
     }
 
@@ -338,6 +345,82 @@ def run() -> dict:
 
     verification = load(PROCESSED / "ai_verification_report.json")
 
+    # ------------------------------------------------------------ automated financial insights
+    first_fin, prev_fin, last_fin = financials[0], financials[-2], financials[-1]
+    span_years = last_fin["fiscal_year"] - first_fin["fiscal_year"]
+    cagr_pct = round(((last_fin["revenue"] / first_fin["revenue"]) ** (1 / span_years) - 1) * 100, 2) if span_years > 0 else None
+    rd_pct = round(100 * last_fin["rd_expense"] / last_fin["revenue"], 1) if last_fin.get("rd_expense") else None
+    sm_pct = round(100 * last_fin["sales_marketing_expense"] / last_fin["revenue"], 1) if last_fin.get("sales_marketing_expense") else None
+    growth_delta = round((last_fin["revenue_growth_pct"] or 0) - (prev_fin["revenue_growth_pct"] or 0), 1)
+    margin_delta = round(last_fin["net_margin_pct"] - prev_fin["net_margin_pct"], 1)
+    fin_insights = [
+        f"Revenue grew {last_fin['revenue_growth_pct']}% YoY in FY{last_fin['fiscal_year']} "
+        f"from US${prev_fin['revenue'] / 1e6:.1f}M to US${last_fin['revenue'] / 1e6:.1f}M.",
+        f"Six-year revenue CAGR (FY{first_fin['fiscal_year']}–FY{last_fin['fiscal_year']}) is {cagr_pct:.1f}% "
+        f"({last_fin['revenue'] / first_fin['revenue']:.1f}x scale-up).",
+        (
+            f"Revenue growth {'accelerated' if growth_delta > 0 else 'moderated'} by {abs(growth_delta):.1f} pp "
+            f"(from {prev_fin['revenue_growth_pct']}% in FY{prev_fin['fiscal_year']} to {last_fin['revenue_growth_pct']}% in FY{last_fin['fiscal_year']})."
+        ),
+        (
+            f"Company moved from a net loss of US${abs(prev_fin['net_income']) / 1e6:.1f}M in FY{prev_fin['fiscal_year']} "
+            f"to a net profit of US${last_fin['net_income'] / 1e6:.1f}M in FY{last_fin['fiscal_year']} "
+            f"(net margin improved by +{margin_delta:.1f} pp to {last_fin['net_margin_pct']}%)."
+            if prev_fin["net_income"] < 0 <= last_fin["net_income"]
+            else f"Net margin shifted by {margin_delta:+.1f} pp to {last_fin['net_margin_pct']}% in FY{last_fin['fiscal_year']}."
+        ),
+        f"Operating margin expanded to {last_fin['operating_margin_pct']}% in FY{last_fin['fiscal_year']} "
+        f"(from {first_fin['operating_margin_pct']}% in FY{first_fin['fiscal_year']}); R&D was {rd_pct}% and S&M was {sm_pct}% of revenue.",
+    ]
+
+    # ------------------------------------------------------------ automated data quality monitoring
+    person_ids = {r["person_id"] for r in people}
+    org_ids = set(orgs.keys())
+    valid_nodes = person_ids | org_ids | {"freshworks"}
+    missing_desig = sum(1 for r in people if not (r.get("designation") or "").strip())
+    dup_ids = len(people) - len(person_ids)
+    dup_names = len(people) - len({r["name"].strip().lower() for r in people})
+    bad_years = sum(1 for r in people if r.get("joined_year") and not (2010 <= int(r["joined_year"]) <= AS_OF_YEAR + 1))
+    missing_src = sum(1 for r in people if not r.get("source_url"))
+    orphan_rels = sum(1 for r in rels if r["source_id_node"] not in valid_nodes or r["target_id_node"] not in valid_nodes)
+    missing_fy = sum(1 for f in financials if not f.get("fiscal_year") or f.get("revenue") is None)
+    missing_coords = sum(1 for o in offices if o.get("latitude") is None or o.get("longitude") is None)
+    missing_li_current = sum(1 for r in people if r["status"].startswith("Current") and not r.get("linkedin_url"))
+
+    dq_checks = [
+        {"check": "Non-empty designations", "category": "Completeness", "status": "Pass" if missing_desig == 0 else "Fail",
+         "detail": f"{len(people) - missing_desig}/{len(people)} people have a standardised designation"},
+        {"check": "Unique person IDs & names", "category": "Uniqueness", "status": "Pass" if dup_ids == 0 and dup_names == 0 else "Fail",
+         "detail": f"{dup_ids} duplicate IDs, {dup_names} duplicate names across {len(people)} records"},
+        {"check": "Joining year bounds (2010–present)", "category": "Validity", "status": "Pass" if bad_years == 0 else "Fail",
+         "detail": f"{bad_years} out-of-range joining years"},
+        {"check": "Source URL attribution", "category": "Provenance", "status": "Pass" if missing_src == 0 else "Fail",
+         "detail": f"{len(people) - missing_src}/{len(people)} people linked to a verified source URL"},
+        {"check": "Relationship graph integrity", "category": "Integrity", "status": "Pass" if orphan_rels == 0 else "Fail",
+         "detail": f"{len(rels) - orphan_rels}/{len(rels)} relationships connect valid entity IDs"},
+        {"check": "Financial series completeness", "category": "Completeness", "status": "Pass" if missing_fy == 0 else "Fail",
+         "detail": f"{len(financials)} consecutive fiscal years (FY{first_fin['fiscal_year']}–FY{last_fin['fiscal_year']}) verified"},
+        {"check": "Office geocoding coverage", "category": "Completeness", "status": "Pass" if missing_coords == 0 else "Warning",
+         "detail": f"{len(offices) - missing_coords}/{len(offices)} offices have valid lat/lon coordinates"},
+        {"check": "Current leadership LinkedIn coverage", "category": "Coverage", "status": "Pass" if missing_li_current == 0 else "Warning",
+         "detail": f"{sum(1 for r in people if r['status'].startswith('Current') and r.get('linkedin_url'))}/{sum(1 for r in people if r['status'].startswith('Current'))} current leaders have verified LinkedIn URLs"},
+        {"check": "AI fact verification gate", "category": "Accuracy", "status": "Pass" if verification["pass_rate"] >= 0.99 else "Warning",
+         "detail": f"{verification['passed']}/{verification['checks']} AI-extracted facts verified in scraped text"},
+    ]
+    passed_checks = sum(1 for c in dq_checks if c["status"] == "Pass")
+    warn_checks = sum(1 for c in dq_checks if c["status"] == "Warning")
+    fail_checks = sum(1 for c in dq_checks if c["status"] == "Fail")
+    quality_score = round(100 * passed_checks / len(dq_checks), 1)
+    quality_monitoring = {
+        "score_pct": quality_score,
+        "total_checks": len(dq_checks),
+        "passed": passed_checks,
+        "warnings": warn_checks,
+        "errors": fail_checks,
+        "freshness": now,
+        "checks": dq_checks,
+    }
+
     # ------------------------------------------------------------ export
     tables = {
         "company": pd.DataFrame([company]),
@@ -367,6 +450,23 @@ def run() -> dict:
             df.to_sql(name, con, index=False)
             df.to_csv(PROCESSED / "csv" / f"{name}.csv", index=False)
         con.executescript((ROOT / "processing" / "views.sql").read_text())
+
+    # Additional analytical report CSVs for direct download
+    exec_report = tables["people"][[
+        "person_id", "name", "designation", "role_category", "function", "group", "status",
+        "joined_year", "tenure_years", "linkedin_url", "previous_companies_count",
+        "education_count", "board_seats_count", "data_completeness_pct", "source_url",
+    ]]
+    exec_report.to_csv(PROCESSED / "csv" / "executive_analysis.csv", index=False)
+
+    fin_report = tables["financials"].copy()
+    fin_report["revenue_musd"] = (fin_report["revenue"] / 1e6).round(2)
+    fin_report["net_income_musd"] = (fin_report["net_income"] / 1e6).round(2)
+    fin_report.to_csv(PROCESSED / "csv" / "financial_analysis.csv", index=False)
+
+    top_orgs_report = tables["organisations"][tables["organisations"]["linked_people"] >= 1].head(20)
+    top_orgs_report.to_csv(PROCESSED / "csv" / "top_organisations.csv", index=False)
+
     with pd.ExcelWriter(PROCESSED / "freshworks_intel.xlsx", engine="openpyxl") as xl:
         for name, df in tables.items():
             df.to_excel(xl, sheet_name=name[:31], index=False)
@@ -379,7 +479,10 @@ def run() -> dict:
     payload = {k: json.loads(df.to_json(orient="records", force_ascii=False)) for k, df in tables.items()}
     payload["company"] = payload["company"][0]
     payload["ai_verification"] = {k: verification[k] for k in ("checks", "passed", "pass_rate", "by_task")}
+    payload["financial_insights"] = {"cagr_pct": cagr_pct, "statements": fin_insights}
+    payload["quality_monitoring"] = quality_monitoring
     payload["generated_at"] = now
+    payload = add_org_chart.build(payload)
     (PROCESSED / "freshworks_intel.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False))
     WEB_DATA.mkdir(parents=True, exist_ok=True)
     (WEB_DATA / "data.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))

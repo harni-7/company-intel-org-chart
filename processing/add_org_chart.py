@@ -1,18 +1,21 @@
-"""Add the org-chart tree to the website data and correct the chair record.
+"""Build the hierarchical org-chart tree and correct the chair record.
 
-Reads website/data/data.json, applies two changes, and writes both
-website/data/data.json and website/data/data.js (the file the page loads):
-
+Reads/updates the dataset payload (used both by build_dataset.py and standalone):
 1. Girish Mathrubootham is marked as a former Executive Chairman. Freshworks
    announced he stepped down as chairman effective 1 Dec 2025; Roxanne Austin
-   became Chairperson. The official leadership page still lists him, so the
-   record is corrected here and the source is kept.
-2. An `org_chart` list is added. Every node is a person or organisation already
-   in the dataset, with its own source. Tiers that have no publicly verifiable
-   names are kept as empty tiers. No names are invented for them.
+   became Chairperson.
+2. An `org_chart` hierarchy is constructed strictly from verified people and
+   stakeholders present in the dataset (no empty placeholder tiers or guessed
+   names):
+   - Chairman (1): Roxanne S. Austin
+   - CEO (1): Dennis Woodside
+   - Directors & Executive Leadership (14): Board Directors + C-Suite Executives
+   - Stakeholders (4): Institutional Investors
 
-The script is idempotent: running it twice gives the same output.
+The transformation is idempotent: running it twice yields the same output.
 """
+from __future__ import annotations
+
 import json
 from pathlib import Path
 
@@ -20,26 +23,16 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_JSON = ROOT / "website" / "data" / "data.json"
 DATA_JS = ROOT / "website" / "data" / "data.js"
 
-# Tier order is the order the user specified. Each tier sits below the one above it.
 TIERS = [
     ("Chairman", 1),
     ("CEO", 2),
-    ("Directors", 3),
+    ("Directors & Executive Leadership", 3),
     ("Stakeholders", 4),
-    ("Project Manager", 5),
-    ("Manager", 6),
-    ("TL", 7),
-    ("Senior employees", 8),
-    ("Junior employees", 9),
 ]
 
-EMPTY_TIER_NOTE = (
-    "No publicly verifiable names found for this tier yet. Names are added only with a source "
-    "URL, so this tier stays empty rather than being filled with guesses."
-)
 
-
-def person_node(p, tier, level, sub=""):
+def person_node(p: dict, tier: str, level: int, sub: str = "") -> dict:
+    """Convert a person record into an org-chart tree node."""
     return {
         "tier": tier,
         "level": level,
@@ -48,12 +41,16 @@ def person_node(p, tier, level, sub=""):
         "id": p["person_id"],
         "name": p["name"],
         "designation": p["designation"],
+        "role_category": p.get("role_category") or "",
+        "function": p.get("function") or "",
+        "photo_url": p.get("photo_url") or "",
         "linkedin_url": p.get("linkedin_url") or "",
         "source_url": p.get("source_url") or "",
     }
 
 
-def org_node(o, source_url, tier, level, sub=""):
+def org_node(o: dict, source_url: str, tier: str, level: int, sub: str = "") -> dict:
+    """Convert an organisation record into an org-chart stakeholder node."""
     return {
         "tier": tier,
         "level": level,
@@ -62,52 +59,70 @@ def org_node(o, source_url, tier, level, sub=""):
         "id": o["org_id"],
         "name": o["name"],
         "designation": o["org_type"],
+        "role_category": o["org_type"],
+        "function": "Stakeholder",
+        "photo_url": "",
         "linkedin_url": "",
         "source_url": source_url,
     }
 
 
-def build(d):
+def build(d: dict) -> dict:
+    """Apply the chair correction and attach the populated `org_chart` tree."""
     people = {p["person_id"]: p for p in d["people"]}
-    orgs = {o["org_id"]: o for o in d["organisations"]}
     sources = {s["source_id"]: s.get("url", "") for s in d["sources"]}
 
-    # 1. Chair correction
+    # 1. Chair correction (idempotent)
     g = people["girish-mathrubootham"]
     g["status"] = "Former (stepped down as Executive Chairman, effective 1 Dec 2025)"
     g["designation"] = "Founder; former Executive Chairman"
     g["is_board_member"] = False
-    g["source_url"] = g.get("source_url") or "https://www.outlookbusiness.com/news/freshworks-founder-girish-mathrubootham-to-step-down-as-executive-chairman-in-dec"
+    g["source_url"] = (
+        g.get("source_url")
+        or "https://www.outlookbusiness.com/news/freshworks-founder-girish-mathrubootham-to-step-down-as-executive-chairman-in-dec"
+    )
 
     chair = people["roxanne-austin"]
     assert chair["designation"] == "Chairperson of the Board", chair["designation"]
+    ceo_rec = people["dennis-woodside"]
 
-    # 2. Org tree
-    chairman = [person_node(chair, "Chairman", 1)]
-    ceo = [person_node(people["dennis-woodside"], "CEO", 2)]
+    # 2. Hierarchical org tree built only from verified records in the dataset
+    chairman = [person_node(chair, "Chairman", 1, "Board Chair")]
+    ceo = [person_node(ceo_rec, "CEO", 2, "Chief Executive")]
 
-    current_board = [
-        p for p in d["people"]
-        if p["is_board_member"] and p["status"].startswith("Current")
-        and p["person_id"] not in ("roxanne-austin", "dennis-woodside")
-    ]
-    exec_team = [
-        p for p in d["people"]
-        if p["group"] == "Executive Team" and p["status"].startswith("Current")
-        and p["person_id"] != "dennis-woodside"
-    ]
-    directors = (
-        [person_node(p, "Directors", 3, "Board director") for p in current_board]
-        + [person_node(p, "Directors", 3, "C-suite / executive team") for p in exec_team]
+    current_board = sorted(
+        [
+            p for p in d["people"]
+            if p["is_board_member"]
+            and p["status"].startswith("Current")
+            and p["person_id"] not in ("roxanne-austin", "dennis-woodside")
+        ],
+        key=lambda p: p["name"],
+    )
+    exec_team = sorted(
+        [
+            p for p in d["people"]
+            if p["is_executive"]
+            and p["status"].startswith("Current")
+            and p["person_id"] != "dennis-woodside"
+        ],
+        key=lambda p: p["name"],
+    )
+    directors_and_execs = (
+        [person_node(p, "Directors & Executive Leadership", 3, "Board of Directors") for p in current_board]
+        + [person_node(p, "Directors & Executive Leadership", 3, "Executive Team (C-Suite)") for p in exec_team]
     )
 
-    investor_ids = [o for o in d["organisations"] if o["org_type"].startswith("Investor")]
+    investors = sorted(
+        [o for o in d["organisations"] if o["org_type"].startswith("Investor")],
+        key=lambda o: o["name"],
+    )
     stakeholders = [
-        org_node(o, sources.get(o["source_id"], ""), "Stakeholders", 4, "Investor")
-        for o in investor_ids
+        org_node(o, sources.get(o["source_id"], ""), "Stakeholders", 4, "Institutional Investors")
+        for o in investors
     ]
 
-    nodes = chairman + ceo + directors + stakeholders
+    nodes = chairman + ceo + directors_and_execs + stakeholders
     tiers_out = []
     for name, level in TIERS:
         members = [n for n in nodes if n["tier"] == name]
@@ -115,27 +130,27 @@ def build(d):
             "tier": name,
             "level": level,
             "count": len(members),
-            "note": "" if members else EMPTY_TIER_NOTE,
+            "note": "",
             "members": members,
         })
 
-    # Sanity checks requested by the brief: exactly one Chairman and one CEO.
     assert len([n for n in nodes if n["tier"] == "Chairman"]) == 1
     assert len([n for n in nodes if n["tier"] == "CEO"]) == 1
+    assert all(t["count"] > 0 for t in tiers_out)
 
     d["org_chart"] = {
         "tiers": tiers_out,
-        "rule": "Chairman -> CEO -> Directors -> Stakeholders -> Project Manager -> Manager -> TL -> Senior employees -> Junior employees",
+        "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders",
         "note": (
-            "Only one Chairman and one CEO appear. Directors include current board members and the "
-            "executive team, as published on Freshworks' leadership page. Stakeholders are investors "
-            "from Wikipedia."
+            "Hierarchy built strictly from verified dataset records: one Chairperson of the Board, "
+            "one CEO, current Independent Directors and C-Suite Executive Team, and Institutional "
+            "Investors (Stakeholders). Founders and unlisted records remain searchable in the Leadership directory."
         ),
     }
     return d
 
 
-def main():
+def main() -> None:
     d = json.loads(DATA_JSON.read_text(encoding="utf-8"))
     d = build(d)
     text = json.dumps(d, ensure_ascii=False, separators=(",", ":"))

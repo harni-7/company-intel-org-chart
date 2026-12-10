@@ -31,9 +31,12 @@
   "latest_fiscal_year": 2025,
   "latest_revenue_usd": 838809000,
   "latest_net_income_usd": 183723000,
+  "latest_revenue_growth_pct": 16.4,
+  "latest_net_margin_pct": 21.9,
+  "product_count": 11,
   "ipo_prospectus_date": "2021-09-22",
   "office_count": 12,
-  "data_as_of": "2026-12-06T09:34:57+00:00"
+  "data_as_of": "2026-12-10T11:05:49+00:00"
  },
  "people": [
   {
@@ -515,7 +518,7 @@
   {
    "person_id": "girish-mathrubootham",
    "name": "Girish Mathrubootham",
-   "designation": "Founder and Executive Chairman",
+   "designation": "Founder; former Executive Chairman",
    "title_on_official_page": null,
    "designation_acronyms": "CEO",
    "role_category": "Founder",
@@ -524,7 +527,7 @@
    "group": "Not on current leadership page",
    "is_executive": false,
    "is_board_member": false,
-   "status": "Not currently listed",
+   "status": "Former (stepped down as Executive Chairman, effective 1 Dec 2025)",
    "joined_year": 2010,
    "tenure_years": null,
    "linkedin_url": "https://www.linkedin.com/in/girish1/",
@@ -3802,5 +3805,397 @@
    }
   }
  },
- "generated_at": "2026-12-06T09:34:57+00:00"
+ "financial_insights": {
+  "cagr_pct": 30.18,
+  "statements": [
+   "Revenue grew 16.4% YoY in FY2025 from US$720.4M to US$838.8M.",
+   "Six-year revenue CAGR (FY2019–FY2025) is 30.2% (4.9x scale-up).",
+   "Revenue growth moderated by 4.4 pp (from 20.8% in FY2024 to 16.4% in FY2025).",
+   "Company moved from a net loss of US$95.4M in FY2024 to a net profit of US$183.7M in FY2025 (net margin improved by +35.1 pp to 21.9%).",
+   "Operating margin expanded to 1.6% in FY2025 (from -17.2% in FY2019); R&D was 19.5% and S&M was 47.1% of revenue."
+  ]
+ },
+ "quality_monitoring": {
+  "score_pct": 88.9,
+  "total_checks": 9,
+  "passed": 8,
+  "warnings": 1,
+  "errors": 0,
+  "freshness": "2026-12-10T11:05:49+00:00",
+  "checks": [
+   {
+    "check": "Non-empty designations",
+    "category": "Completeness",
+    "status": "Pass",
+    "detail": "21/21 people have a standardised designation"
+   },
+   {
+    "check": "Unique person IDs & names",
+    "category": "Uniqueness",
+    "status": "Pass",
+    "detail": "0 duplicate IDs, 0 duplicate names across 21 records"
+   },
+   {
+    "check": "Joining year bounds (2010–present)",
+    "category": "Validity",
+    "status": "Pass",
+    "detail": "0 out-of-range joining years"
+   },
+   {
+    "check": "Source URL attribution",
+    "category": "Provenance",
+    "status": "Pass",
+    "detail": "21/21 people linked to a verified source URL"
+   },
+   {
+    "check": "Relationship graph integrity",
+    "category": "Integrity",
+    "status": "Pass",
+    "detail": "117/117 relationships connect valid entity IDs"
+   },
+   {
+    "check": "Financial series completeness",
+    "category": "Completeness",
+    "status": "Pass",
+    "detail": "7 consecutive fiscal years (FY2019–FY2025) verified"
+   },
+   {
+    "check": "Office geocoding coverage",
+    "category": "Completeness",
+    "status": "Pass",
+    "detail": "12/12 offices have valid lat/lon coordinates"
+   },
+   {
+    "check": "Current leadership LinkedIn coverage",
+    "category": "Coverage",
+    "status": "Warning",
+    "detail": "15/16 current leaders have verified LinkedIn URLs"
+   },
+   {
+    "check": "AI fact verification gate",
+    "category": "Accuracy",
+    "status": "Pass",
+    "detail": "199/199 AI-extracted facts verified in scraped text"
+   }
+  ]
+ },
+ "generated_at": "2026-12-10T11:05:49+00:00",
+ "org_chart": {
+  "tiers": [
+   {
+    "tier": "Chairman",
+    "level": 1,
+    "count": 1,
+    "note": "",
+    "members": [
+     {
+      "tier": "Chairman",
+      "level": 1,
+      "sub": "Board Chair",
+      "kind": "person",
+      "id": "roxanne-austin",
+      "name": "Roxanne S. Austin",
+      "designation": "Chairperson of the Board",
+      "role_category": "Board Chair",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/730c1ed746cad637/webimage-roxanne.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/roxanne-austin-634604104/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     }
+    ]
+   },
+   {
+    "tier": "CEO",
+    "level": 2,
+    "count": 1,
+    "note": "",
+    "members": [
+     {
+      "tier": "CEO",
+      "level": 2,
+      "sub": "Chief Executive",
+      "kind": "person",
+      "id": "dennis-woodside",
+      "name": "Dennis Woodside",
+      "designation": "Chief Executive Officer and President",
+      "role_category": "CEO",
+      "function": "Executive Leadership",
+      "photo_url": "https://dam.freshworks.com/m/a1b0249ce54ed08/webimage-Dennis_928_620.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/dennis-woodside-341302/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     }
+    ]
+   },
+   {
+    "tier": "Directors & Executive Leadership",
+    "level": 3,
+    "count": 14,
+    "note": "",
+    "members": [
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Board of Directors",
+      "kind": "person",
+      "id": "barry-padgett",
+      "name": "Barry Padgett",
+      "designation": "Independent Director",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/1c2d102be35abf17/webimage-Barry_Modal_1000_1000.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/barrypadgett/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Board of Directors",
+      "kind": "person",
+      "id": "frank-pelzer",
+      "name": "Frank Pelzer",
+      "designation": "Independent Director",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/33a63ba08b74936f/webimage-Frank_Modal_1000_1000.jpg",
+      "linkedin_url": "",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Board of Directors",
+      "kind": "person",
+      "id": "jennifer-taylor",
+      "name": "Jennifer Taylor",
+      "designation": "Independent Director",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/1bd79e8e04398f2f/webimage-Jennifer_Modal_1000_1000.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/talkwjt/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Board of Directors",
+      "kind": "person",
+      "id": "johanna-flower",
+      "name": "Johanna Flower",
+      "designation": "Independent Director",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/705707c809c95e21/webimage-Johanna_Modal_1000_1000.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/jflower/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Board of Directors",
+      "kind": "person",
+      "id": "randy-gottfried",
+      "name": "Randy Gottfried",
+      "designation": "Independent Director",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/233fcc22448e57c0/webimage-Randy-Gottfried.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/randy-gottfried-06784/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Board of Directors",
+      "kind": "person",
+      "id": "sameer-gandhi",
+      "name": "Sameer Gandhi",
+      "designation": "Independent Director",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/2c979d518a8c8e4a/webimage-Sameer_Modal_1000_1000.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/skgandhi/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "alex-glanz",
+      "name": "Alex Glanz",
+      "designation": "Chief Strategy Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Strategy & Corporate Development",
+      "photo_url": "https://dam.freshworks.com/asset/451fdcb2-659d-44ea-9fcb-4bf983c18e4f/thumbnail/webimage-Alex_v3",
+      "linkedin_url": "https://www.linkedin.com/in/alexglanz/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "enrique-ortegon",
+      "name": "Enrique Ortegon",
+      "designation": "Interim Global Revenue Officer",
+      "role_category": "Interim Executive",
+      "function": "Sales & Revenue",
+      "photo_url": "https://dam.freshworks.com/asset/40be8386-1e39-4452-a6b4-34932f9fc5e0/thumbnail/webimage-enrique-ortegon-headshot",
+      "linkedin_url": "https://www.linkedin.com/in/eortegon/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "johanna-jackman",
+      "name": "Johanna Jackman",
+      "designation": "Chief People Officer",
+      "role_category": "C-Suite Executive",
+      "function": "People & HR",
+      "photo_url": "https://dam.freshworks.com/m/1ba10deab2b09cbd/webimage-Johanna_928_620.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/johannajackman/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "kady-srinivasan",
+      "name": "Kady Srinivasan",
+      "designation": "Chief Marketing Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Marketing",
+      "photo_url": "https://dam.freshworks.com/m/4c8597e4f7013a8b/webimage-kady-headshot-2.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/kadysrinivasan/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "murali-swaminathan",
+      "name": "Murali Swaminathan",
+      "designation": "Chief Technology Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Technology & Engineering",
+      "photo_url": "https://dam.freshworks.com/m/6fce95a5ee959905/webimage-leadership-headshot-murali-1.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/muraliswaminathan/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "pam-sergeeff",
+      "name": "Pam Sergeeff",
+      "designation": "Chief Legal Officer and General Counsel",
+      "role_category": "C-Suite Executive",
+      "function": "Legal & Compliance",
+      "photo_url": "https://dam.freshworks.com/m/24c4402e3ee4b9fa/webimage-Pam_928_620.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/pamsergeeff/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "ryan-manning",
+      "name": "Ryan Manning",
+      "designation": "Chief Product and Technology Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Product",
+      "photo_url": "https://dam.freshworks.com/asset/0d25fab3-97fa-4f91-a8c7-b00c9160f4aa/thumbnail/webimage-Ryan_Manning_928x620",
+      "linkedin_url": "https://www.linkedin.com/in/rpmanning2/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Directors & Executive Leadership",
+      "level": 3,
+      "sub": "Executive Team (C-Suite)",
+      "kind": "person",
+      "id": "tyler-sloat",
+      "name": "Tyler Sloat",
+      "designation": "Chief Financial Officer and Chief Operating Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Finance & Operations",
+      "photo_url": "https://dam.freshworks.com/m/4388258c64a80102/webimage-Tyler_928_620.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/tylersloat/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     }
+    ]
+   },
+   {
+    "tier": "Stakeholders",
+    "level": 4,
+    "count": 4,
+    "note": "",
+    "members": [
+     {
+      "tier": "Stakeholders",
+      "level": 4,
+      "sub": "Institutional Investors",
+      "kind": "organisation",
+      "id": "accel",
+      "name": "Accel",
+      "designation": "Investor (Venture Capital)",
+      "role_category": "Investor (Venture Capital)",
+      "function": "Stakeholder",
+      "photo_url": "",
+      "linkedin_url": "",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks"
+     },
+     {
+      "tier": "Stakeholders",
+      "level": 4,
+      "sub": "Institutional Investors",
+      "kind": "organisation",
+      "id": "capitalg",
+      "name": "CapitalG",
+      "designation": "Investor (Corporate VC)",
+      "role_category": "Investor (Corporate VC)",
+      "function": "Stakeholder",
+      "photo_url": "",
+      "linkedin_url": "",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks"
+     },
+     {
+      "tier": "Stakeholders",
+      "level": 4,
+      "sub": "Institutional Investors",
+      "kind": "organisation",
+      "id": "sequoia-capital",
+      "name": "Sequoia Capital",
+      "designation": "Investor (Venture Capital)",
+      "role_category": "Investor (Venture Capital)",
+      "function": "Stakeholder",
+      "photo_url": "",
+      "linkedin_url": "",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks"
+     },
+     {
+      "tier": "Stakeholders",
+      "level": 4,
+      "sub": "Institutional Investors",
+      "kind": "organisation",
+      "id": "tiger-global-management",
+      "name": "Tiger Global Management",
+      "designation": "Investor (Growth Equity / Hedge Fund)",
+      "role_category": "Investor (Growth Equity / Hedge Fund)",
+      "function": "Stakeholder",
+      "photo_url": "",
+      "linkedin_url": "",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks"
+     }
+    ]
+   }
+  ],
+  "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders",
+  "note": "Hierarchy built strictly from verified dataset records: one Chairperson of the Board, one CEO, current Independent Directors and C-Suite Executive Team, and Institutional Investors (Stakeholders). Founders and unlisted records remain searchable in the Leadership directory."
+ }
 }

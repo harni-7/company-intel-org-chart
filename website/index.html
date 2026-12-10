@@ -8,7 +8,7 @@
 <meta name="description" content="Company intelligence platform for Freshworks Inc. (Nasdaq: FRSH): leadership, network, locations, financials and data quality, built from automated scraping, public APIs and verified AI extraction.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322d3ee'/><text x='16' y='22' font-size='16' text-anchor='middle' font-family='Arial' font-weight='700' fill='%23070b14'>CI</text></svg>">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="assets/style.css?v=20261210">
+<link rel="stylesheet" href="assets/style.css?v=20261210b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,6 +31,7 @@
     <a href="#financials">Financials</a>
     <a href="#timeline">Timeline</a>
     <a href="#methodology">Data &amp; Method</a>
+    <a href="#reports">Reports</a>
   </nav>
   <div class="top-search">
     <input id="globalSearch" type="search" placeholder="Search people, companies, offices…" aria-label="Search the dataset" autocomplete="off">
@@ -116,7 +117,7 @@
   </div>
 
   <div id="tiers"></div>
-  <p class="empty" id="peopleEmpty" hidden>No one matches these filters.</p>
+  <p class="empty" id="peopleEmpty" hidden></p>
 
   <div class="card mt" id="compareBox">
     <div class="card-head">
@@ -140,7 +141,7 @@
     <div>
       <div class="eyebrow">Organisational hierarchy</div>
       <h2>Org chart</h2>
-      <p class="muted">Hierarchical subtree built strictly from verified Freshworks records: Chairman → CEO → Directors &amp; Executive Leadership → Stakeholders. Click any leader for their profile or open their LinkedIn directly.</p>
+      <p class="muted">Hierarchical subtree built strictly from all 21 verified Freshworks people and 4 institutional investors: Chairman → CEO → Directors &amp; Executive Leadership → Stakeholders → Founders &amp; Former Leadership. Click any person for their profile or open their LinkedIn directly.</p>
     </div>
     <div class="lead-stats" id="orgStats"></div>
   </div>
@@ -356,14 +357,16 @@
       <select id="dqSel" aria-label="Filter data quality issues"><option value="">All issues</option></select></div>
     <div class="table-wrap"><table class="tbl" id="dqTable"></table></div>
   </div>
-  <div class="card mt">
+  <div class="card mt" id="reports">
     <div class="card-head">
       <div>
-        <h3 class="card-title">Download dataset &amp; analytical reports</h3>
-        <p class="muted small">Analytical CSVs, full Excel workbook, SQLite database (with SQL views), JSON payload, and printable PDF brief.</p>
+        <h3 class="card-title">Reports &amp; Dataset Downloads</h3>
+        <p class="muted small">Download targeted analytical reports (Excel, CSV, PDF) or the complete multi-table dataset and SQLite database.</p>
       </div>
-      <button class="btn" id="printReportBtn" type="button">Print / Save PDF brief</button>
+      <button class="btn" id="printReportBtn" type="button">Company overview (PDF)</button>
     </div>
+    <div class="downloads" id="reportExports"></div>
+    <h4 class="sub-title">All dataset tables (CSV, Excel, SQLite, JSON)</h4>
     <div class="downloads" id="downloads"></div>
   </div>
 </section>
@@ -379,10 +382,10 @@
   <div id="profileBody"></div>
 </dialog>
 
-<script src="data/data.js?v=20261210"></script>
+<script src="data/data.js?v=20261210b"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="assets/app.js?v=20261210"></script>
+<script src="assets/app.js?v=20261210b"></script>
 </body>
 </html>

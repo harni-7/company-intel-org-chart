@@ -216,6 +216,7 @@
       const ps = list.filter(fn);
       return ps.length ? `<div class="tier"><div class="tier-label">${esc(label)} · ${ps.length}</div><div class="people">${ps.map(personCard).join("")}</div></div>` : "";
     }).join("");
+    $("#peopleEmpty").textContent = list.length ? "" : "No one matches these filters.";
     $("#peopleEmpty").hidden = list.length > 0;
   }
   $("#peopleSearch").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); renderPeople(); });
@@ -669,8 +670,14 @@
       <tbody>${qm.checks.map((c) => `<tr><td><b>${esc(c.check)}</b></td><td>${esc(c.category)}</td><td><span class="sev sev-${esc(c.status)}">${esc(c.status)}</span></td><td class="muted">${esc(c.detail)}</td></tr>`).join("")}</tbody>`;
   }
 
+  $("#reportExports").innerHTML = [
+    `<a class="btn li" href="downloads/executive_analysis.xlsx" download>Executive analysis (Excel .xlsx)</a>`,
+    `<a class="btn" href="downloads/csv/financial_analysis.csv" download>Financial analysis (CSV)</a>`,
+    `<a class="btn" href="downloads/csv/relationships.csv" download>Network relationships (CSV)</a>`,
+    `<a class="btn" href="downloads/csv/top_organisations.csv" download>Top organisations (CSV)</a>`,
+  ].join("");
   const files = ["executive_analysis", "financial_analysis", "top_organisations", "people", "offices", "products", "financials", "relationships", "organisations", "person_experience", "person_education", "timeline", "data_quality", "company", "sources"];
-  $("#downloads").innerHTML = [`<a class="btn" href="downloads/freshworks_intel.xlsx" download>Excel workbook (all tables)</a>`,
+  $("#downloads").innerHTML = [`<a class="btn" href="downloads/freshworks_intel.xlsx" download>Full Excel workbook</a>`,
     `<a class="btn" href="downloads/freshworks_intel.db" download>SQLite database</a>`, `<a class="btn" href="downloads/freshworks_intel.json" download>JSON</a>`,
     ...files.map((f) => `<a class="btn" href="downloads/csv/${f}.csv" download>${f}.csv</a>`),
     REPO_URL ? `<a class="btn li" href="${esc(REPO_URL)}" target="_blank" rel="noopener">GitHub repository ↗</a>` : ""].join("");
@@ -751,6 +758,7 @@
     $("#orgStats").innerHTML = `<div><b>${oc.tiers[0]?.count ?? 0}</b><span>Chairman</span></div>
       <div><b>${oc.tiers[1]?.count ?? 0}</b><span>CEO</span></div>
       <div><b>${oc.tiers[2]?.count ?? 0}</b><span>Directors &amp; Execs</span></div>
+      <div><b>${oc.tiers[4]?.count ?? 0}</b><span>Founders &amp; Former</span></div>
       <div><b>${withLi}/${peopleNodes.length}</b><span>LinkedIn linked</span></div>`;
     const host = $("#orgTree");
     host.innerHTML = orgLevel(oc, 0);

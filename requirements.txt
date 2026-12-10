@@ -6,3 +6,5 @@ openpyxl>=3.1
 anthropic>=1.0
 pydantic>=2.6
 playwright
+fastapi>=0.115
+uvicorn>=0.30

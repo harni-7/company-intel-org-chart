@@ -467,6 +467,21 @@ def run() -> dict:
     top_orgs_report = tables["organisations"][tables["organisations"]["linked_people"] >= 1].head(20)
     top_orgs_report.to_csv(PROCESSED / "csv" / "top_organisations.csv", index=False)
 
+    # Dedicated Executive Analysis Excel report
+    with pd.ExcelWriter(PROCESSED / "executive_analysis.xlsx", engine="openpyxl") as xl:
+        for sheet_name, df in (
+            ("executives", exec_report),
+            ("education", tables["person_education"]),
+            ("experience", tables["person_experience"]),
+            ("top_organisations", top_orgs_report),
+        ):
+            df.to_excel(xl, sheet_name=sheet_name[:31], index=False)
+            ws = xl.sheets[sheet_name[:31]]
+            for col in ws.columns:
+                width = min(60, max(10, *(len(str(c.value or "")) for c in col[:50])))
+                ws.column_dimensions[col[0].column_letter].width = width
+            ws.freeze_panes = "A2"
+
     with pd.ExcelWriter(PROCESSED / "freshworks_intel.xlsx", engine="openpyxl") as xl:
         for name, df in tables.items():
             df.to_excel(xl, sheet_name=name[:31], index=False)
@@ -491,7 +506,7 @@ def run() -> dict:
     dl = ROOT / "website" / "downloads"
     shutil.rmtree(dl, ignore_errors=True)
     shutil.copytree(PROCESSED / "csv", dl / "csv")
-    for f in ("freshworks_intel.xlsx", "freshworks_intel.db", "freshworks_intel.json"):
+    for f in ("freshworks_intel.xlsx", "executive_analysis.xlsx", "freshworks_intel.db", "freshworks_intel.json"):
         shutil.copy2(PROCESSED / f, dl / f)
 
     counts = {k: len(v) for k, v in tables.items()}

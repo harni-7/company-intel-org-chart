@@ -11,6 +11,7 @@ Reads/updates the dataset payload (used both by build_dataset.py and standalone)
    - CEO (1): Dennis Woodside
    - Directors & Executive Leadership (14): Board Directors + C-Suite Executives
    - Stakeholders (4): Institutional Investors
+   - Founders & Former / Unlisted Leadership (5): Founders & non-current profiles in CMS
 
 The transformation is idempotent: running it twice yields the same output.
 """
@@ -28,6 +29,7 @@ TIERS = [
     ("CEO", 2),
     ("Directors & Executive Leadership", 3),
     ("Stakeholders", 4),
+    ("Founders & Former Leadership", 5),
 ]
 
 
@@ -122,7 +124,22 @@ def build(d: dict) -> dict:
         for o in investors
     ]
 
-    nodes = chairman + ceo + directors_and_execs + stakeholders
+    listed_ids = {chair["person_id"], ceo_rec["person_id"]} | {p["person_id"] for p in current_board} | {p["person_id"] for p in exec_team}
+    remaining = sorted(
+        [p for p in d["people"] if p["person_id"] not in listed_ids],
+        key=lambda p: (not p.get("is_founder", False), p["name"]),
+    )
+    founders_and_former = [
+        person_node(
+            p,
+            "Founders & Former Leadership",
+            5,
+            "Founders" if p.get("is_founder") else "Former / Unlisted Leadership",
+        )
+        for p in remaining
+    ]
+
+    nodes = chairman + ceo + directors_and_execs + stakeholders + founders_and_former
     tiers_out = []
     for name, level in TIERS:
         members = [n for n in nodes if n["tier"] == name]
@@ -140,11 +157,13 @@ def build(d: dict) -> dict:
 
     d["org_chart"] = {
         "tiers": tiers_out,
-        "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders",
+        "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders → Founders & Former Leadership",
         "note": (
-            "Hierarchy built strictly from verified dataset records: one Chairperson of the Board, "
-            "one CEO, current Independent Directors and C-Suite Executive Team, and Institutional "
-            "Investors (Stakeholders). Founders and unlisted records remain searchable in the Leadership directory."
+            "Hierarchy built strictly from all 21 verified people and 4 institutional investors in the dataset: "
+            "one Chairperson of the Board, one CEO, current Independent Directors and C-Suite Executive Team, "
+            "Institutional Investors (Stakeholders), and Founders / Former Leadership. Non-executive staff "
+            "(such as Project Managers, Managers, Team Leads, or Senior/Junior employees) are not listed on "
+            "Freshworks' public sources and are not invented."
         ),
     }
     return d

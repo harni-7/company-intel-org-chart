@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-10T11:05:49+00:00",
+  "started_at": "2026-12-10T11:46:12+00:00",
   "offline": true,
   "stages": [
     {
       "stage": "Clean + de-duplicate people",
-      "seconds": 0.01
+      "seconds": 0.0
     },
     {
       "stage": "AI extraction (Claude)",
-      "seconds": 0.04
+      "seconds": 0.02
     },
     {
       "stage": "Verify AI output against sources",
@@ -16,8 +16,8 @@
     },
     {
       "stage": "Build database + exports",
-      "seconds": 0.97
+      "seconds": 1.12
     }
   ],
-  "finished_at": "2026-12-10T11:05:50+00:00"
+  "finished_at": "2026-12-10T11:46:13+00:00"
 }

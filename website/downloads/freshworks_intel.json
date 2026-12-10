@@ -36,7 +36,7 @@
   "product_count": 11,
   "ipo_prospectus_date": "2021-09-22",
   "office_count": 12,
-  "data_as_of": "2026-12-10T11:05:49+00:00"
+  "data_as_of": "2026-12-10T11:46:12+00:00"
  },
  "people": [
   {
@@ -3821,7 +3821,7 @@
   "passed": 8,
   "warnings": 1,
   "errors": 0,
-  "freshness": "2026-12-10T11:05:49+00:00",
+  "freshness": "2026-12-10T11:46:12+00:00",
   "checks": [
    {
     "check": "Non-empty designations",
@@ -3879,7 +3879,7 @@
    }
   ]
  },
- "generated_at": "2026-12-10T11:05:49+00:00",
+ "generated_at": "2026-12-10T11:46:12+00:00",
  "org_chart": {
   "tiers": [
    {
@@ -4193,9 +4193,87 @@
       "source_url": "https://en.wikipedia.org/wiki/Freshworks"
      }
     ]
+   },
+   {
+    "tier": "Founders & Former Leadership",
+    "level": 5,
+    "count": 5,
+    "note": "",
+    "members": [
+     {
+      "tier": "Founders & Former Leadership",
+      "level": 5,
+      "sub": "Founders",
+      "kind": "person",
+      "id": "girish-mathrubootham",
+      "name": "Girish Mathrubootham",
+      "designation": "Founder; former Executive Chairman",
+      "role_category": "Founder",
+      "function": "Executive Leadership",
+      "photo_url": "https://dam.freshworks.com/m/30e94fc1a7787b42/webimage-Girish_Modal_1000_1000.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/girish1/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Founders & Former Leadership",
+      "level": 5,
+      "sub": "Founders",
+      "kind": "person",
+      "id": "shan-krishnasamy",
+      "name": "Shan Krishnasamy",
+      "designation": "Co-founder",
+      "role_category": "Founder",
+      "function": "Executive Leadership",
+      "photo_url": "",
+      "linkedin_url": "",
+      "source_url": "https://en.wikipedia.org/wiki/Freshworks"
+     },
+     {
+      "tier": "Founders & Former Leadership",
+      "level": 5,
+      "sub": "Former / Unlisted Leadership",
+      "kind": "person",
+      "id": "ian-tickle",
+      "name": "Ian Tickle",
+      "designation": "Chief Revenue Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Sales & Revenue",
+      "photo_url": "https://dam.freshworks.com/m/3ea2c58e3b68ae52/webimage-Ian_1000x1000-copy.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/ian-tickle-5a463a2/",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Founders & Former Leadership",
+      "level": 5,
+      "sub": "Former / Unlisted Leadership",
+      "kind": "person",
+      "id": "mika-yamamoto",
+      "name": "Mika Yamamoto",
+      "designation": "Chief Integrated Customer Growth Officer",
+      "role_category": "C-Suite Executive",
+      "function": "Marketing",
+      "photo_url": "https://dam.freshworks.com/m/60cfd0a6a94e1682/webimage-Mika-Yamamoto_1000_1000.jpg",
+      "linkedin_url": "",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     },
+     {
+      "tier": "Founders & Former Leadership",
+      "level": 5,
+      "sub": "Former / Unlisted Leadership",
+      "kind": "person",
+      "id": "zachary-nelson",
+      "name": "Zachary Nelson",
+      "designation": "Director (role not stated in bio)",
+      "role_category": "Independent Director",
+      "function": "Board Governance",
+      "photo_url": "https://dam.freshworks.com/m/4676207a0fea74d1/webimage-Zachary_Modal_1000_1000.jpg",
+      "linkedin_url": "",
+      "source_url": "https://www.freshworks.com/company/leadership/"
+     }
+    ]
    }
   ],
-  "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders",
-  "note": "Hierarchy built strictly from verified dataset records: one Chairperson of the Board, one CEO, current Independent Directors and C-Suite Executive Team, and Institutional Investors (Stakeholders). Founders and unlisted records remain searchable in the Leadership directory."
+  "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders → Founders & Former Leadership",
+  "note": "Hierarchy built strictly from all 21 verified people and 4 institutional investors in the dataset: one Chairperson of the Board, one CEO, current Independent Directors and C-Suite Executive Team, Institutional Investors (Stakeholders), and Founders / Former Leadership. Non-executive staff (such as Project Managers, Managers, Team Leads, or Senior/Junior employees) are not listed on Freshworks' public sources and are not invented."
  }
 }

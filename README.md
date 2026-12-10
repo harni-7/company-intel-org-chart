@@ -10,21 +10,16 @@ on a dashboard website. I picked **Freshworks** (Nasdaq: FRSH).
 
 ## What the website shows
 
-- Company overview: profile, quick facts, headline numbers and products
-- Leadership: all executives and board members with photos, titles and LinkedIn links. You can search,
-  filter and click on anyone to see their background, education and other board seats.
-- Org chart: a hierarchy with Chairman at the top, then CEO, Directors, Stakeholders, Project Manager, Manager, TL, Senior and Junior employees. Each tier sits under the one above it.
-  Every name links to its source. Only one Chairman and one CEO are shown. Roxanne Austin has been Chairperson
-  since December 2025, and Girish Mathrubootham has stepped down. The lower tiers are empty because I could not
-  find public, verifiable names for them, and I did not guess any. Adding a name means putting it in
-  `processing/add_org_chart.py` with a source URL; the script has no lower-tier input yet.
+- Company overview: profile, quick facts, 8 headline KPIs (including YoY growth, net profit & margin), products, and Revenue vs. Net Income / Revenue Growth charts
+- Leadership: all executives and board members with photos, titles, LinkedIn links, filters by designation/prior company/education, career movement view, and side-by-side executive comparison.
+- Org chart: a 4-tier hierarchy built strictly from verified dataset records (`Chairman → CEO → Directors & Executive Leadership → Stakeholders`), with photos, clickable profiles, LinkedIn pills, and source links. Only one Chairman (Roxanne Austin) and one CEO (Dennis Woodside) are shown; Girish Mathrubootham is marked as former Executive Chairman.
 - Charts on the leadership team (roles, joining years, education, companies they worked at before)
-- A network graph connecting people, investors, acquisitions and companies they share
-- A map of the 12 offices
-- Revenue and profit from FY2019 to FY2025
+- A network graph connecting people, investors, acquisitions and companies they share, with organisation search, relationship-type filters, and Top 10 prior/affiliated organisations
+- A map of the 12 offices with region, country, office-type, and city search filters
+- Revenue, net profit, margins, YoY growth, 6-year CAGR, and automated financial insights from FY2019 to FY2025
 - A timeline of company events
-- A data quality section listing the problems I found in the data
-- Download links for the full dataset
+- Automated data quality monitoring (quality score, check breakdown, and conflict/missing-field log)
+- Download links for the full dataset, analytical CSVs, and printable PDF brief
 
 ## How I collected the data
 

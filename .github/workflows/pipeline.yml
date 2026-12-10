@@ -1,9 +1,18 @@
 name: Freshworks Data Pipeline
 
 on:
+  pull_request:
   workflow_dispatch:
+    inputs:
+      collect_live:
+        description: Build a live candidate snapshot for review
+        type: boolean
+        default: false
   schedule:
     - cron: "0 2 * * 1"
+
+permissions:
+  contents: read
 
 jobs:
   validate-and-build:
@@ -20,7 +29,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 lxml pandas openpyxl anthropic pydantic fastapi uvicorn httpx
+          pip install -r requirements.txt
 
       - name: Run offline pipeline
         run: python run_pipeline.py --offline
@@ -29,3 +38,38 @@ jobs:
         run: |
           python tests/test_verify.py
           python tests/test_pipeline.py
+
+      - name: Test dashboard interactions
+        run: |
+          python -m playwright install --with-deps chromium
+          python tests/test_dashboard.py
+
+  collect-live:
+    if: github.event_name == 'schedule' || inputs.collect_live
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      - name: Collect public data and validate the candidate
+        run: |
+          cp website/data/data.json "$RUNNER_TEMP/freshworks-baseline.json"
+          python run_pipeline.py
+          python scripts/compare_snapshots.py "$RUNNER_TEMP/freshworks-baseline.json" website/data/data.json > dashboard-changes.json
+      - name: Archive change report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshworks-change-report
+          path: dashboard-changes.json
+          if-no-files-found: ignore
+      - name: Archive validated website candidate
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshworks-website-candidate
+          path: website/

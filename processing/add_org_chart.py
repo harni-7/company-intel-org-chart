@@ -1,19 +1,7 @@
 """Build the hierarchical org-chart tree and correct the chair record.
 
-Reads/updates the dataset payload (used both by build_dataset.py and standalone):
-1. Girish Mathrubootham is marked as a former Executive Chairman. Freshworks
-   announced he stepped down as chairman effective 1 Dec 2025; Roxanne Austin
-   became Chairperson.
-2. An `org_chart` hierarchy is constructed strictly from verified people and
-   stakeholders present in the dataset (no empty placeholder tiers or guessed
-   names):
-   - Chairman (1): Roxanne S. Austin
-   - CEO (1): Dennis Woodside
-   - Directors & Executive Leadership (14): Board Directors + C-Suite Executives
-   - Stakeholders (4): Institutional Investors
-   - Founders & Former / Unlisted Leadership (5): Founders & non-current profiles in CMS
-
-The transformation is idempotent: running it twice yields the same output.
+Corrects the board chair and groups sourced leadership and stakeholder records
+into display tiers. The final tier uses a company-wide workforce disclosure.
 """
 from __future__ import annotations
 
@@ -30,6 +18,7 @@ TIERS = [
     ("Directors & Executive Leadership", 3),
     ("Stakeholders", 4),
     ("Founders & Former Leadership", 5),
+    ("Employees", 6),
 ]
 
 
@@ -139,7 +128,12 @@ def build(d: dict) -> dict:
         for p in remaining
     ]
 
-    nodes = chairman + ceo + directors_and_execs + stakeholders + founders_and_former
+    employees = [
+        {**employee, "tier": "Employees", "level": 6, "kind": "employee"}
+        for employee in json.loads((ROOT / "data/raw/employee_spotlights.json").read_text(encoding="utf-8"))
+        if employee["id"] not in people
+    ]
+    nodes = chairman + ceo + directors_and_execs + stakeholders + founders_and_former + employees
     tiers_out = []
     for name, level in TIERS:
         members = [n for n in nodes if n["tier"] == name]
@@ -153,17 +147,17 @@ def build(d: dict) -> dict:
 
     assert len([n for n in nodes if n["tier"] == "Chairman"]) == 1
     assert len([n for n in nodes if n["tier"] == "CEO"]) == 1
-    assert all(t["count"] > 0 for t in tiers_out)
+    workforce = d["workforce"]
+    tiers_out[-1]["workforce"] = workforce
+    assert all(t["count"] > 0 for t in tiers_out[:-1])
 
     d["org_chart"] = {
         "tiers": tiers_out,
-        "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders → Founders & Former Leadership",
+        "rule": " → ".join(name for name, _ in TIERS),
         "note": (
-            "Hierarchy built strictly from all 21 verified people and 4 institutional investors in the dataset: "
-            "one Chairperson of the Board, one CEO, current Independent Directors and C-Suite Executive Team, "
-            "Institutional Investors (Stakeholders), and Founders / Former Leadership. Non-executive staff "
-            "(such as Project Managers, Managers, Team Leads, or Senior/Junior employees) are not listed on "
-            "Freshworks' public sources and are not invented."
+            "The levels group public profiles, investors, and workforce data for display. "
+            "Employee spotlights show sample roles as published. A complete roster and "
+            "manager relationships would require a separate source."
         ),
     }
     return d
@@ -171,6 +165,7 @@ def build(d: dict) -> dict:
 
 def main() -> None:
     d = json.loads(DATA_JSON.read_text(encoding="utf-8"))
+    d.setdefault("workforce", json.loads((ROOT / "data/raw/workforce.json").read_text(encoding="utf-8")))
     d = build(d)
     text = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     DATA_JSON.write_text(text, encoding="utf-8")

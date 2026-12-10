@@ -5,5 +5,6 @@ fw_contact,Freshworks contact page (global offices),https://www.freshworks.com/c
 wikipedia,Wikipedia - Freshworks,https://en.wikipedia.org/wiki/Freshworks,MediaWiki API (parse + extracts),Public API
 wikidata,Wikidata - Q117782453,https://www.wikidata.org/wiki/Q117782453,Wikidata wbgetentities API,Public API
 sec_edgar,SEC EDGAR submissions + XBRL company facts,https://data.sec.gov/api/xbrl/companyfacts/CIK0001544522.json,data.sec.gov REST API,Regulatory filing API
+sec_workforce,Freshworks FY2025 Form 10-K — Human Capital,https://www.sec.gov/Archives/edgar/data/1544522/000154452226000036/frsh-20251231.htm,Reported headcount,Regulatory filing
 nominatim,OpenStreetMap Nominatim geocoder,https://nominatim.openstreetmap.org/,REST API (1 request/second),Public API
 claude_ai,Claude Opus 5.5 (AI extraction),https://www.anthropic.com/,"Structured-output extraction, verified against source text",AI processing

@@ -336,4 +336,14 @@ main { max-width: 1320px; margin: 0 auto; padding: 0 28px; }
   .card, .kpi, .org-node, .org-card { border-color: #ccc; background: #fff; color: #111; }
   .muted, .kpi .l, .kpi .s { color: #444; }
   .section { page-break-inside: avoid; }
+  .print-overview .section:not(#overview), .print-overview footer { display: none !important; }
+  .print-overview #overview { page-break-inside: auto; }
+  .print-overview #overview .card { break-inside: avoid; }
+}
+
+@media (max-width: 620px) {
+  .org-level { margin-left: 0; padding-left: 8px; }
+  .org-level::before { width: 8px; }
+  .org-branches { grid-template-columns: minmax(0, 1fr); }
+  .org-card { min-width: 0; max-width: none; }
 }

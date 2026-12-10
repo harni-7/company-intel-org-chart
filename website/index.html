@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Freshworks — Company Intelligence Dashboard</title>
+<meta name="dashboard-api-url" content="">
 <meta name="repo-url" content="https://github.com/harni-7/company-intel-org-chart">
 <meta name="description" content="Company intelligence platform for Freshworks Inc. (Nasdaq: FRSH): leadership, network, locations, financials and data quality, built from automated scraping, public APIs and verified AI extraction.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322d3ee'/><text x='16' y='22' font-size='16' text-anchor='middle' font-family='Arial' font-weight='700' fill='%23070b14'>CI</text></svg>">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="assets/style.css?v=20261210b">
+<link rel="stylesheet" href="assets/style.css?v=20261210c">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -141,7 +142,7 @@
     <div>
       <div class="eyebrow">Organisational hierarchy</div>
       <h2>Org chart</h2>
-      <p class="muted">Hierarchical subtree built strictly from all 21 verified Freshworks people and 4 institutional investors: Chairman → CEO → Directors &amp; Executive Leadership → Stakeholders → Founders &amp; Former Leadership. Click any person for their profile or open their LinkedIn directly.</p>
+      <p class="muted">Explore public leadership profiles, stakeholders, and the reported workforce.</p>
     </div>
     <div class="lead-stats" id="orgStats"></div>
   </div>
@@ -229,8 +230,8 @@
   <div class="card mt">
     <div class="card-head">
       <div>
-        <h3 class="card-title">Top 10 prior &amp; affiliated organisations</h3>
-        <p class="muted small">Organisations associated with the highest number of Freshworks leaders. Click any organisation to highlight it in the network graph.</p>
+        <h3 class="card-title">Top 10 prior employers</h3>
+        <p class="muted small">Former employers ranked by distinct Freshworks leaders. Select an employer to highlight its connections.</p>
       </div>
     </div>
     <div class="table-wrap"><table class="tbl" id="topOrgsTable"></table></div>
@@ -276,18 +277,24 @@
   <div class="section-head">
     <div>
       <div class="eyebrow">Financial trend <span class="tag tag-reported">SEC XBRL</span></div>
-      <h2>Revenue &amp; profitability, FY2019–FY2025</h2>
+      <h2>Revenue &amp; profitability</h2>
       <p class="muted">Annual figures from 10-K filings via the SEC EDGAR company-facts API (US$).</p>
     </div>
   </div>
+  <div class="toolbar" id="financialFilters">
+    <label>From <select id="finFrom"></select></label>
+    <label>Through <select id="finThrough"></select></label>
+  </div>
   <div class="kpis" id="finKpis"></div>
+  <div class="card mt" id="finYearDetails" aria-live="polite" hidden></div>
   <div class="card mt" id="finInsightsCard">
-    <div class="card-head"><h3 class="card-title">Automated financial insights</h3><span class="tag tag-reported">Calculated from SEC XBRL</span></div>
+    <div class="card-head"><h3 class="card-title">Financial insights across all years</h3><span class="tag tag-reported">Calculated from SEC XBRL</span></div>
     <ul class="insights-list" id="finInsights"></ul>
   </div>
   <div class="grid-2">
     <div class="card">
       <div class="card-head"><h3 class="card-title">Revenue (US$ millions)</h3><button class="tbl-btn" data-table="chartRevenue">Table</button></div>
+      <p class="muted small">Select a bar to see that year’s financial results.</p>
       <div class="chart-box h-280"><canvas id="chartRevenue" aria-label="Annual revenue"></canvas></div>
       <div class="chart-table" id="chartRevenue-table" hidden></div>
     </div>
@@ -382,10 +389,10 @@
   <div id="profileBody"></div>
 </dialog>
 
-<script src="data/data.js?v=20261210b"></script>
+<script src="data/data.js?v=20261210c"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="assets/app.js?v=20261210b"></script>
+<script src="assets/app.js?v=20261210c"></script>
 </body>
 </html>

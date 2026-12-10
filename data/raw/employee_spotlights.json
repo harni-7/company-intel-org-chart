@@ -1,0 +1,23 @@
+[
+  {
+    "id": "aarthi-kathirvel",
+    "name": "Aarthi Kathirvel",
+    "designation": "Software Engineer",
+    "as_of": "2025-03-13",
+    "source_url": "https://www.freshworks.com/theworks/company-news/how-freshworks-engineering-uses-ai/"
+  },
+  {
+    "id": "callum-jones",
+    "name": "Callum Jones",
+    "designation": "Field Marketing Lead, UK and Ireland",
+    "as_of": "2025-09-18",
+    "source_url": "https://www.freshworks.com/theworks/company-news/faces-of-freshworks-callum-jones/"
+  },
+  {
+    "id": "pramoth-rajavel",
+    "name": "Pramoth Rajavel",
+    "designation": "Director of Program Management",
+    "as_of": "2025-02-21",
+    "source_url": "https://www.freshworks.com/theworks/company-news/freshworks-hackathon-2025/"
+  }
+]

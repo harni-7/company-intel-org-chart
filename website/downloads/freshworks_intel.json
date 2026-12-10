@@ -21,8 +21,8 @@
   "tagline": "We provide AI-first service software to deliver exceptional customer and employee experiences.",
   "customers": "74,000+",
   "countries_served": "120+",
-  "employees_approx": 5300,
-  "employees_as_of": "2025",
+  "employees_approx": 4500,
+  "employees_as_of": "2025-12-31",
   "industry": "Technology; Information technology; Software development; Cloud computing",
   "industry_tags": "Information technology, Software development, Cloud computing, IT service management, Customer service software, CRM",
   "business_model": "Cloud-based software for IT service management, customer service, CRM and marketing teams",
@@ -36,7 +36,7 @@
   "product_count": 11,
   "ipo_prospectus_date": "2021-09-22",
   "office_count": 12,
-  "data_as_of": "2026-12-10T11:46:12+00:00"
+  "data_as_of": "2026-12-10T11:58:43+00:00"
  },
  "people": [
   {
@@ -3772,6 +3772,13 @@
    "type": "Regulatory filing API"
   },
   {
+   "source_id": "sec_workforce",
+   "name": "Freshworks FY2025 Form 10-K — Human Capital",
+   "url": "https://www.sec.gov/Archives/edgar/data/1544522/000154452226000036/frsh-20251231.htm",
+   "method": "Reported headcount",
+   "type": "Regulatory filing"
+  },
+  {
    "source_id": "nominatim",
    "name": "OpenStreetMap Nominatim geocoder",
    "url": "https://nominatim.openstreetmap.org/",
@@ -3784,6 +3791,58 @@
    "url": "https://www.anthropic.com/",
    "method": "Structured-output extraction, verified against source text",
    "type": "AI processing"
+  }
+ ],
+ "top_prior_employers": [
+  {
+   "organisation": "SAP",
+   "executive_count": 3,
+   "executives": "Barry Padgett,Frank Pelzer,Mika Yamamoto"
+  },
+  {
+   "organisation": "Adobe",
+   "executive_count": 2,
+   "executives": "Mika Yamamoto,Ian Tickle"
+  },
+  {
+   "organisation": "Dropbox",
+   "executive_count": 2,
+   "executives": "Dennis Woodside,Kady Srinivasan"
+  },
+  {
+   "organisation": "Salesforce",
+   "executive_count": 2,
+   "executives": "Enrique Ortegon,Jennifer Taylor"
+  },
+  {
+   "organisation": "Accel",
+   "executive_count": 1,
+   "executives": "Sameer Gandhi"
+  },
+  {
+   "organisation": "Accenture",
+   "executive_count": 1,
+   "executives": "Mika Yamamoto"
+  },
+  {
+   "organisation": "Airtable",
+   "executive_count": 1,
+   "executives": "Johanna Jackman"
+  },
+  {
+   "organisation": "Amazon Books",
+   "executive_count": 1,
+   "executives": "Mika Yamamoto"
+  },
+  {
+   "organisation": "Amperity",
+   "executive_count": 1,
+   "executives": "Barry Padgett"
+  },
+  {
+   "organisation": "AppDynamics",
+   "executive_count": 1,
+   "executives": "Randy Gottfried"
   }
  ],
  "ai_verification": {
@@ -3809,7 +3868,7 @@
   "cagr_pct": 30.18,
   "statements": [
    "Revenue grew 16.4% YoY in FY2025 from US$720.4M to US$838.8M.",
-   "Six-year revenue CAGR (FY2019–FY2025) is 30.2% (4.9x scale-up).",
+   "6-year revenue CAGR (FY2019–FY2025) is 30.2% (4.9x scale-up).",
    "Revenue growth moderated by 4.4 pp (from 20.8% in FY2024 to 16.4% in FY2025).",
    "Company moved from a net loss of US$95.4M in FY2024 to a net profit of US$183.7M in FY2025 (net margin improved by +35.1 pp to 21.9%).",
    "Operating margin expanded to 1.6% in FY2025 (from -17.2% in FY2019); R&D was 19.5% and S&M was 47.1% of revenue."
@@ -3821,7 +3880,10 @@
   "passed": 8,
   "warnings": 1,
   "errors": 0,
-  "freshness": "2026-12-10T11:46:12+00:00",
+  "freshness": "2026-12-10T11:58:43+00:00",
+  "last_source_fetch": "2026-12-06T09:20:34+00:00",
+  "profiles_validated": 21,
+  "profiles_total": 21,
   "checks": [
    {
     "check": "Non-empty designations",
@@ -3857,7 +3919,7 @@
     "check": "Financial series completeness",
     "category": "Completeness",
     "status": "Pass",
-    "detail": "7 consecutive fiscal years (FY2019–FY2025) verified"
+    "detail": "7 rows for 7 expected fiscal years (FY2019–FY2025)"
    },
    {
     "check": "Office geocoding coverage",
@@ -3879,7 +3941,13 @@
    }
   ]
  },
- "generated_at": "2026-12-10T11:46:12+00:00",
+ "generated_at": "2026-12-10T11:58:43+00:00",
+ "workforce": {
+  "employees_approx": 4500,
+  "as_of": "2025-12-31",
+  "coverage": "Worldwide full-time employees",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1544522/000154452226000036/frsh-20251231.htm"
+ },
  "org_chart": {
   "tiers": [
    {
@@ -4271,9 +4339,53 @@
       "source_url": "https://www.freshworks.com/company/leadership/"
      }
     ]
+   },
+   {
+    "tier": "Employees",
+    "level": 6,
+    "count": 3,
+    "note": "",
+    "members": [
+     {
+      "id": "aarthi-kathirvel",
+      "name": "Aarthi Kathirvel",
+      "designation": "Software Engineer",
+      "as_of": "2025-03-13",
+      "source_url": "https://www.freshworks.com/theworks/company-news/how-freshworks-engineering-uses-ai/",
+      "tier": "Employees",
+      "level": 6,
+      "kind": "employee"
+     },
+     {
+      "id": "callum-jones",
+      "name": "Callum Jones",
+      "designation": "Field Marketing Lead, UK and Ireland",
+      "as_of": "2025-09-18",
+      "source_url": "https://www.freshworks.com/theworks/company-news/faces-of-freshworks-callum-jones/",
+      "tier": "Employees",
+      "level": 6,
+      "kind": "employee"
+     },
+     {
+      "id": "pramoth-rajavel",
+      "name": "Pramoth Rajavel",
+      "designation": "Director of Program Management",
+      "as_of": "2025-02-21",
+      "source_url": "https://www.freshworks.com/theworks/company-news/freshworks-hackathon-2025/",
+      "tier": "Employees",
+      "level": 6,
+      "kind": "employee"
+     }
+    ],
+    "workforce": {
+     "employees_approx": 4500,
+     "as_of": "2025-12-31",
+     "coverage": "Worldwide full-time employees",
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1544522/000154452226000036/frsh-20251231.htm"
+    }
    }
   ],
-  "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders → Founders & Former Leadership",
-  "note": "Hierarchy built strictly from all 21 verified people and 4 institutional investors in the dataset: one Chairperson of the Board, one CEO, current Independent Directors and C-Suite Executive Team, Institutional Investors (Stakeholders), and Founders / Former Leadership. Non-executive staff (such as Project Managers, Managers, Team Leads, or Senior/Junior employees) are not listed on Freshworks' public sources and are not invented."
+  "rule": "Chairman → CEO → Directors & Executive Leadership → Stakeholders → Founders & Former Leadership → Employees",
+  "note": "The levels group public profiles, investors, and workforce data for display. Employee spotlights show sample roles as published. A complete roster and manager relationships would require a separate source."
  }
 }

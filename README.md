@@ -10,15 +10,15 @@ on a dashboard website. I picked **Freshworks** (Nasdaq: FRSH).
 
 ## What the website shows
 
-- Company overview: profile, quick facts, 8 headline KPIs (including YoY growth, net profit & margin), products, and Revenue vs. Net Income / Revenue Growth charts
+- Company overview: profile, quick facts, headline KPIs (including YoY growth, net profit & margin), products, and Revenue vs. Net Income / Revenue Growth charts
 - Leadership: all executives and board members with photos, titles, LinkedIn links, filters by designation/prior company/education, career movement view, and side-by-side executive comparison.
-- Org chart: a 4-tier hierarchy built strictly from verified dataset records (`Chairman → CEO → Directors & Executive Leadership → Stakeholders`), with photos, clickable profiles, LinkedIn pills, and source links. Only one Chairman (Roxanne Austin) and one CEO (Dennis Woodside) are shown; Girish Mathrubootham is marked as former Executive Chairman.
+- Org chart: six levels ending in Employees. The final level combines SEC-reported FY2025 headcount with dated, company-published employee spotlights. Leadership cards open detailed profiles.
 - Charts on the leadership team (roles, joining years, education, companies they worked at before)
-- A network graph connecting people, investors, acquisitions and companies they share, with organisation search, relationship-type filters, and Top 10 prior/affiliated organisations
-- A map of the 12 offices with region, country, office-type, and city search filters
-- Revenue, net profit, margins, YoY growth, 6-year CAGR, and automated financial insights from FY2019 to FY2025
+- A network graph connecting people, investors, acquisitions and companies they share, with organisation search, relationship-type filters, and a SQL-ranked Top 10 prior employers table
+- A map of the 12 offices with region, country, office-type, and city search filters that update the map and charts
+- Revenue, net profit, margins, YoY growth, 6-year CAGR, and automated financial insights, a fiscal-year range filter, and annual revenue drill-down
 - A timeline of company events
-- Automated data quality monitoring (quality score, check breakdown, and conflict/missing-field log)
+- Automated data quality monitoring (quality score, validated profiles, source freshness, and conflict/missing-field log)
 - Download links for the full dataset, analytical CSVs, and printable PDF brief
 
 ## How I collected the data
@@ -29,7 +29,8 @@ on a dashboard website. I picked **Freshworks** (Nasdaq: FRSH).
 | freshworks.com about and contact pages | requests + BeautifulSoup | company numbers, products, office addresses |
 | Wikipedia | MediaWiki API | founders, history, acquisitions, investors |
 | Wikidata | Wikidata API | basic company identifiers |
-| SEC EDGAR | data.sec.gov API | official financials from annual (10-K) filings |
+| SEC EDGAR | data.sec.gov API and FY2025 Form 10-K | annual financials and FY2025 employee headcount |
+| Freshworks employee spotlights | Curated articles | Names and roles as of the publication date |
 | OpenStreetMap | Nominatim API | map coordinates for each office |
 
 The leadership page was the hardest part. It is built with Next.js, so the normal HTML has
@@ -113,10 +114,21 @@ pip install -r requirements.txt
 
 python run_pipeline.py             # scrape, process and build everything (takes about 90 seconds)
 python run_pipeline.py --offline   # rebuild from the saved raw data without internet
-python tests/test_verify.py        # test the AI checker
+python tests/test_verify.py
+python tests/test_pipeline.py
+python -m playwright install chromium
+python tests/test_dashboard.py
 
 python -m http.server 8811 --directory website    # then open http://localhost:8811
 ```
+
+## Backend and scheduled updates
+
+Run `uvicorn backend.main:app --host 127.0.0.1 --port 8000` with the project's installed dependencies. Swagger UI is at `http://127.0.0.1:8000/docs`. To use the API in the dashboard, set the `dashboard-api-url` meta tag in `website/index.html` to the full `/api/dashboard` URL. The dashboard falls back to the bundled snapshot if the API is unavailable.
+
+GitHub Actions validates the offline build on pull requests. Each weekly scheduled run also attempts live collection with cached AI responses, checks data quality, and retains a change report and validated website candidate as Actions artifacts. Publishing a candidate requires reviewing and merging its generated dataset. GitHub Pages serves the frontend, and a separately hosted Python process can serve the API. Keep the generated SQLite and JSON snapshot together when deploying the API.
+
+See [the architecture diagram and run commands](docs/ARCHITECTURE.md).
 
 ## Folders
 
@@ -128,7 +140,7 @@ data/ai_cache/  saved AI requests and answers
 data/processed/ the final database and exports
 website/        the dashboard website (HTML, CSS, JavaScript)
 docs/           data dictionary and screenshots
-tests/          test for the AI checker
+tests/          AI verification, pipeline, API and dashboard checks
 ```
 
 **Tools used:** Python (requests, BeautifulSoup, pandas, pydantic, anthropic), SQLite, HTML/CSS/JavaScript,

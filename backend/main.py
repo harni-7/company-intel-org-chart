@@ -14,9 +14,11 @@ from typing import Any, Iterator
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = ROOT / "data" / "processed" / "freshworks_intel.db"
+SNAPSHOT_PATH = DB_PATH.with_suffix(".json")
 
 app = FastAPI(
     title="Freshworks Intelligence API",
@@ -59,6 +61,7 @@ def home() -> dict[str, Any]:
         "message": "Freshworks Intelligence API",
         "docs": "/docs",
         "endpoints": [
+            "/api/dashboard",
             "/api/company",
             "/api/people",
             "/api/people/{person_id}",
@@ -71,6 +74,14 @@ def home() -> dict[str, Any]:
             "/api/quality",
         ],
     }
+
+
+@app.get("/api/dashboard", response_class=FileResponse)
+def get_dashboard() -> FileResponse:
+    """Serve the same complete public snapshot used by the static dashboard."""
+    if not SNAPSHOT_PATH.is_file():
+        raise HTTPException(status_code=503, detail="Build the dashboard snapshot first.")
+    return FileResponse(SNAPSHOT_PATH, media_type="application/json")
 
 
 @app.get("/api/company")
